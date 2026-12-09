@@ -1,0 +1,27 @@
+name: Kiwi WASM proof of concept
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/kiwi-smoke.yml'
+      - 'scripts/kiwi-smoke.mjs'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned official package
+        run: npm install --no-save --no-package-lock --ignore-scripts kiwi-nlp@0.24.0
+      - name: Obtain matching official model
+        run: |
+          mkdir -p .kiwi-model
+          curl --fail --location --retry 2 https://github.com/bab2min/Kiwi/releases/download/v0.24.0/kiwi_model_v0.24.0_base.tgz -o /tmp/kiwi-model.tgz
+          tar -xzf /tmp/kiwi-model.tgz -C .kiwi-model
+      - name: Smoke test
+        run: node scripts/kiwi-smoke.mjs
