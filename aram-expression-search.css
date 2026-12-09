@@ -1,0 +1,45 @@
+.expression-search-page .page-intro{padding:40px 0 24px!important}.expression-search-page .expression-card{padding:28px!important}.expression-search-page .expression-head{display:none}.expression-quick{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.expression-quick button{border:1px solid #dfe5eb;background:white;border-radius:4px;padding:8px 14px;color:#182544;font:inherit;font-size:14px;cursor:pointer}.expression-result-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:28px 0 12px}.expression-result-heading h2{margin:0!important;font-size:22px!important}.expression-result-heading span,.expression-category{font-size:14px;color:#515d70}.expression-entry{padding:24px 0;border-top:1px solid #dfe5eb;overflow-wrap:anywhere}.expression-entry h3{font-size:24px!important;color:#182544;margin:4px 0 12px}.expression-meaning{margin:0 0 16px}.expression-category{margin:0}.expression-examples{background:#f5f7fa;padding:16px 20px;border-radius:4px}.expression-examples p{margin:4px 0}.expression-sources{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;padding:20px 0;border-top:1px solid #dfe5eb}.expression-source{color:#182544;text-decoration:underline}.expression-empty{padding:24px 0;color:#515d70}.expression-search-page main{min-height:60vh}.expression-search-page .popular-section{padding:32px 0!important}.expression-search-page .checker-section{display:none!important}@media(max-width:700px){.expression-search-page .expression-card{padding:16px!important}.expression-result-heading{flex-wrap:wrap}.expression-entry h3{font-size:20px!important}}
+/* Editorial dictionary search */
+.expression-search-page #expression.expression-card{border:0!important;border-radius:0!important;padding:0!important;background:white!important;box-shadow:none!important}
+.expression-search-page .page-intro{padding:48px 0 28px!important}
+.expression-search-page .page-intro h1{font-size:34px!important}
+.expression-search-page .expression-search{padding:0!important;gap:10px!important}
+.expression-search-page .expression-search input{min-height:52px;border:1px solid #cbd3df!important;padding:12px 16px!important}
+.expression-search-page .expression-search input:focus-visible{outline:2px solid #3468bd!important;outline-offset:1px!important}
+.expression-search-page #expressionSearchButton{min-width:96px!important;min-height:52px!important}
+.expression-hint{margin-top:12px!important;line-height:1.65}
+.expression-quick{gap:8px;margin:16px 0 24px}
+.expression-quick button{border:0!important;border-radius:4px!important;background:#f4f6f9!important;color:#182544;padding:8px 14px!important}
+.expression-quick button:hover{color:#3468bd!important;background:#edf2fa!important}
+.expression-filters{display:flex;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid #dfe5eb;padding:0;margin:28px 0 0}
+.expression-filters[hidden]{display:none!important}
+.expression-filter{appearance:none;background:transparent;border:0;border-radius:0;padding:12px 2px;font-size:15px;color:#515d70;font-weight:550;cursor:pointer}
+.expression-filter[aria-pressed=true]{color:#182544;font-weight:700}
+.expression-filter:hover{color:#3468bd}
+.expression-result-heading{margin:26px 0 12px}
+.expression-result-heading h2{font-size:21px!important;color:#182544}
+.dictionary-list{display:grid;grid-template-columns:1fr;gap:0}
+.dictionary-list .expression-entry{padding:24px 0;border-top:1px solid #dfe5eb}
+.dictionary-list .expression-entry h3{font-size:23px!important;margin:4px 0 8px;color:#182544}
+.dictionary-list .expression-category{font-size:13px;font-weight:600;color:#515d70}
+.dictionary-list .expression-meaning{max-width:90ch;line-height:1.75;margin:0 0 12px}
+.dictionary-list .expression-examples{padding:12px 16px;background:#f6f7f9;border-radius:4px}
+.dictionary-list .expression-examples strong{font-size:13px}
+.dictionary-list .expression-examples p{font-size:15px;line-height:1.65}
+.expression-empty{padding:28px 20px;background:#f6f7f9;border-radius:4px;margin:12px 0}
+.expression-empty p{margin:6px 0 0}
+.expression-sources{padding:20px 0;margin-top:20px;border-top:1px solid #dfe5eb}
+.expression-sources .expression-source{text-decoration:none!important;border:1px solid #dfe5eb;border-radius:4px;padding:8px 14px;font-size:14px}
+.expression-sources .expression-source:hover{color:#3468bd;border-color:#3468bd}
+@media(min-width:1000px){.expression-search-page .dictionary-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}}
+@media(max-width:700px){.expression-search-page .page-intro{padding:30px 0 20px!important}.expression-search-page .page-intro h1{font-size:28px!important}.expression-search-page #expressionSearchButton{min-width:72px!important}.expression-filters{gap:4px 14px;margin-top:18px}.expression-filter{font-size:14px}.dictionary-list .expression-entry h3{font-size:20px!important}}
+
+/* D10 keyboard-accessible autocomplete */
+.expression-suggestions{border:1px solid #dfe5eb;border-radius:6px;background:#fff;margin:6px 0 12px;overflow:hidden}
+.expression-suggestions[hidden]{display:none!important}
+.expression-suggestion{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;cursor:pointer;border-bottom:1px solid #edf0f4}
+.expression-suggestion:last-child{border-bottom:0}
+.expression-suggestion strong{font-size:15px;font-weight:600;color:#182544}
+.expression-suggestion span{font-size:13px;color:#515d70}
+.expression-suggestion:hover,.expression-suggestion[aria-selected=true]{background:#f4f6f9}
+.expression-data-status,.expression-meta{font-size:13px;color:#515d70;margin:12px 0}

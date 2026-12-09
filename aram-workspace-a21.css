@@ -1,0 +1,39 @@
+/* A21 dedicated writing workspace; shared engine and other pages are unchanged. */
+.checker-a21 .page-intro{padding:48px 0 0;max-width:none}
+.checker-a21 .checker-section{margin-top:28px}
+.checker-a21 .checker-section>.section-heading[hidden]{display:none!important}
+.checker-a21 .checker-section>.card{overflow:visible;background:#fff}
+.checker-a21 .criterion-bar{padding:18px 24px;display:flex;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid #dfe5eb}
+.checker-a21 .criterion-note{flex-basis:100%;margin:0}
+.checker-a21 .workspace-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.checker-a21 .workspace-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:18px;font-weight:650;color:#182544}
+.checker-a21 .workspace-heading span{font-size:13px;font-weight:400;color:#515d70}
+.checker-a21 .editor,.checker-a21 .result{padding:24px!important;min-width:0}
+.checker-a21 .editor #text{width:100%;min-height:300px;resize:vertical;line-height:1.85;padding:16px;box-sizing:border-box}
+.checker-a21 .editor-bottom{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.checker-a21 .editor-actions{flex-wrap:wrap;flex:1 1 100%;gap:4px}
+.checker-a21 .editor-bottom .check{margin-left:auto;min-width:120px}
+.checker-a21 .editor>label{font-size:14px!important;color:#515d70}
+.checker-a21 .editor>label input{margin-top:6px;border-color:#cbd3df!important;min-height:40px}
+.checker-a21 .result{display:block!important;border-top:0;border-left:1px solid #dfe5eb;align-self:stretch;background:#fafbfc}
+.checker-a21 .result-title{font-size:18px!important;font-weight:650}
+.checker-a21 .result:not(.show) #resultContent{min-height:300px;display:grid;place-items:center}
+.checker-a21 .result:not(.show) #resultContent:empty:before{content:'문장을 입력하고 검사해 주세요.';color:#515d70}
+.checker-a21 .workspace-empty{text-align:center;color:#515d70;font-size:15px;line-height:1.8}
+.checker-a21 .result-actions{flex-wrap:wrap;gap:6px}
+.checker-a21 .result-box{padding:16px;background:#fff}
+.checker-a21 .revised-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85;min-height:140px}
+.checker-a21 .correction{padding:16px;overflow-wrap:anywhere}
+.checker-a21 .correction.selected{border-color:#8195b4!important}
+.checker-a21 .correction-top{justify-content:flex-start;gap:8px}
+.checker-a21 .correction-type{border-radius:4px;background:#eef2f7}
+.checker-a21 .change{min-width:0;gap:10px}
+.checker-a21 .change-part{min-width:0;overflow-wrap:anywhere}
+.checker-a21 .workspace-tools{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:24px;border-top:1px solid #dfe5eb;align-items:start}
+.checker-a21 .workspace-tools .refine-panel{margin:0;min-width:0;padding:20px;background:#fff}
+.checker-a21 .workspace-tools textarea{width:100%;box-sizing:border-box}
+.checker-a21 .diagnosis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.checker-a21 .technical-details{margin-top:16px;font-size:14px}
+.checker-a21 .notice{margin:20px 0 48px}
+@media(max-width:900px){.checker-a21 .workspace-grid,.checker-a21 .workspace-tools{grid-template-columns:minmax(0,1fr)}.checker-a21 .result{border-left:0;border-top:1px solid #dfe5eb}.checker-a21 .result:not(.show) #resultContent{min-height:120px}.checker-a21 .workspace-tools{padding:16px}.checker-a21 .page-intro{padding-top:28px}}
+@media(max-width:600px){.checker-a21 .editor,.checker-a21 .result,.checker-a21 .criterion-bar{padding:16px!important}.checker-a21 .editor #text{min-height:240px}.checker-a21 .workspace-tools .refine-panel{padding:14px}.checker-a21 .editor-bottom .check{width:100%;margin:0}.checker-a21 .change{flex-wrap:wrap}}

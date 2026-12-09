@@ -1,0 +1,44 @@
+/* A22: compact mobile workspace, without changing desktop rules. */
+@media (max-width:700px){
+ html{scroll-padding-top:112px!important}
+ body>header>.header-inner{padding:0!important;gap:0!important;min-width:0!important}
+ body>header .brand-link{min-height:48px!important;justify-content:flex-start!important}
+ body>header .brand-link .mark,body>header .brand-link .mark img{width:60px!important;height:47px!important}
+ body>header nav.aram-nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:0!important;overflow:visible!important;align-items:stretch!important}
+ body>header nav.aram-nav>a.aram-nav-item{display:flex!important;align-items:center;justify-content:center;text-align:center;white-space:normal!important;font-size:clamp(11px,3.35vw,14px)!important;min-height:44px!important;padding:8px 2px!important;border-bottom:2px solid transparent;line-height:1.35!important}
+ body>main{min-width:0!important}
+ body>main img{max-width:100%}
+ .checker-a21 .brand-intro{display:none!important}
+ .checker-a21 .page-intro{padding-top:24px!important}
+ .checker-a21 .checker-section{margin-top:20px}
+ .checker-a21 .criterion-options{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:6px!important}
+ .criterion-option{min-height:44px!important;white-space:normal!important;padding:8px 4px!important;font-size:14px!important}
+ .editor-actions,.result-actions{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:6px!important}
+ body .tool-button{min-width:0!important;min-height:44px!important;white-space:normal!important;justify-content:center!important;padding:6px 3px!important;font-size:12px!important;line-height:1.35!important}
+ .tool-button .tool-icon{flex:0 0 14px;width:14px}
+ .editor-bottom .count{align-self:flex-end;text-align:right}
+ .editor-bottom .check,.result-after-actions .check{width:100%!important;min-height:48px!important}
+ .editor input,.refine-panel select,.archive-controls select,.expression-search input{font-size:16px!important;min-height:44px!important;max-width:100%;box-sizing:border-box}
+ .checker-a21 .editor #text{min-height:220px;max-width:100%;font-size:16px!important}
+ .checker-a21 .workspace-tools{padding:12px!important;gap:12px}
+ .checker-a21 .result:not(.show) #resultContent{min-height:96px}
+ .correction-top,.expression-item-head,.result-head{flex-wrap:wrap;min-width:0}
+ .change-part,.expression-change-box{min-width:0!important;flex-basis:100%;overflow-wrap:anywhere}
+ .change-value,.expression-change-value,.revised-text,.rule-source,.archive-article,.refine-panel{overflow-wrap:anywhere}
+ .refine-controls{display:flex!important;flex-wrap:wrap;gap:8px!important}
+ .refine-controls label{flex:1 1 100%}.refine-controls select{width:100%}
+ .refine-panel button,.guide-confirm,.guide-dialog-head button{min-height:44px!important}
+ .guide-dialog{box-sizing:border-box;max-height:85dvh;overflow-y:auto}
+ .expression-search button{min-height:48px!important}
+ .archive-controls input,.archive-controls select{min-width:0;box-sizing:border-box}
+ .archive-action,.archive-back{min-height:44px;display:inline-flex;align-items:center}
+ .archive-compare>div{min-width:0;padding:14px}
+ .a20-actions a{min-width:0;flex:1 1 140px}
+ .a20-preview,.a20-services a,.a20-links a{min-width:0;overflow-wrap:anywhere}
+ .footer-top{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:24px!important}
+ .footer-navigation{width:100%!important;min-width:0;gap:16px!important}
+ .footer-nav-group a{display:flex;align-items:center;min-height:44px}
+ .footer-bottom{overflow-wrap:anywhere}
+ .site-toast{bottom:calc(16px + env(safe-area-inset-bottom,0px))!important}
+}
+@media(max-width:360px){.tool-button .tool-icon{display:none!important}.checker-a21 .editor,.checker-a21 .result,.checker-a21 .criterion-bar{padding:12px!important}.diagnosis-grid dd{font-size:20px!important}}

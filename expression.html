@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>표현 검색 | 아람글</title>
+<meta name="description" content="아람글은 한국어 맞춤법, 띄어쓰기, 표현을 확인하고 더 정확하고 자연스럽게 쓰도록 돕는 서비스입니다.">
+<link rel="stylesheet" href="aram-expression.css">
+<link rel="icon" type="image/webp" href="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261031-130006-2026-10-31-9-51-35-4847c5f2.webp">
+<link rel="stylesheet" href="./aram-header-v2.css"><link rel="stylesheet" href="./aram-layout.css">
+<link rel="stylesheet" href="aram-refinement.css">
+<link rel="stylesheet" href="aram-design-system.css">
+<link rel="stylesheet" href="aram-mobile-a22.css">
+<link rel="stylesheet" href="./aram-recovery.css?v=grid1440">
+<link rel="stylesheet" href="./aram-expression-search.css?v=6">
+<link rel="stylesheet" href="./aram-shell.css?v=u06-1">
+</head>
+<body class="expression-search-page">
+<header><div class="header-inner"><a class="brand-link" href="./" aria-label="아람글 홈"><div class="mark"><img src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261031-130006-2026-10-31-9-51-35-4847c5f2.webp" width="98" height="77" alt="아람글 로고"></div></a><nav class="aram-nav" aria-label="주요 메뉴"><a class="aram-nav-item" href="./checker.html">맞춤법 검사</a><a class="aram-nav-item" aria-current="page" href="./expression.html">표현 검색</a><a class="aram-nav-item" href="./archive.html">표현 아카이브</a><a class="aram-nav-item" href="./abouts.html">아람글 소개</a></nav></div></header>
+<main id="home"><section class="page-intro"><h1>표현 검색</h1><p>단어의 뜻과 올바른 쓰임, 자주 혼동하는 표현을 알아보세요.</p></section>
+<section class="brand-intro" aria-label="아람글 소개"><img class="brand-intro-image" src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261018-113712-aramgeul-hero-final-v2-651207b6.webp" alt="" aria-hidden="true"><div class="brand-intro-copy"><div class="brand-intro-wordmark">ARAMGEUL</div><p>한국어의 맞춤법과 표현을 정확하게</p></div></section>
+
+<section class="card expression-card" id="expression" aria-label="표현 검색">
+  <div class="expression-head">
+    <div>
+      <div class="expression-title" id="expressionTitle">표현 검색</div>
+      <p class="expression-description">헷갈리기 쉬운 표현을 검색하면 아람글에 등록된 규칙과 연결된 사전 정보를 함께 확인할 수 있습니다.</p>
+    </div>
+  </div>
+  <form class="expression-search" id="expressionSearchForm">
+    <input id="expressionQuery" type="search" maxlength="80" autocomplete="off" placeholder="예: 늘이다, 부치다, 왠지, 할 수" aria-label="검색할 표현">
+    <button id="expressionSearchButton" type="submit"><svg class="search-button-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>검색</button>
+  </form>
+  <div class="expression-hint">아람글 자체 표현 자료 · 외부 API 없이 검색합니다.</div><div class="expression-quick" aria-label="추천 표현"><button type="button" data-expression="늘이다">늘이다</button><button type="button" data-expression="부치다">부치다</button><button type="button" data-expression="왠지">왠지</button><button type="button" data-expression="할 수">할 수</button><button type="button" data-expression="돼요">돼요</button><button type="button" data-expression="며칠">며칠</button></div>
+  <div class="expression-results" id="expressionResults" aria-live="polite"></div>
+</section>
+
+<section class="checker-section" id="checker" aria-labelledby="checkerTitle">
+<div class="section-heading" id="checkerTitle"><span class="section-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg></span><div><h2>맞춤법 검사</h2><p>문장의 맞춤법·띄어쓰기·표현을 한 번에 확인하고, 수정 이유와 근거까지 살펴보세요.</p></div></div>
+<section class="card">
+<div class="criterion-bar" aria-label="검사 기준">
+  <div class="criterion-label">검사 기준</div>
+  <div class="criterion-options" role="group" aria-label="검사 기준 선택">
+    <button class="criterion-option active" type="button" aria-pressed="true" data-criterion="basic">기본 검사</button>
+    <button class="criterion-option" type="button" aria-pressed="false" data-criterion="document">문서</button>
+    <button class="criterion-option" type="button" aria-pressed="false" data-criterion="academic">논문·학술</button>
+  </div>
+  <div class="criterion-note" id="criterionNote">맞춤법·띄어쓰기·표현을 기본 기준으로 함께 검사합니다.</div>
+</div>
+<div class="editor"><textarea id="text" maxlength="5000" placeholder="검사할 문장을 입력해 주세요.
+예: 오늘은 날씨가 좋아서 산책을 하러 갔어요."></textarea><div class="editor-bottom"><div class="editor-actions"><button class="tool-button" id="newText" type="button"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>새 글 작성</button><button class="tool-button" id="pasteText" type="button"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M8 9h8M8 12h5"/></svg></span>전체 붙여넣기</button><button class="tool-button" id="copyText" type="button"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="11" height="11" rx="2"/><path d="M5 16V6a2 2 0 0 1 2-2h9"/></svg></span>전체 복사</button></div><span class="count"><span id="count">0</span> / 5,000자</span><button class="check" id="check" type="button"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span>검사하기</button></div></div>
+<div class="result" id="result"><div class="result-head"><div class="result-title">검사 결과</div><span class="status" id="status">확인 중</span></div><div class="result-actions"><button class="tool-button" id="resultNewText" type="button"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>새 글 작성</button><button class="tool-button" id="editResult" type="button" disabled><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 17-.7 3.7L7 20l11-11-3-3z"/><path d="m13.5 6.5 3 3"/></svg></span>편집하기</button><button class="tool-button" id="copyResult" type="button" disabled><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="11" height="11" rx="2"/><path d="M5 16V6a2 2 0 0 1 2-2h9"/></svg></span>전체 복사</button></div><textarea class="edit-result" id="editResultText" aria-label="검사 결과 편집"></textarea><div class="result-after-actions"><button class="check" id="recheck" type="button"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0 1 4"/><path d="M20 5v6h-6"/></svg></span>다시 검사</button></div><div id="resultContent"></div></div>
+</section>
+
+
+
+
+<section class="popular-section" aria-labelledby="popularTitle">
+  <div class="section-heading">
+    <span class="section-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span>
+    <div>
+      <h2 id="popularTitle">자주 찾아본 표현</h2>
+      <p>아람글에서 자주 확인하는 헷갈리기 쉬운 표현을 빠르게 살펴보세요.</p>
+    </div>
+  </div>
+  <div class="popular-grid">
+    <a href="#expression" class="popular-item" data-expression="늘이다"><span class="popular-word">늘이다</span><span class="popular-arrow" aria-hidden="true">→</span></a>
+    <a href="#expression" class="popular-item" data-expression="부치다"><span class="popular-word">부치다</span><span class="popular-arrow" aria-hidden="true">→</span></a>
+    <a href="#expression" class="popular-item" data-expression="왠지"><span class="popular-word">왠지</span><span class="popular-arrow" aria-hidden="true">→</span></a>
+    <a href="#expression" class="popular-item" data-expression="할 수"><span class="popular-word">할 수</span><span class="popular-arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<p class="notice">검사 요청은 보안 서버를 거쳐 검사용 API로 전달됩니다. API 인증 정보는 이 화면의 코드에 노출하지 않습니다.</p>
+</main><footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div class="footer-identity"><a class="footer-brand" href="./" aria-label="아람글 홈"><img src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261031-130006-2026-10-31-9-51-35-4847c5f2.webp" alt="아람글 로고" style="display:block;width:72px;height:72px;object-fit:contain"></a><p class="footer-tagline">한국어를 더 정확하고 자연스럽게</p><p class="footer-description">맞춤법과 띄어쓰기, 헷갈리는 표현까지.<br>더 나은 한국어 글쓰기를 위한 도구입니다.</p></div><nav class="footer-navigation" aria-label="푸터 메뉴"><div class="footer-nav-group"><strong>서비스</strong><a href="./checker.html">맞춤법 검사</a><a href="./expression.html">표현 검색</a><a href="./archive.html">표현 아카이브</a></div><div class="footer-nav-group"><strong>아람글</strong><a href="./abouts.html">서비스 소개</a><a href="./guide.html">이용 안내</a><a href="./roadmap.html">서비스 로드맵</a></div><div class="footer-nav-group"><strong>정책</strong><a href="./terms.html">이용약관</a></div></nav></div><div class="footer-bottom"><span>© 2026 아람글. All rights reserved.</span><span>검사 결과는 문맥에 따라 달라질 수 있습니다.</span></div></div></footer>
+<div class="site-toast" id="siteToast" role="status" aria-live="polite" aria-atomic="true"></div>
+<dialog class="guide-dialog" id="guideDialog" aria-labelledby="guideTitle" aria-describedby="guideDescription">
+  <div class="guide-dialog-head"><h2 id="guideTitle">시작하기 전에</h2><button type="button" id="closeGuide" aria-label="안내 닫기">×</button></div>
+  <p id="guideDescription">아래 순서대로 이용하시면 됩니다.</p>
+  <ol class="guide-steps" id="guideSteps">
+    <li>확인할 내용을 입력하세요.</li>
+    <li>검사 또는 검색 버튼을 누르세요.</li>
+    <li>결과와 설명을 확인하세요.</li>
+  </ol>
+  <p class="guide-disclaimer">자동 결과는 문맥에 따라 달라질 수 있으므로 중요한 문장은 근거와 함께 확인해 주세요.</p>
+  <button class="guide-confirm" type="button" id="confirmGuide">시작하기</button>
+</dialog>
+<script src="./aram-expression-search.js?v=6"></script>
+</body>
+</html>
