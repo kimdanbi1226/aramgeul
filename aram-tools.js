@@ -74,9 +74,28 @@ out.append(list);refreshSelection();
 let activeWorker=null,cancelWorker=null;
 function stopWorker(){if(cancelWorker)cancelWorker();else if(activeWorker){activeWorker.terminate();activeWorker=null}}
 function checkInWorker(text,criterion,terms,token){return new Promise((resolve,reject)=>{let w;try{w=new Worker(new URL("./lib/rules/checker-worker.js?v=19",document.baseURI))}catch(e){reject(e);return}activeWorker=w;let settled=false;const done=(error,data)=>{if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(activeWorker===w){activeWorker=null;cancelWorker=null}error?reject(error):resolve(data)};const timer=setTimeout(()=>done(Error("검사 시간 초과")),5000);cancelWorker=()=>done(Error("검사 취소"));w.onmessage=e=>{if(e.data?.token!==token)return;if(e.data.error)done(Error(e.data.error));else done(null,e.data.result)};w.onerror=()=>done(Error("백그라운드 검사기 실행 실패"));w.postMessage({text,criterion,protected_terms:terms,token})})}
+async function kiwiReview(data,text,terms,criterion){
+ // Keep the existing rules authoritative; offer independent spacing candidates only.
+ if(criterion==="academic"||terms.length||/[^가-힣 \t.,!?]/u.test(text)||text.length>500||data.edits.length||data.criterion_review?.items?.length)return data;
+ let w;
+ try{
+  const spaced=await new Promise((resolve,reject)=>{
+   w=new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"});
+   const timer=setTimeout(()=>reject(Error("Kiwi timeout")),45000);
+   w.onmessage=e=>{clearTimeout(timer);e.data.error?reject(Error(e.data.error)):resolve(e.data.spaced)};
+   w.onerror=()=>{clearTimeout(timer);reject(Error("Kiwi worker unavailable"))};
+   w.postMessage({id:1,text});
+  });
+  if(typeof spaced==="string"&&spaced!==text&&spaced.replace(/\s/g,"")===text.replace(/\s/g,"")){
+   data.criterion_review.items.push({start:0,end:text.length,text,alternative:spaced,category:"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 형태소 분석에 따른 띄어쓰기 제안입니다. 문맥을 확인한 후 적용해 주세요."});
+  }
+ }catch(e){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" Kiwi 분석을 불러오지 못했습니다. 기존 규칙 검사만 제공했습니다."}
+ finally{w?.terminate()}
+ return data;
+}
 async function run(){if(running)return;const text=source.value;if(!text.trim()){reset();showStatus("입력 필요","warning");notice("검사할 문장을 먼저 입력해 주세요.","warning");source.focus();return}if(text.length>5000){reset();showStatus("입력 범위 초과","warning");notice("한 번에 최대 5,000자까지 검사할 수 있습니다.","warning");return}if(!/[가-힣]/u.test(text)){reset();showStatus("검사 대상 아님","warning");notice("한글이 포함된 문장을 입력해 주세요.","warning");return}
 reset();running=true;const token=++serial,criterion=mode,terms=protection?.value.split(",").map(x=>x.trim()).filter(Boolean).slice(0,50)||[];showStatus("검사 중","loading");setBusy(true);out.replaceChildren();const load=node("div","checker-loading");load.append(node("span","checker-spinner"),node("span","","문장을 분석하고 있습니다…"));out.append(load);
-try{let data;try{data=await checkInWorker(text,criterion,terms,token)}catch(e){if(token!==serial)return;if(globalThis.AramV2Checker||globalThis.AramLocalChecker){data=(globalThis.AramV2Checker||globalThis.AramLocalChecker).checkText(text,{criterion,protected_terms:terms});data.criterion_review.items=data.criterion_review.items.filter(x=>x.category!=="오탈자 후보"&&x.category!=="띄어쓰기 후보");data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 백그라운드 검사 실패로 오탈자 및 추정 띄어쓰기 후보 탐색을 생략했습니다.";}else throw e}if(token!==serial)return;if(!data||typeof data.revised!=="string"||!Array.isArray(data.edits))throw Error("검사 결과 형식 오류");render(data,text,false)}catch(error){if(token!==serial)return;try{render(limited(text,terms,criterion),text,true,"자체 검사기 실행 오류")}catch{reset();showStatus("검사 실패","warning");notice("검사를 완료하지 못했습니다. 원문은 유지되었으니 다시 시도해 주세요.","warning")}}finally{if(token===serial){running=false;setBusy(false)}}}
+try{let data;try{data=await checkInWorker(text,criterion,terms,token)}catch(e){if(token!==serial)return;if(globalThis.AramV2Checker||globalThis.AramLocalChecker){data=(globalThis.AramV2Checker||globalThis.AramLocalChecker).checkText(text,{criterion,protected_terms:terms});data.criterion_review.items=data.criterion_review.items.filter(x=>x.category!=="오탈자 후보"&&x.category!=="띄어쓰기 후보");data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 백그라운드 검사 실패로 오탈자 및 추정 띄어쓰기 후보 탐색을 생략했습니다.";}else throw e}if(token!==serial)return;if(!data||typeof data.revised!=="string"||!Array.isArray(data.edits))throw Error("검사 결과 형식 오류");if(globalThis.ARAM_KIWI_ENABLED===true)data=await kiwiReview(data,text,terms,criterion);if(token!==serial)return;render(data,text,false)}catch(error){if(token!==serial)return;try{render(limited(text,terms,criterion),text,true,"자체 검사기 실행 오류")}catch{reset();showStatus("검사 실패","warning");notice("검사를 완료하지 못했습니다. 원문은 유지되었으니 다시 시도해 주세요.","warning")}}finally{if(token===serial){running=false;setBusy(false)}}}
 
 source.addEventListener("input",()=>reset());protection?.addEventListener("input",()=>reset());for(const b of opts)b.addEventListener("click",()=>{mode=b.dataset.criterion||"basic";for(const o of opts){o.classList.toggle("active",o===b);o.setAttribute("aria-pressed",String(o===b))}if(note)note.textContent=notes[mode]||notes.basic;reset()});
 check.addEventListener("click",run);
