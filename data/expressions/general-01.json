@@ -1,0 +1,4208 @@
+{
+  "schemaVersion": 1,
+  "collection": "general",
+  "source": "아람글 자체 작성",
+  "review": "검수 필요",
+  "entries": [
+    {
+      "id": "general-001",
+      "word": "가구",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "생활 공간에 놓고 사용하는 물건",
+      "examples": [
+        "새집에 가구를 들였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-002",
+      "word": "가계",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "한 집안의 경제생활이나 수입과 지출",
+      "examples": [
+        "가계의 지출을 줄였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-003",
+      "word": "가방",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건을 넣어 들거나 메는 용구",
+      "examples": [
+        "가방에 책을 넣었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-004",
+      "word": "가사",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "집안에서 하는 살림 일",
+      "examples": [
+        "가사를 함께 분담한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-005",
+      "word": "가위",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "두 날을 맞물려 물건을 자르는 도구",
+      "examples": [
+        "가위로 종이를 잘랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-006",
+      "word": "가족",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "혼인이나 혈연 등으로 맺어진 사람들",
+      "examples": [
+        "가족과 저녁을 먹었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-007",
+      "word": "가전",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "가정에서 사용하는 전기 기기",
+      "examples": [
+        "새 가전 제품을 살펴보았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-008",
+      "word": "간식",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "정해진 식사 사이에 먹는 음식",
+      "examples": [
+        "오후에 간식을 먹었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-009",
+      "word": "거실",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "집에서 가족이 함께 생활하는 방",
+      "examples": [
+        "거실에서 이야기를 나누었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-010",
+      "word": "건강",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "몸과 마음이 온전하고 양호한 상태",
+      "examples": [
+        "건강을 위해 걷는다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-011",
+      "word": "건물",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이 생활하거나 일하도록 지은 구조물",
+      "examples": [
+        "건물 입구에서 만났다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-012",
+      "word": "계단",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "높이가 다른 곳을 오르내리도록 만든 층층의 발판",
+      "examples": [
+        "계단을 천천히 올랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-013",
+      "word": "고장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "기계나 장치가 정상적으로 작동하지 않는 상태",
+      "examples": [
+        "세탁기에 고장이 났다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-014",
+      "word": "공간",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물체나 사람이 자리할 수 있는 범위",
+      "examples": [
+        "공간을 효율적으로 사용한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-015",
+      "word": "공원",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "시민의 휴식 등을 위해 마련한 장소",
+      "examples": [
+        "공원에서 산책했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-016",
+      "word": "공책",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "글씨를 쓰거나 기록하는 데 사용하는 책",
+      "examples": [
+        "공책에 일정을 적었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-017",
+      "word": "교통",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이나 물자가 오가는 일",
+      "examples": [
+        "출근 시간에는 교통이 혼잡하다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-018",
+      "word": "구두",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "가죽이나 합성 소재 등으로 만든 신",
+      "examples": [
+        "구두를 닦았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-019",
+      "word": "그릇",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식이나 물건을 담는 용기",
+      "examples": [
+        "그릇에 과일을 담았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-020",
+      "word": "금액",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "돈의 액수",
+      "examples": [
+        "결제 금액을 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-021",
+      "word": "기차",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "철도 위를 달리는 운송 수단",
+      "examples": [
+        "기차를 타고 여행했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-022",
+      "word": "냉장고",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식 등을 낮은 온도로 보관하는 기기",
+      "examples": [
+        "냉장고에 우유를 넣었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-023",
+      "word": "다리미",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "옷감의 주름을 펴는 도구",
+      "examples": [
+        "다리미로 셔츠를 폈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-024",
+      "word": "대문",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "집이나 건물의 큰 출입문",
+      "examples": [
+        "대문을 열었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-025",
+      "word": "도로",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이나 차량이 다니는 길",
+      "examples": [
+        "도로를 건넜다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-026",
+      "word": "도서관",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "책과 자료를 모아 이용할 수 있게 한 시설",
+      "examples": [
+        "도서관에서 책을 읽었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-027",
+      "word": "돈",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건의 값이나 거래에 쓰는 교환 수단",
+      "examples": [
+        "돈을 모아 여행을 갔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-028",
+      "word": "동네",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람들이 모여 사는 일정한 지역",
+      "examples": [
+        "동네를 한 바퀴 돌았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-029",
+      "word": "마당",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "집 앞뒤에 있는 평평한 빈터",
+      "examples": [
+        "마당에서 아이들이 놀았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-030",
+      "word": "마트",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "생활용품과 식료품 등을 파는 소매점",
+      "examples": [
+        "마트에서 장을 보았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-031",
+      "word": "목욕",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "몸을 물로 씻는 일",
+      "examples": [
+        "운동 후 목욕을 했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-032",
+      "word": "물건",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일정한 형태를 가진 물질적 대상",
+      "examples": [
+        "필요한 물건을 챙겼다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-033",
+      "word": "바구니",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건을 담도록 엮거나 만든 그릇",
+      "examples": [
+        "바구니에 채소를 담았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-034",
+      "word": "바닥",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물체나 공간의 가장 아래에 있는 면",
+      "examples": [
+        "바닥을 깨끗이 닦았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-035",
+      "word": "반찬",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "밥과 함께 먹는 음식",
+      "examples": [
+        "반찬을 세 가지 준비했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-036",
+      "word": "방문",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "방으로 드나드는 문",
+      "examples": [
+        "방문을 닫았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-037",
+      "word": "배낭",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "등에 메는 가방",
+      "examples": [
+        "배낭에 물을 넣었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-038",
+      "word": "보관",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건을 맡아 두거나 잘 간직하는 일",
+      "examples": [
+        "서류를 안전하게 보관했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-039",
+      "word": "부엌",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식을 만드는 공간",
+      "examples": [
+        "부엌에서 국을 끓였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-040",
+      "word": "비누",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "몸이나 물건을 씻는 데 쓰는 세정제",
+      "examples": [
+        "비누로 손을 씻었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-041",
+      "word": "상자",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건을 넣기 위해 만든 용기",
+      "examples": [
+        "상자에 책을 담았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-042",
+      "word": "생활",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이 살아가며 하는 여러 활동",
+      "examples": [
+        "규칙적인 생활을 한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-043",
+      "word": "세탁",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "옷이나 천의 때를 씻어 내는 일",
+      "examples": [
+        "주말에 세탁을 했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-044",
+      "word": "소금",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "짠맛을 내는 데 쓰는 물질",
+      "examples": [
+        "국에 소금을 넣었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-045",
+      "word": "소파",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 사람이 앉을 수 있게 만든 안락한 의자",
+      "examples": [
+        "소파에 앉아 쉬었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-046",
+      "word": "수건",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "몸의 물기 등을 닦는 천",
+      "examples": [
+        "수건으로 손을 닦았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-047",
+      "word": "숟가락",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식을 떠먹는 도구",
+      "examples": [
+        "숟가락으로 국을 먹었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-048",
+      "word": "식사",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식을 먹는 일 또는 그 음식",
+      "examples": [
+        "식사 시간을 정했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-049",
+      "word": "신발",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "발을 보호하기 위해 신는 물건",
+      "examples": [
+        "신발을 갈아 신었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-050",
+      "word": "쓰레기",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "쓸모가 없어 버리는 물건",
+      "examples": [
+        "쓰레기를 분리해서 버렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-051",
+      "word": "안경",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "시력을 보완하거나 눈을 보호하는 기구",
+      "examples": [
+        "안경을 쓰고 책을 읽었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-052",
+      "word": "약속",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "앞으로 할 일을 미리 정하는 일",
+      "examples": [
+        "친구와 약속을 잡았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-053",
+      "word": "옷장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "옷을 넣어 두는 가구",
+      "examples": [
+        "옷장에 코트를 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-054",
+      "word": "우산",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "비나 햇빛을 막기 위해 펼쳐 드는 물건",
+      "examples": [
+        "우산을 챙겼다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-055",
+      "word": "운동",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "건강 등을 위해 몸을 움직이는 활동",
+      "examples": [
+        "매일 운동을 한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-056",
+      "word": "의자",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이 앉을 수 있도록 만든 가구",
+      "examples": [
+        "의자를 당겨 앉았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-057",
+      "word": "이불",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "잠잘 때 몸을 덮는 침구",
+      "examples": [
+        "이불을 정리했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-058",
+      "word": "일정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "앞으로 할 일을 시간에 따라 정한 계획",
+      "examples": [
+        "일정을 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-059",
+      "word": "장갑",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "손을 보호하거나 따뜻하게 하기 위해 끼는 물건",
+      "examples": [
+        "장갑을 끼고 밖에 나갔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-060",
+      "word": "장난감",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "놀이에 사용하는 물건",
+      "examples": [
+        "장난감을 정리했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-061",
+      "word": "저녁",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "해가 질 무렵 또는 그때 먹는 식사",
+      "examples": [
+        "저녁에 만났다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-062",
+      "word": "전화",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "멀리 있는 사람과 음성으로 통화하는 수단",
+      "examples": [
+        "친구에게 전화를 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-063",
+      "word": "접시",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식을 담는 납작한 그릇",
+      "examples": [
+        "접시에 빵을 올렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-064",
+      "word": "주방",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "음식을 준비하고 만드는 공간",
+      "examples": [
+        "주방을 정리했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-065",
+      "word": "지갑",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "돈이나 카드 등을 넣는 작은 물건",
+      "examples": [
+        "지갑을 꺼냈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-066",
+      "word": "창문",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "빛과 바람이 통하도록 벽에 만든 개구부와 그 문",
+      "examples": [
+        "창문을 열었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-067",
+      "word": "책상",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "읽기나 쓰기 등의 작업을 하는 가구",
+      "examples": [
+        "책상에서 공부했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-068",
+      "word": "청소",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "먼지나 더러운 것을 없애 깨끗하게 하는 일",
+      "examples": [
+        "방 청소를 했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-069",
+      "word": "침대",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "누워서 자거나 쉬도록 만든 가구",
+      "examples": [
+        "침대에 누웠다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-070",
+      "word": "택배",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건을 맡아 지정된 곳까지 배달하는 서비스",
+      "examples": [
+        "택배가 도착했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-071",
+      "word": "통로",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이나 물건이 지나갈 수 있는 길",
+      "examples": [
+        "통로를 비워 두었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-072",
+      "word": "휴대전화",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "가지고 다니며 통화할 수 있는 전화기",
+      "examples": [
+        "휴대전화를 충전했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-073",
+      "word": "휴식",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "하던 일을 멈추고 쉬는 일",
+      "examples": [
+        "잠시 휴식을 취했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-074",
+      "word": "하늘",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "땅 위로 보이는 넓은 공간",
+      "examples": [
+        "하늘을 올려다보았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-075",
+      "word": "구름",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대기 중에 작은 물방울이나 얼음 알갱이가 모인 것",
+      "examples": [
+        "구름이 천천히 흘러갔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-076",
+      "word": "바람",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "공기가 움직이는 현상",
+      "examples": [
+        "시원한 바람이 불었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-077",
+      "word": "햇빛",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "해에서 나오는 빛",
+      "examples": [
+        "햇빛이 창가에 들었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-078",
+      "word": "그늘",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "빛이 가려져 어두워진 곳",
+      "examples": [
+        "나무 그늘에서 쉬었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-079",
+      "word": "아침",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "하루가 시작되는 무렵",
+      "examples": [
+        "아침에 일찍 일어났다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-080",
+      "word": "계절",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "한 해를 기후의 특징에 따라 나눈 시기",
+      "examples": [
+        "계절이 바뀌었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-081",
+      "word": "봄",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "겨울과 여름 사이의 계절",
+      "examples": [
+        "봄에 꽃이 피었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-082",
+      "word": "여름",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "봄과 가을 사이의 더운 계절",
+      "examples": [
+        "여름에는 해가 길다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-083",
+      "word": "가을",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여름과 겨울 사이의 계절",
+      "examples": [
+        "가을에 단풍이 들었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-084",
+      "word": "겨울",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "가을과 봄 사이의 추운 계절",
+      "examples": [
+        "겨울에 눈이 내렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-085",
+      "word": "날씨",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어느 때 어느 곳의 대기 상태",
+      "examples": [
+        "오늘은 날씨가 맑다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-086",
+      "word": "기온",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "공기의 온도",
+      "examples": [
+        "낮 기온이 올랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-087",
+      "word": "안개",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "지표 부근에 작은 물방울이 떠 있는 현상",
+      "examples": [
+        "안개가 짙게 끼었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-088",
+      "word": "이슬",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "공기 중 수증기가 물체 표면에 응결한 물방울",
+      "examples": [
+        "풀잎에 이슬이 맺혔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-089",
+      "word": "서리",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "수증기가 차가운 표면에서 얼음 결정으로 맺힌 것",
+      "examples": [
+        "밭에 서리가 내렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-090",
+      "word": "소나기",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "갑자기 세차게 내리다가 그치는 비",
+      "examples": [
+        "갑자기 소나기가 쏟아졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-091",
+      "word": "폭우",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "매우 세차게 내리는 비",
+      "examples": [
+        "폭우로 길이 잠겼다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-092",
+      "word": "가뭄",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "오랫동안 비가 내리지 않아 물이 부족한 상태",
+      "examples": [
+        "가뭄이 이어졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-093",
+      "word": "홍수",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물이 크게 불어나 땅을 덮는 현상",
+      "examples": [
+        "홍수에 대비했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-094",
+      "word": "파도",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물 표면에 일어나는 물결",
+      "examples": [
+        "파도가 해안에 밀려왔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-095",
+      "word": "바다",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "육지를 둘러싼 넓은 짠물의 영역",
+      "examples": [
+        "바다를 바라보았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-096",
+      "word": "강물",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "강을 따라 흐르는 물",
+      "examples": [
+        "강물이 불어났다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-097",
+      "word": "호수",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "육지에 둘러싸인 비교적 넓은 물",
+      "examples": [
+        "호수 주변을 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-098",
+      "word": "산맥",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 산이 길게 이어진 지형",
+      "examples": [
+        "산맥을 따라 길이 이어졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-099",
+      "word": "골짜기",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "산과 산 사이의 깊게 팬 곳",
+      "examples": [
+        "골짜기로 물이 흘렀다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-100",
+      "word": "언덕",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "낮고 완만하게 높아진 땅",
+      "examples": [
+        "언덕을 올라갔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-101",
+      "word": "들판",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "넓게 펼쳐진 평평한 땅",
+      "examples": [
+        "들판에 풀이 자랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-102",
+      "word": "숲",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "나무가 많이 모여 자라는 곳",
+      "examples": [
+        "숲길을 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-103",
+      "word": "나뭇잎",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "나무에 달린 잎",
+      "examples": [
+        "나뭇잎이 떨어졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-104",
+      "word": "뿌리",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "식물을 지탱하고 물과 양분을 흡수하는 기관",
+      "examples": [
+        "뿌리가 땅속으로 자랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-105",
+      "word": "꽃잎",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "꽃을 이루는 잎 모양의 부분",
+      "examples": [
+        "꽃잎이 바람에 날렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-106",
+      "word": "열매",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "식물에서 씨를 둘러싸거나 포함하는 구조",
+      "examples": [
+        "나무에 열매가 맺혔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-107",
+      "word": "씨앗",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "식물이 번식하는 데 쓰는 씨",
+      "examples": [
+        "씨앗을 심었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-108",
+      "word": "풀밭",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "풀이 많이 자란 땅",
+      "examples": [
+        "풀밭에 앉았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-109",
+      "word": "흙",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "땅 표면을 이루는 물질",
+      "examples": [
+        "화분에 흙을 채웠다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-110",
+      "word": "모래",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "잘게 부서진 암석이나 광물의 알갱이",
+      "examples": [
+        "모래 위를 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-111",
+      "word": "자갈",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "모래보다 굵은 작은 돌",
+      "examples": [
+        "자갈길을 지나갔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-112",
+      "word": "해안",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "바다와 육지가 만나는 지역",
+      "examples": [
+        "해안을 따라 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-113",
+      "word": "섬",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사방이 물로 둘러싸인 육지",
+      "examples": [
+        "배를 타고 섬에 갔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-114",
+      "word": "동굴",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "땅이나 바위 속에 생긴 빈 공간",
+      "examples": [
+        "동굴 안을 살펴보았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-115",
+      "word": "폭포",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "높은 곳에서 떨어지는 물줄기",
+      "examples": [
+        "폭포 소리가 크게 들렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-116",
+      "word": "물줄기",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "줄기처럼 이어져 흐르는 물",
+      "examples": [
+        "물줄기가 바위 사이로 흘렀다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-117",
+      "word": "지평선",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "평평한 지표와 하늘이 맞닿아 보이는 선",
+      "examples": [
+        "지평선 너머로 해가 졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-118",
+      "word": "수평선",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "바다 등의 물 표면과 하늘이 맞닿아 보이는 선",
+      "examples": [
+        "수평선에 배가 보였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-119",
+      "word": "별빛",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "별에서 오는 빛",
+      "examples": [
+        "별빛이 밤하늘을 비추었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-120",
+      "word": "달빛",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "달이 반사하는 햇빛",
+      "examples": [
+        "달빛 아래를 걸었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-121",
+      "word": "노을",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "해가 뜨거나 질 무렵 하늘이 붉게 물드는 현상",
+      "examples": [
+        "저녁 노을이 아름다웠다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-122",
+      "word": "무지개",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "빛이 물방울에 굴절되고 반사되어 나타나는 색띠",
+      "examples": [
+        "비가 그친 뒤 무지개가 떴다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-123",
+      "word": "천둥",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "번개로 인해 발생하는 큰 소리",
+      "examples": [
+        "밤에 천둥이 울렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-124",
+      "word": "번개",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대기 중 전기 방전으로 발생하는 빛",
+      "examples": [
+        "번개가 번쩍였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-125",
+      "word": "기쁨",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "마음이 즐겁고 만족스러운 느낌",
+      "examples": [
+        "합격 소식에 기쁨을 느꼈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-126",
+      "word": "슬픔",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "마음이 아프고 서러운 느낌",
+      "examples": [
+        "이별의 슬픔을 나누었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-127",
+      "word": "기대",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "앞으로 어떤 일이 이루어지기를 바라는 마음",
+      "examples": [
+        "새로운 시작에 기대가 컸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-128",
+      "word": "걱정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "좋지 않은 일이 생길까 마음을 쓰는 것",
+      "examples": [
+        "시험 결과가 걱정되었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-129",
+      "word": "불안",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "마음이 편하지 않고 조마조마한 상태",
+      "examples": [
+        "낯선 환경에서 불안을 느꼈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-130",
+      "word": "안도",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "걱정이 사라져 마음이 놓이는 것",
+      "examples": [
+        "무사하다는 말에 안도했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-131",
+      "word": "용기",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "두려움에도 불구하고 행동할 수 있는 마음의 힘",
+      "examples": [
+        "용기를 내어 도전했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-132",
+      "word": "인내",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "괴로움이나 어려움을 참고 견디는 일",
+      "examples": [
+        "인내가 필요한 과정이었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-133",
+      "word": "신뢰",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상대나 어떤 사실을 믿고 의지하는 마음",
+      "examples": [
+        "서로의 신뢰를 쌓았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-134",
+      "word": "존중",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "가치나 인격을 소중하게 여기고 대하는 일",
+      "examples": [
+        "다른 의견을 존중한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-135",
+      "word": "배려",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다른 사람의 사정이나 마음을 헤아리는 일",
+      "examples": [
+        "작은 배려에 고마움을 느꼈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-136",
+      "word": "공감",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다른 사람의 생각이나 감정을 함께 느끼는 일",
+      "examples": [
+        "그의 고민에 공감했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-137",
+      "word": "이해",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사물의 의미나 상대의 사정을 알아차리는 일",
+      "examples": [
+        "설명을 듣고 이해했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-138",
+      "word": "감사",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "고마운 마음 또는 그 마음을 표현하는 일",
+      "examples": [
+        "도움에 감사를 전했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-139",
+      "word": "미안함",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "잘못이나 불편을 끼친 일에 대해 느끼는 마음",
+      "examples": [
+        "미안함을 표현했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-140",
+      "word": "후회",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "지난 행동이나 선택을 돌이켜 뉘우치는 마음",
+      "examples": [
+        "결정을 후회했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-141",
+      "word": "만족",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "기대나 바람이 충족되어 흡족한 상태",
+      "examples": [
+        "결과에 만족했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-142",
+      "word": "자신감",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "스스로의 능력을 믿는 마음",
+      "examples": [
+        "연습을 통해 자신감을 얻었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-143",
+      "word": "호기심",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "새롭거나 낯선 것을 알고 싶어 하는 마음",
+      "examples": [
+        "호기심을 가지고 질문했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-144",
+      "word": "관심",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 대상에 마음이나 주의를 기울이는 일",
+      "examples": [
+        "환경 문제에 관심을 가졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-145",
+      "word": "집중",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "마음이나 힘을 한 대상에 모으는 일",
+      "examples": [
+        "공부에 집중했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-146",
+      "word": "피로",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "몸이나 마음이 지쳐 있는 상태",
+      "examples": [
+        "충분히 쉬어 피로를 풀었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-147",
+      "word": "긴장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "마음이 팽팽해지거나 몸이 굳는 상태",
+      "examples": [
+        "발표 전에 긴장했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-148",
+      "word": "평온",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "마음이나 상황이 조용하고 안정된 상태",
+      "examples": [
+        "평온을 되찾았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-149",
+      "word": "행복",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "삶에 만족하여 즐거움을 느끼는 상태",
+      "examples": [
+        "소소한 행복을 느꼈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-150",
+      "word": "외로움",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "함께할 사람이 없어 쓸쓸한 느낌",
+      "examples": [
+        "외로움을 달래려 산책했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-151",
+      "word": "그리움",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "멀리 있거나 지나간 대상을 보고 싶어 하는 마음",
+      "examples": [
+        "고향에 대한 그리움이 커졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-152",
+      "word": "애정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대상을 아끼고 사랑하는 마음",
+      "examples": [
+        "반려동물에게 애정을 쏟았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-153",
+      "word": "우정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "친구 사이의 정이나 사랑",
+      "examples": [
+        "오랜 우정을 지켰다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-154",
+      "word": "친절",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상대에게 정답고 다정하게 대하는 태도",
+      "examples": [
+        "친절한 안내를 받았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-155",
+      "word": "갈등",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "의견이나 이해관계가 충돌하는 상태",
+      "examples": [
+        "대화로 갈등을 해결했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-156",
+      "word": "화해",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다툼을 풀고 다시 사이좋게 지내는 일",
+      "examples": [
+        "두 사람은 화해했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-157",
+      "word": "소통",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "뜻이나 생각을 서로 주고받는 일",
+      "examples": [
+        "팀원들과 원활하게 소통했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-158",
+      "word": "대화",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "서로 이야기를 주고받는 일",
+      "examples": [
+        "충분한 대화를 나누었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-159",
+      "word": "의견",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 문제에 대한 생각이나 판단",
+      "examples": [
+        "회의에서 의견을 밝혔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-160",
+      "word": "질문",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "모르는 것을 알아보기 위해 묻는 말",
+      "examples": [
+        "설명 후 질문을 받았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-161",
+      "word": "답변",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "질문에 대해 대답하는 말이나 글",
+      "examples": [
+        "문의에 답변했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-162",
+      "word": "조언",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "도움이 되도록 말로 의견을 전하는 일",
+      "examples": [
+        "선배의 조언을 들었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-163",
+      "word": "격려",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "힘이나 용기를 북돋아 주는 일",
+      "examples": [
+        "동료를 격려했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-164",
+      "word": "칭찬",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "좋은 점을 들어 높이 평가하는 말이나 행동",
+      "examples": [
+        "노력을 칭찬했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-165",
+      "word": "비판",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "잘잘못이나 타당성을 따져 판단하는 일",
+      "examples": [
+        "근거를 들어 비판했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-166",
+      "word": "사과",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "잘못을 인정하고 용서를 구하는 일",
+      "examples": [
+        "실수에 대해 사과했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-167",
+      "word": "협력",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "힘을 합하여 일을 하는 것",
+      "examples": [
+        "서로 협력하여 문제를 풀었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-168",
+      "word": "책임",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "맡은 일이나 행동에 대해 져야 하는 의무",
+      "examples": [
+        "자신의 책임을 다했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-169",
+      "word": "신념",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "옳다고 굳게 믿는 생각",
+      "examples": [
+        "신념을 지켰다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-170",
+      "word": "태도",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 대상이나 상황을 대하는 자세",
+      "examples": [
+        "성실한 태도로 임했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-171",
+      "word": "습관",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "반복하여 익숙해진 행동 방식",
+      "examples": [
+        "독서 습관을 들였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-172",
+      "word": "성격",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람의 비교적 지속적인 심리적 특성",
+      "examples": [
+        "서로 성격이 달랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-173",
+      "word": "개성",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다른 사람과 구별되는 고유한 특성",
+      "examples": [
+        "개성을 살린 작품이다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-174",
+      "word": "가치",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 대상이 지닌 중요성이나 쓸모",
+      "examples": [
+        "경험의 가치를 깨달았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-175",
+      "word": "목표",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "이루고자 정한 대상이나 상태",
+      "examples": [
+        "올해의 목표를 세웠다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-176",
+      "word": "계획",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "앞으로 할 일을 미리 정한 내용",
+      "examples": [
+        "구체적인 계획을 마련했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-177",
+      "word": "준비",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "앞으로 있을 일을 위해 미리 갖추는 일",
+      "examples": [
+        "발표를 준비했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-178",
+      "word": "실행",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "정한 일을 실제로 행하는 것",
+      "examples": [
+        "계획을 실행했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-179",
+      "word": "결과",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일이 이루어진 뒤 나타난 상태",
+      "examples": [
+        "결과를 살펴보았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-180",
+      "word": "과정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일이 시작되어 진행되는 여러 단계",
+      "examples": [
+        "과정을 기록했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-181",
+      "word": "경험",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "실제로 보고 듣고 겪은 일",
+      "examples": [
+        "새로운 경험을 쌓았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-182",
+      "word": "기회",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일을 하기에 알맞은 때나 상황",
+      "examples": [
+        "좋은 기회를 얻었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-183",
+      "word": "도전",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어렵거나 새로운 일에 맞서 시도하는 것",
+      "examples": [
+        "새로운 분야에 도전했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-184",
+      "word": "성장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "크기나 능력 등이 자라거나 발전하는 일",
+      "examples": [
+        "경험을 통해 성장했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-185",
+      "word": "발전",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "이전보다 더 나은 상태로 나아가는 일",
+      "examples": [
+        "기술이 발전했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-186",
+      "word": "변화",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상태나 성질이 이전과 달라지는 일",
+      "examples": [
+        "환경의 변화를 관찰했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-187",
+      "word": "선택",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 대상 가운데 하나 이상을 고르는 일",
+      "examples": [
+        "신중하게 선택했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-188",
+      "word": "결정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 가능성을 고려하여 뜻을 정하는 일",
+      "examples": [
+        "최종 결정을 내렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-189",
+      "word": "판단",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사물의 성질이나 옳고 그름을 생각하여 정하는 일",
+      "examples": [
+        "자료를 보고 판단했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-190",
+      "word": "비교",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "둘 이상의 대상을 견주어 차이와 공통점을 살피는 일",
+      "examples": [
+        "두 제품을 비교했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-191",
+      "word": "분석",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대상을 여러 요소로 나누어 살피는 일",
+      "examples": [
+        "자료를 분석했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-192",
+      "word": "관찰",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대상이나 현상을 자세히 살펴보는 일",
+      "examples": [
+        "식물의 변화를 관찰했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-193",
+      "word": "기록",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사실이나 내용을 글 등으로 남기는 일",
+      "examples": [
+        "회의 내용을 기록했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-194",
+      "word": "정보",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 사실이나 상황에 관한 내용",
+      "examples": [
+        "필요한 정보를 모았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-195",
+      "word": "자료",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "판단이나 연구에 도움이 되는 재료",
+      "examples": [
+        "발표 자료를 준비했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-196",
+      "word": "지식",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "배우거나 경험하여 알고 있는 내용",
+      "examples": [
+        "지식을 쌓았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-197",
+      "word": "교육",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "지식이나 기능 등을 가르치고 기르는 활동",
+      "examples": [
+        "교육 프로그램에 참여했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-198",
+      "word": "학습",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "배우고 익히는 활동",
+      "examples": [
+        "꾸준히 학습한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-199",
+      "word": "연습",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "능력을 기르기 위해 반복하여 해 보는 일",
+      "examples": [
+        "발음을 연습했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-200",
+      "word": "복습",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "배운 내용을 다시 익히는 일",
+      "examples": [
+        "수업 후 복습했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-201",
+      "word": "예습",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "배울 내용을 미리 공부하는 일",
+      "examples": [
+        "내일 수업을 예습했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-202",
+      "word": "독서",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "책을 읽는 일",
+      "examples": [
+        "독서를 즐긴다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-203",
+      "word": "문장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "생각이나 내용을 나타내는 언어의 단위",
+      "examples": [
+        "짧은 문장을 작성했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-204",
+      "word": "문단",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 문장으로 이루어진 글의 내용 단위",
+      "examples": [
+        "문단을 나누었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-205",
+      "word": "제목",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "글이나 작품의 내용을 나타내는 이름",
+      "examples": [
+        "글의 제목을 정했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-206",
+      "word": "본문",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "글의 중심 내용이 담긴 부분",
+      "examples": [
+        "본문을 읽었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-207",
+      "word": "요약",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "내용의 중요한 부분을 간추리는 일",
+      "examples": [
+        "기사의 내용을 요약했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-208",
+      "word": "설명",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "내용을 알기 쉽게 풀어 말하는 일",
+      "examples": [
+        "사용 방법을 설명했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-209",
+      "word": "사례",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일에 해당하는 구체적인 예",
+      "examples": [
+        "유사한 사례를 찾았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-210",
+      "word": "근거",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "판단이나 주장에 바탕이 되는 내용",
+      "examples": [
+        "주장의 근거를 제시했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-211",
+      "word": "주장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "자신의 생각이나 의견을 내세우는 일",
+      "examples": [
+        "주장을 분명하게 밝혔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-212",
+      "word": "논리",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "생각이나 주장이 이치에 맞게 이어지는 구조",
+      "examples": [
+        "논리의 흐름을 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-213",
+      "word": "맥락",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사건이나 말의 앞뒤 관계와 흐름",
+      "examples": [
+        "문장의 맥락을 고려했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-214",
+      "word": "의미",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "말이나 행동 등이 나타내는 뜻",
+      "examples": [
+        "표현의 의미를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-215",
+      "word": "표현",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "생각이나 감정을 말이나 글 등으로 나타내는 일",
+      "examples": [
+        "정확한 표현을 골랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-216",
+      "word": "어휘",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 언어나 영역에서 사용하는 낱말의 집합",
+      "examples": [
+        "어휘를 늘렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-217",
+      "word": "문법",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "말과 글이 구성되는 규칙과 체계",
+      "examples": [
+        "문법을 공부했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-218",
+      "word": "발음",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "말소리를 내는 일이나 그 소리",
+      "examples": [
+        "정확한 발음을 익혔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-219",
+      "word": "철자",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "글자를 일정한 방식으로 적는 일이나 그 표기",
+      "examples": [
+        "철자를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-220",
+      "word": "번역",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "한 언어의 내용을 다른 언어로 옮기는 일",
+      "examples": [
+        "문서를 번역했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-221",
+      "word": "문서",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "내용을 글이나 기호로 기록한 자료",
+      "examples": [
+        "문서를 작성했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-222",
+      "word": "보고서",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일이나 조사 결과 등을 정리하여 보고하는 글",
+      "examples": [
+        "보고서를 제출했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-223",
+      "word": "회의",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 사람이 모여 의논하는 일",
+      "examples": [
+        "오전에 회의를 했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-224",
+      "word": "발표",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 내용을 여러 사람에게 알리는 일",
+      "examples": [
+        "연구 결과를 발표했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-225",
+      "word": "업무",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "직장에서 맡아 처리하는 일",
+      "examples": [
+        "업무를 마쳤다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-226",
+      "word": "협의",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 사람이 서로 의논하는 일",
+      "examples": [
+        "일정을 협의했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-227",
+      "word": "합의",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 사람이 의견을 모아 같은 결론에 이르는 일",
+      "examples": [
+        "조건에 합의했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-228",
+      "word": "요청",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상대에게 어떤 일을 해 달라고 청하는 일",
+      "examples": [
+        "자료를 요청했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-229",
+      "word": "문의",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "궁금한 사항을 묻는 일",
+      "examples": [
+        "서비스 이용 방법을 문의했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-230",
+      "word": "안내",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "알아야 할 내용이나 가야 할 방향을 알려 주는 일",
+      "examples": [
+        "이용 절차를 안내했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-231",
+      "word": "제안",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "의견이나 방안을 내놓는 일",
+      "examples": [
+        "새로운 방향을 제안했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-232",
+      "word": "승인",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일을 인정하거나 허락하는 일",
+      "examples": [
+        "계획을 승인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-233",
+      "word": "확인",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "내용이나 사실이 맞는지 살펴보는 일",
+      "examples": [
+        "주소를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-234",
+      "word": "점검",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상태를 하나하나 살펴보는 일",
+      "examples": [
+        "기계를 점검했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-235",
+      "word": "수정",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "잘못되거나 부적절한 부분을 고치는 일",
+      "examples": [
+        "문장을 수정했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-236",
+      "word": "보완",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "부족한 부분을 채워 완전하게 만드는 일",
+      "examples": [
+        "설명을 보완했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-237",
+      "word": "개선",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "좋지 않은 상태를 더 좋게 고치는 일",
+      "examples": [
+        "사용 경험을 개선했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-238",
+      "word": "보류",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "결정을 당장 내리지 않고 미루어 두는 일",
+      "examples": [
+        "판단을 보류했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-239",
+      "word": "완료",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일을 끝까지 마친 상태",
+      "examples": [
+        "작업을 완료했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-240",
+      "word": "진행",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일이 계속되어 앞으로 나아가는 일",
+      "examples": [
+        "프로젝트를 진행했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-241",
+      "word": "기한",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일을 마쳐야 하는 일정한 때",
+      "examples": [
+        "제출 기한을 지켰다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-242",
+      "word": "예산",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "수입과 지출 등을 미리 계산한 계획",
+      "examples": [
+        "예산을 편성했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-243",
+      "word": "비용",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일을 하는 데 드는 돈",
+      "examples": [
+        "비용을 계산했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-244",
+      "word": "계약",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "당사자 사이에 권리와 의무 등을 정하는 합의",
+      "examples": [
+        "계약을 체결했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-245",
+      "word": "거래",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건이나 서비스 등을 주고받는 일",
+      "examples": [
+        "거래 내역을 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-246",
+      "word": "수입",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "돈이나 재화 등이 들어오는 일 또는 그 액수",
+      "examples": [
+        "월별 수입을 정리했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-247",
+      "word": "지출",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "돈을 내어 쓰는 일",
+      "examples": [
+        "불필요한 지출을 줄였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-248",
+      "word": "재고",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "판매 등을 위해 남겨 둔 물품",
+      "examples": [
+        "재고를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-249",
+      "word": "배송",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건을 보내거나 배달하는 일",
+      "examples": [
+        "상품 배송을 요청했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-250",
+      "word": "품질",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건이나 서비스 등이 지닌 특성의 수준",
+      "examples": [
+        "제품의 품질을 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-251",
+      "word": "수량",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "물건의 많고 적음을 나타내는 양",
+      "examples": [
+        "주문 수량을 정했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-252",
+      "word": "가격",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상품이나 서비스의 가치를 돈으로 나타낸 액수",
+      "examples": [
+        "가격을 비교했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-253",
+      "word": "시장",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상품이나 서비스의 거래가 이루어지는 곳이나 체계",
+      "examples": [
+        "시장의 변화를 살폈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-254",
+      "word": "고객",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상품이나 서비스를 이용하거나 구매하는 사람",
+      "examples": [
+        "고객의 의견을 들었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-255",
+      "word": "제품",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "만들어 낸 물품",
+      "examples": [
+        "신제품을 소개했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-256",
+      "word": "서비스",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다른 사람에게 제공하는 편의나 활동",
+      "examples": [
+        "서비스를 이용했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-257",
+      "word": "브랜드",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "상품이나 조직을 구별하고 인식하게 하는 명칭이나 정체성",
+      "examples": [
+        "브랜드의 특징을 설명했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-258",
+      "word": "디자인",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "목적에 맞게 형태나 기능 등을 계획하고 구성하는 일",
+      "examples": [
+        "제품 디자인을 개선했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-259",
+      "word": "색상",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "색이 지닌 종류나 빛깔",
+      "examples": [
+        "색상을 선택했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-260",
+      "word": "형태",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사물의 생김새나 구조",
+      "examples": [
+        "형태를 단순하게 만들었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-261",
+      "word": "구성",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 요소를 모아 하나의 전체를 만드는 일",
+      "examples": [
+        "화면 구성을 변경했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-262",
+      "word": "배치",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이나 물건 등을 일정한 위치에 놓는 일",
+      "examples": [
+        "버튼의 배치를 조정했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-263",
+      "word": "균형",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 요소 사이의 힘이나 비중이 고르게 유지되는 상태",
+      "examples": [
+        "전체 균형을 고려했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-264",
+      "word": "비율",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "두 양이나 수 사이의 상대적인 관계",
+      "examples": [
+        "가로와 세로의 비율을 맞췄다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-265",
+      "word": "대비",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "서로 다른 성질을 견주어 차이를 두드러지게 하는 일",
+      "examples": [
+        "색의 대비를 높였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-266",
+      "word": "여백",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "글이나 그림 등이 배치되지 않은 빈 부분",
+      "examples": [
+        "본문 주변에 여백을 두었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-267",
+      "word": "정렬",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 대상을 일정한 기준에 따라 가지런히 배열하는 일",
+      "examples": [
+        "글자를 왼쪽으로 정렬했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-268",
+      "word": "가독성",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "글을 읽고 이해하기 쉬운 정도",
+      "examples": [
+        "문서의 가독성을 높였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-269",
+      "word": "접근성",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대상이나 서비스를 이용하기 쉬운 정도",
+      "examples": [
+        "웹 접근성을 고려했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-270",
+      "word": "편의성",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사용하거나 이용하기 편리한 정도",
+      "examples": [
+        "사용 편의성을 개선했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-271",
+      "word": "기능",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "대상이 수행할 수 있는 작용이나 역할",
+      "examples": [
+        "검색 기능을 추가했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-272",
+      "word": "구조",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 부분이 서로 관계를 맺어 이루는 짜임",
+      "examples": [
+        "정보 구조를 정리했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-273",
+      "word": "환경",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사람이나 사물을 둘러싼 조건",
+      "examples": [
+        "작업 환경을 개선했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-274",
+      "word": "자원",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 목적에 활용할 수 있는 물질이나 수단",
+      "examples": [
+        "자원을 절약했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-275",
+      "word": "에너지",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일을 할 수 있는 능력",
+      "examples": [
+        "에너지 소비를 줄였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-276",
+      "word": "기술",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일을 수행하는 데 필요한 지식이나 방법",
+      "examples": [
+        "새로운 기술을 배웠다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-277",
+      "word": "방법",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "목적을 이루기 위해 사용하는 절차나 수단",
+      "examples": [
+        "다른 방법을 시도했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-278",
+      "word": "원리",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "사물이나 현상이 이루어지는 기본적인 이치",
+      "examples": [
+        "작동 원리를 설명했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-279",
+      "word": "원인",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일이 생기게 한 이유",
+      "examples": [
+        "문제의 원인을 찾았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-280",
+      "word": "현상",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "겉으로 나타나 관찰할 수 있는 모습이나 일",
+      "examples": [
+        "특이한 현상을 관찰했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-281",
+      "word": "특징",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다른 대상과 구별되는 성질이나 모습",
+      "examples": [
+        "제품의 특징을 설명했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-282",
+      "word": "차이",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "서로 같지 않은 점",
+      "examples": [
+        "두 결과의 차이를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-283",
+      "word": "공통점",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "여러 대상에 함께 나타나는 특성",
+      "examples": [
+        "공통점을 찾아 정리했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-284",
+      "word": "문제",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "해결하거나 답을 찾아야 할 사항",
+      "examples": [
+        "문제를 해결했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-285",
+      "word": "해결",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "문제나 어려움을 풀어 없애는 일",
+      "examples": [
+        "오류를 해결했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-286",
+      "word": "대안",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "기존 방안을 대신할 수 있는 선택지",
+      "examples": [
+        "새로운 대안을 마련했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-287",
+      "word": "효과",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 작용으로 나타나는 결과",
+      "examples": [
+        "운동의 효과를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-288",
+      "word": "효율",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "투입한 것에 비해 얻은 성과의 정도",
+      "examples": [
+        "업무 효율을 높였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-289",
+      "word": "성과",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "노력이나 활동을 통해 얻은 결과",
+      "examples": [
+        "연구 성과를 발표했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-290",
+      "word": "기준",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "판단이나 평가의 바탕이 되는 조건",
+      "examples": [
+        "평가 기준을 정했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-291",
+      "word": "범위",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일이 미치는 한계나 영역",
+      "examples": [
+        "검사 범위를 확인했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-292",
+      "word": "조건",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일이 성립하거나 진행되는 데 필요한 사항",
+      "examples": [
+        "필요한 조건을 갖췄다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-293",
+      "word": "상황",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "일이 진행되고 있는 형편이나 상태",
+      "examples": [
+        "상황에 맞게 대응했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-294",
+      "word": "가능성",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "어떤 일이 이루어질 수 있는 성질이나 정도",
+      "examples": [
+        "성공 가능성을 살폈다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-295",
+      "word": "위험",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "손해나 해를 입을 가능성이 있는 상태",
+      "examples": [
+        "위험을 줄이는 방법을 찾았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-296",
+      "word": "안전",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "위험이나 사고로부터 보호된 상태",
+      "examples": [
+        "안전을 우선했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-297",
+      "word": "균형감",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "서로 다른 요소를 고르게 판단하거나 조절하는 감각",
+      "examples": [
+        "균형감을 갖춘 시각이다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-298",
+      "word": "일상",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "날마다 반복되는 평범한 생활",
+      "examples": [
+        "일상으로 돌아왔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-299",
+      "word": "취미",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "즐거움을 위해 여가에 하는 활동",
+      "examples": [
+        "독서를 취미로 삼았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "general-300",
+      "word": "여행",
+      "category": "단어",
+      "pos": "명사",
+      "definition": "다른 지역이나 장소로 떠나는 일",
+      "examples": [
+        "가족과 여행을 떠났다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    }
+  ]
+}

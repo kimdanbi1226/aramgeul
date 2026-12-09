@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": 1,
+  "collection": "business",
+  "entries": [
+    {
+      "id": "business-001",
+      "word": "검토 부탁드립니다",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "상대에게 검토를 요청하는 정중한 표현입니다.",
+      "examples": [
+        "첨부한 시안을 검토해 주시기 바랍니다."
+      ],
+      "aliases": [],
+      "related": [
+        "검토해 주시기 바랍니다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "검토해 주시기 바랍니다"
+    },
+    {
+      "id": "business-002",
+      "word": "회신 부탁드립니다",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "답변이 필요할 때 요청 내용을 명확히 전달합니다.",
+      "examples": [
+        "금요일까지 의견을 회신해 주시면 감사하겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "의견을 회신해 주시면 감사하겠습니다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "의견을 회신해 주시면 감사하겠습니다"
+    },
+    {
+      "id": "business-003",
+      "word": "확인 부탁드립니다",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "확인할 대상과 필요한 조치를 함께 제시하면 명확합니다.",
+      "examples": [
+        "첨부 자료의 수량을 확인해 주시기 바랍니다."
+      ],
+      "aliases": [],
+      "related": [
+        "확인해 주시기 바랍니다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "확인해 주시기 바랍니다"
+    },
+    {
+      "id": "business-004",
+      "word": "참고 부탁드립니다",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "참고 자료의 용도를 안내하는 표현입니다.",
+      "examples": [
+        "변경된 일정을 업무에 참고해 주시기 바랍니다."
+      ],
+      "aliases": [],
+      "related": [
+        "업무에 참고해 주시기 바랍니다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "업무에 참고해 주시기 바랍니다"
+    },
+    {
+      "id": "business-005",
+      "word": "양해 부탁드립니다",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "불편이나 변경 사항에 대해 사정을 설명한 뒤 사용합니다.",
+      "examples": [
+        "일정 변경에 대해 양해해 주시면 감사하겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "양해해 주시면 감사하겠습니다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "양해해 주시면 감사하겠습니다"
+    },
+    {
+      "id": "business-006",
+      "word": "협조 부탁드립니다",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "공동 업무에 필요한 협력을 요청합니다.",
+      "examples": [
+        "원활한 운영을 위해 협조해 주시기 바랍니다."
+      ],
+      "aliases": [],
+      "related": [
+        "협조해 주시기 바랍니다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "협조해 주시기 바랍니다"
+    },
+    {
+      "id": "business-007",
+      "word": "빠른 회신",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "막연하게 재촉하기보다 필요한 시점을 제시합니다.",
+      "examples": [
+        "12월 4일까지 회신해 주시면 감사하겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "가능한 회신 기한 명시"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "가능한 회신 기한 명시"
+    },
+    {
+      "id": "business-008",
+      "word": "유선상으로",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "전화 연락을 뜻하는 문맥에서는 간결하게 표현할 수 있습니다.",
+      "examples": [
+        "전화로 안내드린 내용을 정리했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "전화로"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "전화로"
+    },
+    {
+      "id": "business-009",
+      "word": "메일상으로",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "전달 수단을 명확하게 나타냅니다.",
+      "examples": [
+        "관련 자료는 이메일로 보내 드렸습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이메일로"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이메일로"
+    },
+    {
+      "id": "business-010",
+      "word": "구두상으로",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "말로 전달했음을 표현할 때 간결하게 쓸 수 있습니다.",
+      "examples": [
+        "구두로 협의한 내용을 기록했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "구두로"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "구두로"
+    },
+    {
+      "id": "business-011",
+      "word": "업무상 필요",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "명사구와 서술형 가운데 문맥에 맞는 표현을 선택합니다.",
+      "examples": [
+        "업무에 필요한 자료를 요청했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "업무에 필요"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "업무에 필요"
+    },
+    {
+      "id": "business-012",
+      "word": "기 송부",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "어려운 한자어 표현을 쉽게 풀어 쓸 수 있습니다.",
+      "examples": [
+        "이미 보낸 자료를 확인해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "이미 보낸"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이미 보낸"
+    },
+    {
+      "id": "business-013",
+      "word": "기 제출",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "제출이 완료되었음을 명확하게 표현합니다.",
+      "examples": [
+        "이미 제출한 서류는 다시 내지 않아도 됩니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이미 제출한"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이미 제출한"
+    },
+    {
+      "id": "business-014",
+      "word": "기 수령",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "수령한 상태를 쉬운 말로 표현합니다.",
+      "examples": [
+        "이미 받은 자료와 비교했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이미 받은"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이미 받은"
+    },
+    {
+      "id": "business-015",
+      "word": "금번",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "일상적인 업무 문서에서는 이번으로 쉽게 쓸 수 있습니다.",
+      "examples": [
+        "이번 프로젝트의 일정을 안내합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이번"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이번"
+    },
+    {
+      "id": "business-016",
+      "word": "차주",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "주 단위 일정을 안내할 때 쉽게 풀어 쓸 수 있습니다.",
+      "examples": [
+        "다음 주에 미팅을 진행합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "다음 주"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "다음 주"
+    },
+    {
+      "id": "business-017",
+      "word": "금주",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "현재 주간을 뜻하는 표현입니다.",
+      "examples": [
+        "이번 주 안에 작업을 마칩니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이번 주"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이번 주"
+    },
+    {
+      "id": "business-018",
+      "word": "전주",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "이전 주간이라는 뜻일 때 지난주로 풀어 쓸 수 있습니다.",
+      "examples": [
+        "지난주에 전달한 자료입니다."
+      ],
+      "aliases": [],
+      "related": [
+        "지난주"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "지난주"
+    },
+    {
+      "id": "business-019",
+      "word": "익일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "기준이 되는 날짜의 다음 날을 뜻합니다.",
+      "examples": [
+        "접수한 다음 날부터 처리합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "다음 날"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "다음 날"
+    },
+    {
+      "id": "business-020",
+      "word": "전일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "하루 전이라는 뜻일 때 전날로 쉽게 표현합니다.",
+      "examples": [
+        "행사 전날에 준비를 마쳤습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "전날"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "전날"
+    },
+    {
+      "id": "business-021",
+      "word": "금일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "현재 날짜를 가리키는 쉬운 표현입니다.",
+      "examples": [
+        "오늘 중으로 답변드리겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "오늘"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "오늘"
+    },
+    {
+      "id": "business-022",
+      "word": "명일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "오늘의 다음 날을 가리키는 쉬운 표현입니다.",
+      "examples": [
+        "내일 자료를 전달하겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "내일"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "내일"
+    },
+    {
+      "id": "business-023",
+      "word": "작일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "오늘의 전날을 가리키는 쉬운 표현입니다.",
+      "examples": [
+        "어제 접수된 문의입니다."
+      ],
+      "aliases": [],
+      "related": [
+        "어제"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "어제"
+    },
+    {
+      "id": "business-024",
+      "word": "당일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "어떤 일이 있는 바로 그날을 뜻하며 날짜를 함께 쓰면 명확합니다.",
+      "examples": [
+        "행사 당일에 등록합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "해당 날짜"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "해당 날짜"
+    },
+    {
+      "id": "business-025",
+      "word": "월말",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "정확한 기한이 필요하면 날짜를 명시하는 편이 좋습니다.",
+      "examples": [
+        "12월 31일까지 제출합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "해당 월의 마지막 무렵"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "해당 월의 마지막 무렵"
+    },
+    {
+      "id": "business-026",
+      "word": "월초",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "시작 시점이 중요하면 구체적인 날짜를 제시합니다.",
+      "examples": [
+        "1월 5일에 업무를 시작합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "해당 월의 처음 무렵"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "해당 월의 처음 무렵"
+    },
+    {
+      "id": "business-027",
+      "word": "상기 내용",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "앞에서 언급한 내용을 가리키는 표현입니다.",
+      "examples": [
+        "위 내용을 확인해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "위 내용"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "위 내용"
+    },
+    {
+      "id": "business-028",
+      "word": "하기 내용",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "뒤에 제시하는 내용을 가리키는 표현입니다.",
+      "examples": [
+        "아래 내용을 참고해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "아래 내용"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "아래 내용"
+    },
+    {
+      "id": "business-029",
+      "word": "동 건",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "앞에서 언급한 사안을 가리킬 때 쉽게 표현합니다.",
+      "examples": [
+        "이 건의 처리 결과를 안내합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이 건"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이 건"
+    },
+    {
+      "id": "business-030",
+      "word": "해당 건",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "업무의 구체적인 대상이나 사안을 나타냅니다.",
+      "examples": [
+        "해당 사안은 별도로 검토합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "해당 사안"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "해당 사안"
+    },
+    {
+      "id": "business-031",
+      "word": "귀사",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "상대 회사에 대한 높임 표현입니다.",
+      "examples": [
+        "귀사의 의견을 부탁드립니다."
+      ],
+      "aliases": [],
+      "related": [
+        "상대 회사"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "상대 회사"
+    },
+    {
+      "id": "business-032",
+      "word": "당사",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "문서를 작성하는 회사 자신을 가리킵니다.",
+      "examples": [
+        "당사의 운영 방침을 안내합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "우리 회사"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "우리 회사"
+    },
+    {
+      "id": "business-033",
+      "word": "당행",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "은행이 자기 기관을 가리킬 때 사용하는 표현입니다.",
+      "examples": [
+        "당행의 이용 조건을 확인해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "우리 은행"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "우리 은행"
+    },
+    {
+      "id": "business-034",
+      "word": "당원",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "기관의 성격에 따라 자기 기관을 가리킬 수 있으나 다른 뜻도 있어 명칭을 명시하는 편이 좋습니다.",
+      "examples": [
+        "우리 기관의 운영 지침을 안내합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "우리 기관"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "우리 기관"
+    },
+    {
+      "id": "business-035",
+      "word": "귀 기관",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "공식 서신에서 상대 기관을 높여 이르는 표현입니다.",
+      "examples": [
+        "귀 기관의 협조에 감사드립니다."
+      ],
+      "aliases": [],
+      "related": [
+        "상대 기관"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "상대 기관"
+    },
+    {
+      "id": "business-036",
+      "word": "제반 사항",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "여러 관련 사항을 포괄하여 이르는 표현입니다.",
+      "examples": [
+        "관련 사항 전반을 검토했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "관련 사항 전반"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "관련 사항 전반"
+    },
+    {
+      "id": "business-037",
+      "word": "제반 여건",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "일을 둘러싼 여러 조건을 뜻합니다.",
+      "examples": [
+        "관련 조건 전반을 고려했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "관련 조건 전반"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "관련 조건 전반"
+    },
+    {
+      "id": "business-038",
+      "word": "소정의 양식",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "미리 정해 놓은 양식을 뜻합니다.",
+      "examples": [
+        "정해진 양식에 맞춰 제출해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "정해진 양식"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "정해진 양식"
+    },
+    {
+      "id": "business-039",
+      "word": "소정의 절차",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "미리 마련된 절차를 뜻합니다.",
+      "examples": [
+        "정해진 절차에 따라 처리합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "정해진 절차"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "정해진 절차"
+    },
+    {
+      "id": "business-040",
+      "word": "일체의 비용",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "예외 없이 모든 비용을 뜻할 때 사용하는 표현입니다.",
+      "examples": [
+        "모든 비용은 계약서에 따릅니다."
+      ],
+      "aliases": [],
+      "related": [
+        "모든 비용"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "모든 비용"
+    },
+    {
+      "id": "business-041",
+      "word": "일부 항목",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "전체 중 일정 부분을 가리키며 대상이 중요하면 항목명을 적습니다.",
+      "examples": [
+        "일부 항목을 수정했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "몇몇 항목"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "몇몇 항목"
+    },
+    {
+      "id": "business-042",
+      "word": "별도 안내",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "다른 경로나 시점에서 정보를 전달한다는 뜻입니다.",
+      "examples": [
+        "상세 일정은 따로 안내하겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "따로 안내"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "따로 안내"
+    },
+    {
+      "id": "business-043",
+      "word": "추후 안내",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "안내 시점을 확정하기 어렵다면 예상 시점도 함께 제시할 수 있습니다.",
+      "examples": [
+        "확정되는 대로 일정을 안내하겠습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "나중에 안내"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "나중에 안내"
+    },
+    {
+      "id": "business-044",
+      "word": "추후 협의",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "아직 결정되지 않은 내용을 이후에 논의한다는 표현입니다.",
+      "examples": [
+        "세부 조건은 다음 회의에서 협의합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "나중에 협의"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "나중에 협의"
+    },
+    {
+      "id": "business-045",
+      "word": "유관 부서",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "업무에 관계되는 부서를 뜻합니다.",
+      "examples": [
+        "관련 부서와 협의했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "관련 부서"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "관련 부서"
+    },
+    {
+      "id": "business-046",
+      "word": "유관 기관",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "해당 업무와 관계되는 기관을 뜻합니다.",
+      "examples": [
+        "관련 기관에 문의했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "관련 기관"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "관련 기관"
+    },
+    {
+      "id": "business-047",
+      "word": "관계 부처",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "정책이나 사무에 관계되는 정부 부처를 뜻합니다.",
+      "examples": [
+        "관련 행정 부처의 의견을 확인합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "관련 행정 부처"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "관련 행정 부처"
+    },
+    {
+      "id": "business-048",
+      "word": "담당 부서",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "해당 업무를 처리하는 부서를 뜻합니다.",
+      "examples": [
+        "담당 부서에 문의해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "업무를 맡은 부서"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "업무를 맡은 부서"
+    },
+    {
+      "id": "business-049",
+      "word": "담당자 지정",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "업무의 책임과 연락 대상을 명확히 하는 표현입니다.",
+      "examples": [
+        "프로젝트 담당자를 정했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "업무 담당자 정하기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "업무 담당자 정하기"
+    },
+    {
+      "id": "business-050",
+      "word": "문의 사항",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "질문하거나 확인하고 싶은 내용을 뜻합니다.",
+      "examples": [
+        "궁금한 점은 담당자에게 문의해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "궁금한 점"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "궁금한 점"
+    },
+    {
+      "id": "business-051",
+      "word": "변동 사항",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "기존 내용에서 달라진 부분을 뜻합니다.",
+      "examples": [
+        "달라진 내용을 안내합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "달라진 내용"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "달라진 내용"
+    },
+    {
+      "id": "business-052",
+      "word": "변경 사유",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "일정이나 조건 등을 바꾼 이유를 뜻합니다.",
+      "examples": [
+        "일정을 변경한 이유를 설명했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "변경한 이유"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "변경한 이유"
+    },
+    {
+      "id": "business-053",
+      "word": "미결 사항",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "처리나 결정이 완료되지 않은 내용을 뜻합니다.",
+      "examples": [
+        "아직 결정되지 않은 사항을 정리합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "아직 결정되지 않은 사항"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "아직 결정되지 않은 사항"
+    },
+    {
+      "id": "business-054",
+      "word": "미처리 건",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "처리가 완료되지 않은 업무를 뜻합니다.",
+      "examples": [
+        "아직 처리하지 않은 문의를 확인합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "아직 처리하지 않은 건"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "아직 처리하지 않은 건"
+    },
+    {
+      "id": "business-055",
+      "word": "처리 현황",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "업무가 어느 단계까지 진행되었는지 나타냅니다.",
+      "examples": [
+        "문의의 현재 처리 상태를 안내합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "현재 처리 상태"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "현재 처리 상태"
+    },
+    {
+      "id": "business-056",
+      "word": "진행 상황",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "업무가 진행되는 과정의 현재 상태를 뜻합니다.",
+      "examples": [
+        "프로젝트의 진행 상황을 공유합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "현재 진행 상태"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "현재 진행 상태"
+    },
+    {
+      "id": "business-057",
+      "word": "완료 예정일",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "확정된 완료일과 예상 날짜를 구분하여 안내합니다.",
+      "examples": [
+        "완료 예정일은 12월 10일입니다."
+      ],
+      "aliases": [],
+      "related": [
+        "마칠 것으로 예상하는 날짜"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "마칠 것으로 예상하는 날짜"
+    },
+    {
+      "id": "business-058",
+      "word": "납품 일정",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "물품이나 결과물을 전달하는 일정을 뜻합니다.",
+      "examples": [
+        "납품 일정을 협의했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "납품 날짜와 절차"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "납품 날짜와 절차"
+    },
+    {
+      "id": "business-059",
+      "word": "납기 준수",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "계약 등에 명시한 납품 기한을 지키는 일을 뜻합니다.",
+      "examples": [
+        "정해진 납품 기한을 지켜 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "정해진 납품 기한 지키기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "정해진 납품 기한 지키기"
+    },
+    {
+      "id": "business-060",
+      "word": "대금 지급",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "거래의 대가를 내주는 행위입니다.",
+      "examples": [
+        "검수 완료 후 대금을 지급합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "약정한 돈을 지급하는 일"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "약정한 돈을 지급하는 일"
+    },
+    {
+      "id": "business-061",
+      "word": "정산 내역",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "거래나 비용을 계산하여 확정한 내역을 뜻합니다.",
+      "examples": [
+        "월별 정산 내역을 확인합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "계산을 마무리한 내용"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "계산을 마무리한 내용"
+    },
+    {
+      "id": "business-062",
+      "word": "견적 요청",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "업무나 물품의 예상 비용을 제시해 달라는 뜻입니다.",
+      "examples": [
+        "제작 비용의 견적을 요청합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "예상 비용 산출 요청"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "예상 비용 산출 요청"
+    },
+    {
+      "id": "business-063",
+      "word": "발주 요청",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "물품이나 용역을 주문하는 절차를 요청할 때 씁니다.",
+      "examples": [
+        "확정된 수량으로 발주를 요청합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "주문 진행 요청"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "주문 진행 요청"
+    },
+    {
+      "id": "business-064",
+      "word": "검수 요청",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "납품된 결과물이 기준에 맞는지 확인해 달라는 표현입니다.",
+      "examples": [
+        "완성된 결과물의 검수를 요청합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "결과물 확인 요청"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "결과물 확인 요청"
+    },
+    {
+      "id": "business-065",
+      "word": "수정 요청",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "수정할 부분과 기준을 명확히 제시하면 좋습니다.",
+      "examples": [
+        "제목의 크기를 수정해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "고칠 내용에 대한 요청"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "고칠 내용에 대한 요청"
+    },
+    {
+      "id": "business-066",
+      "word": "자료 송부",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "자료를 상대에게 보내는 일을 뜻합니다.",
+      "examples": [
+        "요청하신 자료를 보내 드립니다."
+      ],
+      "aliases": [],
+      "related": [
+        "자료 보내기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "자료 보내기"
+    },
+    {
+      "id": "business-067",
+      "word": "서류 제출",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "정해진 상대나 기관에 서류를 내는 일입니다.",
+      "examples": [
+        "신청 서류를 제출해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "서류 내기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "서류 내기"
+    },
+    {
+      "id": "business-068",
+      "word": "증빙 자료",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "거래나 활동 등의 사실을 확인할 수 있는 자료입니다.",
+      "examples": [
+        "지출 증빙 자료를 첨부합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "사실을 뒷받침하는 자료"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "사실을 뒷받침하는 자료"
+    },
+    {
+      "id": "business-069",
+      "word": "첨부 자료",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "본문이나 이메일에 함께 제공한 자료를 뜻합니다.",
+      "examples": [
+        "첨부 자료를 확인해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "함께 붙인 자료"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "함께 붙인 자료"
+    },
+    {
+      "id": "business-070",
+      "word": "붙임 문서",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "공문 등에 함께 첨부하는 문서를 뜻합니다.",
+      "examples": [
+        "붙임 문서의 양식을 활용해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "함께 붙인 문서"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "함께 붙인 문서"
+    },
+    {
+      "id": "business-071",
+      "word": "배포 자료",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "공유하거나 배부할 목적으로 제작한 자료입니다.",
+      "examples": [
+        "회의 배포 자료를 준비했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "여러 사람에게 나누어 주는 자료"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "여러 사람에게 나누어 주는 자료"
+    },
+    {
+      "id": "business-072",
+      "word": "공유 범위",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "누구에게 어느 내용까지 전달할지 명확히 정합니다.",
+      "examples": [
+        "공유 범위를 내부 팀으로 제한합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "자료를 공유할 대상과 범위"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "자료를 공유할 대상과 범위"
+    },
+    {
+      "id": "business-073",
+      "word": "보안 유지",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "정보의 무단 공개나 접근을 막는 일을 뜻합니다.",
+      "examples": [
+        "내부 자료의 보안을 유지해 주세요."
+      ],
+      "aliases": [],
+      "related": [
+        "정보를 안전하게 보호하기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "정보를 안전하게 보호하기"
+    },
+    {
+      "id": "business-074",
+      "word": "대외비",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "조직 외부에 알리지 않도록 관리하는 정보를 뜻합니다.",
+      "examples": [
+        "대외비 문서는 외부로 전달하지 않습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "외부 공개를 제한하는 자료"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "외부 공개를 제한하는 자료"
+    },
+    {
+      "id": "business-075",
+      "word": "업무 분장",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "여러 담당자에게 업무를 나누어 맡기는 일을 뜻합니다.",
+      "examples": [
+        "팀별 업무 분장을 정리했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "업무 나누기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "업무 나누기"
+    },
+    {
+      "id": "business-076",
+      "word": "업무 인수인계",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "담당자가 바뀔 때 필요한 내용과 책임을 전달하는 과정입니다.",
+      "examples": [
+        "업무 인수인계 문서를 작성했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "업무를 넘겨주고 받는 일"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "업무를 넘겨주고 받는 일"
+    },
+    {
+      "id": "business-077",
+      "word": "회의록 작성",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "논의 내용과 결정 사항을 문서로 남기는 일을 뜻합니다.",
+      "examples": [
+        "회의록에 결정 사항을 기록합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "회의 내용을 기록하는 일"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "회의 내용을 기록하는 일"
+    },
+    {
+      "id": "business-078",
+      "word": "의사 결정",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "여러 선택지 가운데 실행 방향을 정하는 과정입니다.",
+      "examples": [
+        "의사 결정에 필요한 자료를 준비했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "의견을 검토하고 결정을 내리는 일"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "의견을 검토하고 결정을 내리는 일"
+    },
+    {
+      "id": "business-079",
+      "word": "후속 조치",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "앞선 일의 결과에 따라 추가로 수행하는 조치입니다.",
+      "examples": [
+        "검토 결과에 따라 후속 조치를 진행합니다."
+      ],
+      "aliases": [],
+      "related": [
+        "이후에 이어지는 조치"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "이후에 이어지는 조치"
+    },
+    {
+      "id": "business-080",
+      "word": "재발 방지",
+      "category": "비즈니스·공문서",
+      "pos": "",
+      "definition": "오류나 사고가 반복되지 않도록 예방하는 활동입니다.",
+      "examples": [
+        "재발 방지 대책을 마련했습니다."
+      ],
+      "aliases": [],
+      "related": [
+        "같은 문제가 다시 생기지 않도록 막기"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "kind": "문체·용어 안내",
+      "alternative": "같은 문제가 다시 생기지 않도록 막기"
+    }
+  ]
+}

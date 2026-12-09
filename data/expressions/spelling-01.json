@@ -1,0 +1,3206 @@
+{
+  "schemaVersion": 1,
+  "collection": "spelling",
+  "entries": [
+    {
+      "id": "spelling-001",
+      "word": "가까이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가깝게라는 뜻의 부사는 가까이로 적습니다.",
+      "examples": [
+        "가까이 다가왔다."
+      ],
+      "aliases": [
+        "가까히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-002",
+      "word": "가끔",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "때때로라는 뜻은 가끔으로 적습니다.",
+      "examples": [
+        "가끔 산책한다."
+      ],
+      "aliases": [
+        "각금"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-003",
+      "word": "가지런히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가지런하다에서 나온 부사는 가지런히입니다.",
+      "examples": [
+        "책을 가지런히 놓았다."
+      ],
+      "aliases": [
+        "가지런이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-004",
+      "word": "갈가리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "여러 가닥으로 찢어진 모양은 갈가리입니다.",
+      "examples": [
+        "종이가 갈가리 찢어졌다."
+      ],
+      "aliases": [
+        "갈갈이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-005",
+      "word": "갈매기",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "바닷새의 이름은 갈매기입니다.",
+      "examples": [
+        "갈매기가 날아왔다."
+      ],
+      "aliases": [
+        "갈메기"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-006",
+      "word": "감감무소식",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "소식이 전혀 없는 상태를 감감무소식이라고 합니다.",
+      "examples": [
+        "며칠째 감감무소식이다."
+      ],
+      "aliases": [
+        "깜깜무소식"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-007",
+      "word": "감쪽같다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "꾸민 일의 흔적을 알아차리기 어렵다는 뜻은 감쪽같다입니다.",
+      "examples": [
+        "감쪽같은 솜씨였다."
+      ],
+      "aliases": [
+        "감쪽갔다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-008",
+      "word": "갖다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가지다의 준말은 갖다입니다.",
+      "examples": [
+        "책을 갖다 놓았다."
+      ],
+      "aliases": [
+        "갇다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-009",
+      "word": "갖추다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "필요한 것을 마련한다는 뜻은 갖추다입니다.",
+      "examples": [
+        "조건을 갖추었다."
+      ],
+      "aliases": [
+        "가추다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-010",
+      "word": "개구쟁이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "장난이 심한 아이는 개구쟁이라고 적습니다.",
+      "examples": [
+        "개구쟁이 아이가 웃었다."
+      ],
+      "aliases": [
+        "개구장이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-011",
+      "word": "개수",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "물건의 수효는 개수로 적습니다.",
+      "examples": [
+        "상자의 개수를 셌다."
+      ],
+      "aliases": [
+        "갯수"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-012",
+      "word": "거꾸로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "방향이나 순서가 반대라는 뜻은 거꾸로입니다.",
+      "examples": [
+        "책을 거꾸로 들었다."
+      ],
+      "aliases": [
+        "꺼꾸로"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-013",
+      "word": "거뜬하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가볍고 상쾌하거나 어렵지 않다는 뜻은 거뜬하다입니다.",
+      "examples": [
+        "일을 거뜬하게 마쳤다."
+      ],
+      "aliases": [
+        "거뜬타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-014",
+      "word": "거북이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "동물 이름은 거북이로 적습니다.",
+      "examples": [
+        "거북이가 헤엄친다."
+      ],
+      "aliases": [
+        "거부기"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-015",
+      "word": "거스러미",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "손톱 가장자리 등에 일어난 살은 거스러미입니다.",
+      "examples": [
+        "손톱에 거스러미가 일었다."
+      ],
+      "aliases": [
+        "거슬러미"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-016",
+      "word": "걷잡다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "일이 더 번지지 않도록 거두어 잡는다는 뜻은 걷잡다입니다.",
+      "examples": [
+        "불길을 걷잡기 어려웠다."
+      ],
+      "aliases": [
+        "걷잪다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-017",
+      "word": "걸맞다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "형용사 걸맞다의 기본형은 걸맞다입니다.",
+      "examples": [
+        "지위에 걸맞은 행동이다."
+      ],
+      "aliases": [
+        "걸맞는다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-018",
+      "word": "겉잡다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "겉으로 어림잡는다는 뜻은 겉잡다입니다.",
+      "examples": [
+        "겉잡아 열 명쯤 된다."
+      ],
+      "aliases": [
+        "것잡다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-019",
+      "word": "겨우",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "간신히라는 뜻의 부사는 겨우입니다.",
+      "examples": [
+        "겨우 도착했다."
+      ],
+      "aliases": [
+        "겨워"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-020",
+      "word": "겹겹이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "여러 겹으로라는 뜻의 부사는 겹겹이입니다.",
+      "examples": [
+        "옷을 겹겹이 입었다."
+      ],
+      "aliases": [
+        "겹겹히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-021",
+      "word": "고스란히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "건드리거나 축내지 않은 상태로라는 뜻은 고스란히입니다.",
+      "examples": [
+        "기록이 고스란히 남았다."
+      ],
+      "aliases": [
+        "고스란이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-022",
+      "word": "고이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "곱게 또는 정성스럽게라는 뜻은 고이입니다.",
+      "examples": [
+        "편지를 고이 간직했다."
+      ],
+      "aliases": [
+        "고히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-023",
+      "word": "골똘히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "한 가지 일에 깊이 빠져 생각하는 모양은 골똘히입니다.",
+      "examples": [
+        "골똘히 생각했다."
+      ],
+      "aliases": [
+        "골똘이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-024",
+      "word": "곧이곧대로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "있는 그대로라는 뜻은 곧이곧대로입니다.",
+      "examples": [
+        "말을 곧이곧대로 믿었다."
+      ],
+      "aliases": [
+        "고지곧대로"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-025",
+      "word": "곱빼기",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "보통 분량의 두 배를 이르는 말은 곱빼기입니다.",
+      "examples": [
+        "짜장면 곱빼기를 주문했다."
+      ],
+      "aliases": [
+        "곱배기"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-026",
+      "word": "괜찮다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "별문제가 없다는 뜻은 괜찮다입니다.",
+      "examples": [
+        "이 정도면 괜찮다."
+      ],
+      "aliases": [
+        "괜찬다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-027",
+      "word": "괴팍하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "성격이 까다롭고 별나다는 뜻은 괴팍하다입니다.",
+      "examples": [
+        "괴팍한 성미였다."
+      ],
+      "aliases": [
+        "괴퍅하다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-028",
+      "word": "구레나룻",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "귀밑에서 턱까지 이어지는 수염은 구레나룻입니다.",
+      "examples": [
+        "구레나룻을 다듬었다."
+      ],
+      "aliases": [
+        "구렛나루"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-029",
+      "word": "구태여",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "일부러 굳이 한다는 뜻은 구태여입니다.",
+      "examples": [
+        "구태여 설명하지 않았다."
+      ],
+      "aliases": [
+        "구테여"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-030",
+      "word": "굳이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "일부러 또는 억지로라는 뜻은 굳이입니다.",
+      "examples": [
+        "굳이 갈 필요는 없다."
+      ],
+      "aliases": [
+        "구지"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-031",
+      "word": "귀띔",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "살짝 알려 주는 일은 귀띔입니다.",
+      "examples": [
+        "친구가 귀띔해 주었다."
+      ],
+      "aliases": [
+        "귀뜸"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-032",
+      "word": "귀찮다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "번거롭고 싫다는 뜻은 귀찮다입니다.",
+      "examples": [
+        "하기 귀찮았다."
+      ],
+      "aliases": [
+        "귀찬다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-033",
+      "word": "규칙적",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "규칙을 따르는 성질은 규칙적으로 적습니다.",
+      "examples": [
+        "규칙적으로 운동한다."
+      ],
+      "aliases": [
+        "규칙젹"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-034",
+      "word": "그다지",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "그 정도까지는 아니라는 뜻은 그다지입니다.",
+      "examples": [
+        "그다지 어렵지 않다."
+      ],
+      "aliases": [
+        "그닥지"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-035",
+      "word": "그제야",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "그때에 이르러서야라는 뜻은 그제야입니다.",
+      "examples": [
+        "그제야 이해했다."
+      ],
+      "aliases": [
+        "그재야"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-036",
+      "word": "기어이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어떤 일이 결국 이루어지는 모양은 기어이입니다.",
+      "examples": [
+        "기어이 해냈다."
+      ],
+      "aliases": [
+        "기여이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-037",
+      "word": "기우뚱",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "물체가 한쪽으로 기울어지는 모양은 기우뚱입니다.",
+      "examples": [
+        "배가 기우뚱했다."
+      ],
+      "aliases": [
+        "기우뚱이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-038",
+      "word": "깍두기",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "무를 깍둑썰기해 담근 김치는 깍두기입니다.",
+      "examples": [
+        "깍두기를 먹었다."
+      ],
+      "aliases": [
+        "깍뚜기"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-039",
+      "word": "깎다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "겉을 벗기거나 값을 줄인다는 뜻은 깎다입니다.",
+      "examples": [
+        "연필을 깎았다."
+      ],
+      "aliases": [
+        "깍다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-040",
+      "word": "깜짝",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "갑자기 놀라는 모양은 깜짝입니다.",
+      "examples": [
+        "깜짝 놀랐다."
+      ],
+      "aliases": [
+        "깜작"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-041",
+      "word": "껍질",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "겉을 싸고 있는 부분은 껍질입니다.",
+      "examples": [
+        "과일 껍질을 벗겼다."
+      ],
+      "aliases": [
+        "껍찔"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-042",
+      "word": "꽂다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "끼우거나 박는다는 뜻은 꽂다입니다.",
+      "examples": [
+        "꽃을 화병에 꽂았다."
+      ],
+      "aliases": [
+        "꼿다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-043",
+      "word": "꾸준히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "한결같이 계속한다는 뜻은 꾸준히입니다.",
+      "examples": [
+        "꾸준히 공부했다."
+      ],
+      "aliases": [
+        "꾸준이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-044",
+      "word": "끄트머리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "끝 부분을 이르는 말은 끄트머리입니다.",
+      "examples": [
+        "실의 끄트머리를 잡았다."
+      ],
+      "aliases": [
+        "끝트머리"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-045",
+      "word": "나날이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "날이 갈수록이라는 뜻은 나날이입니다.",
+      "examples": [
+        "실력이 나날이 늘었다."
+      ],
+      "aliases": [
+        "나날히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-046",
+      "word": "나뭇가지",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "나무의 가지를 이르는 표준 표기는 나뭇가지입니다.",
+      "examples": [
+        "나뭇가지가 흔들렸다."
+      ],
+      "aliases": [
+        "나무가지"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-047",
+      "word": "낱낱이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "하나하나 빠짐없이의 뜻은 낱낱이입니다.",
+      "examples": [
+        "낱낱이 조사했다."
+      ],
+      "aliases": [
+        "낱낱히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-048",
+      "word": "냄비",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "음식을 끓이는 용기는 냄비입니다.",
+      "examples": [
+        "냄비에 물을 끓였다."
+      ],
+      "aliases": [
+        "남비"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-049",
+      "word": "넉넉히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "부족하지 않게라는 뜻은 넉넉히입니다.",
+      "examples": [
+        "시간을 넉넉히 잡았다."
+      ],
+      "aliases": [
+        "넉넉이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-050",
+      "word": "넓적하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "넓고 평평하다는 뜻은 넓적하다입니다.",
+      "examples": [
+        "넓적한 돌을 골랐다."
+      ],
+      "aliases": [
+        "널적하다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-051",
+      "word": "네댓",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "넷이나 다섯을 뜻하는 말은 네댓입니다.",
+      "examples": [
+        "네댓 사람이 모였다."
+      ],
+      "aliases": [
+        "너댓"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-052",
+      "word": "노릇노릇",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "누르스름하게 익은 모양은 노릇노릇입니다.",
+      "examples": [
+        "빵이 노릇노릇 익었다."
+      ],
+      "aliases": [
+        "노릇노릇히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-053",
+      "word": "눈곱",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "눈에서 나오는 분비물이 굳은 것은 눈곱입니다.",
+      "examples": [
+        "눈곱을 떼었다."
+      ],
+      "aliases": [
+        "눈꼽"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-054",
+      "word": "다다르다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어떤 곳에 이른다는 뜻은 다다르다입니다.",
+      "examples": [
+        "목적지에 다다랐다."
+      ],
+      "aliases": [
+        "다달으다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-055",
+      "word": "다달이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "매달이라는 뜻의 부사는 다달이입니다.",
+      "examples": [
+        "다달이 저축했다."
+      ],
+      "aliases": [
+        "다달히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-056",
+      "word": "다람쥐",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "동물의 이름은 다람쥐입니다.",
+      "examples": [
+        "다람쥐가 나무에 올랐다."
+      ],
+      "aliases": [
+        "다람쥐이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-057",
+      "word": "다행히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "다행하게라는 뜻의 부사는 다행히입니다.",
+      "examples": [
+        "다행히 늦지 않았다."
+      ],
+      "aliases": [
+        "다행이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-058",
+      "word": "단출하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "간편하고 홀가분하다는 뜻은 단출하다입니다.",
+      "examples": [
+        "짐이 단출하다."
+      ],
+      "aliases": [
+        "단촐하다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-059",
+      "word": "답답하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "막힌 듯하거나 마음이 편하지 않다는 뜻은 답답하다입니다.",
+      "examples": [
+        "마음이 답답했다."
+      ],
+      "aliases": [
+        "답답타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-060",
+      "word": "대가",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어떤 일의 값이나 보수는 대가로 적습니다.",
+      "examples": [
+        "노동의 대가를 받았다."
+      ],
+      "aliases": [
+        "댓가"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-061",
+      "word": "대체로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "전체적으로 보아라는 뜻은 대체로입니다.",
+      "examples": [
+        "대체로 만족했다."
+      ],
+      "aliases": [
+        "대체루"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-062",
+      "word": "덧붙이다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "추가로 붙인다는 뜻은 덧붙이다입니다.",
+      "examples": [
+        "설명을 덧붙였다."
+      ],
+      "aliases": [
+        "덧부치다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-063",
+      "word": "덮다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "물건을 씌우거나 가리는 동사는 덮다입니다.",
+      "examples": [
+        "뚜껑을 덮었다."
+      ],
+      "aliases": [
+        "덥다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-064",
+      "word": "도리어",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "예상과 반대로라는 뜻은 도리어입니다.",
+      "examples": [
+        "도리어 도움이 되었다."
+      ],
+      "aliases": [
+        "도리여"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-065",
+      "word": "되돌리다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "본래 상태나 위치로 돌린다는 뜻은 되돌리다입니다.",
+      "examples": [
+        "시간을 되돌리고 싶다."
+      ],
+      "aliases": [
+        "되돌이다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-066",
+      "word": "되레",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "도리어의 준말은 되레입니다.",
+      "examples": [
+        "되레 걱정이 커졌다."
+      ],
+      "aliases": [
+        "되려"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-067",
+      "word": "뒤처지다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "남보다 뒤에 남는다는 뜻은 뒤처지다입니다.",
+      "examples": [
+        "경쟁에서 뒤처졌다."
+      ],
+      "aliases": [
+        "뒤쳐지다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-068",
+      "word": "뒤치다꺼리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "뒤에서 일을 돌보는 것은 뒤치다꺼리입니다.",
+      "examples": [
+        "뒤치다꺼리를 맡았다."
+      ],
+      "aliases": [
+        "뒤치닥거리"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-069",
+      "word": "드러나다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "숨겨진 것이 나타난다는 뜻은 드러나다입니다.",
+      "examples": [
+        "사실이 드러났다."
+      ],
+      "aliases": [
+        "들어나다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-070",
+      "word": "들이켜다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "숨이나 액체를 안으로 빨아들인다는 뜻은 들이켜다입니다.",
+      "examples": [
+        "물을 들이켰다."
+      ],
+      "aliases": [
+        "드리켜다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-071",
+      "word": "딱따구리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "새 이름은 딱따구리입니다.",
+      "examples": [
+        "딱따구리가 나무를 쪼았다."
+      ],
+      "aliases": [
+        "딱다구리"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-072",
+      "word": "똑똑히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "분명하게라는 뜻은 똑똑히입니다.",
+      "examples": [
+        "똑똑히 기억한다."
+      ],
+      "aliases": [
+        "똑똑이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-073",
+      "word": "뚜렷이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "분명하게라는 뜻의 부사는 뚜렷이입니다.",
+      "examples": [
+        "윤곽이 뚜렷이 보인다."
+      ],
+      "aliases": [
+        "뚜렷히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-074",
+      "word": "띄우다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "물이나 공중에 뜨게 한다는 뜻은 띄우다입니다.",
+      "examples": [
+        "배를 띄웠다."
+      ],
+      "aliases": [
+        "띠우다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-075",
+      "word": "마냥",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "언제까지나 또는 한없이의 뜻은 마냥입니다.",
+      "examples": [
+        "마냥 기다렸다."
+      ],
+      "aliases": [
+        "마냥히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-076",
+      "word": "마주치다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "서로 만나거나 부딪친다는 뜻은 마주치다입니다.",
+      "examples": [
+        "길에서 친구와 마주쳤다."
+      ],
+      "aliases": [
+        "마주티다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-077",
+      "word": "막막하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "답답하고 앞이 보이지 않는다는 뜻은 막막하다입니다.",
+      "examples": [
+        "앞날이 막막했다."
+      ],
+      "aliases": [
+        "막막타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-078",
+      "word": "말끔히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "깨끗하고 산뜻하게라는 뜻은 말끔히입니다.",
+      "examples": [
+        "말끔히 정리했다."
+      ],
+      "aliases": [
+        "말끔이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-079",
+      "word": "맞닥뜨리다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "갑자기 마주친다는 뜻은 맞닥뜨리다입니다.",
+      "examples": [
+        "문제에 맞닥뜨렸다."
+      ],
+      "aliases": [
+        "맞닥트리다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-080",
+      "word": "맞춤",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "서로 맞게 하는 일은 맞춤으로 적습니다.",
+      "examples": [
+        "맞춤 제작을 의뢰했다."
+      ],
+      "aliases": [
+        "맟춤"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-081",
+      "word": "매끄럽다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "거칠지 않고 부드럽다는 뜻은 매끄럽다입니다.",
+      "examples": [
+        "표면이 매끄럽다."
+      ],
+      "aliases": [
+        "매끄럽따"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-082",
+      "word": "매일같이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "날마다 한결같이라는 뜻은 매일같이입니다.",
+      "examples": [
+        "매일같이 연습했다."
+      ],
+      "aliases": [
+        "매일갖이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-083",
+      "word": "머무르다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "한곳에 일정 기간 있다는 뜻은 머무르다입니다.",
+      "examples": [
+        "숙소에 머물렀다."
+      ],
+      "aliases": [
+        "머므르다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-084",
+      "word": "모자라다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "충분하지 않다는 뜻은 모자라다입니다.",
+      "examples": [
+        "시간이 모자랐다."
+      ],
+      "aliases": [
+        "모잘라다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-085",
+      "word": "몹시",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "매우 심하게라는 뜻은 몹시입니다.",
+      "examples": [
+        "몹시 추웠다."
+      ],
+      "aliases": [
+        "몹씨"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-086",
+      "word": "무릅쓰다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어려움이나 위험을 감수한다는 뜻은 무릅쓰다입니다.",
+      "examples": [
+        "위험을 무릅썼다."
+      ],
+      "aliases": [
+        "무릎쓰다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-087",
+      "word": "무사히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "탈 없이 안전하게라는 뜻은 무사히입니다.",
+      "examples": [
+        "무사히 도착했다."
+      ],
+      "aliases": [
+        "무사이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-088",
+      "word": "문득",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "갑자기 생각이 떠오르는 모양은 문득입니다.",
+      "examples": [
+        "문득 고향이 생각났다."
+      ],
+      "aliases": [
+        "문뜩"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-089",
+      "word": "미처",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "아직 충분히 하지 못했다는 뜻의 부사는 미처입니다.",
+      "examples": [
+        "미처 알지 못했다."
+      ],
+      "aliases": [
+        "미쳐"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-090",
+      "word": "바라보다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어떤 쪽을 향해 본다는 뜻은 바라보다입니다.",
+      "examples": [
+        "하늘을 바라보았다."
+      ],
+      "aliases": [
+        "바래보다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-091",
+      "word": "반가이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "반갑게라는 뜻의 부사는 반가이입니다.",
+      "examples": [
+        "반가이 맞이했다."
+      ],
+      "aliases": [
+        "반가히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-092",
+      "word": "반짝이다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "작은 빛이 나타났다 사라지는 뜻은 반짝이다입니다.",
+      "examples": [
+        "별이 반짝인다."
+      ],
+      "aliases": [
+        "반작이다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-093",
+      "word": "방긋",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "입을 살짝 벌리고 웃는 모양은 방긋입니다.",
+      "examples": [
+        "아이가 방긋 웃었다."
+      ],
+      "aliases": [
+        "방긋이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-094",
+      "word": "배불리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "배가 부르게라는 뜻은 배불리입니다.",
+      "examples": [
+        "배불리 먹었다."
+      ],
+      "aliases": [
+        "배불이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-095",
+      "word": "뱃속",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "배의 내부를 뜻하는 말은 뱃속입니다.",
+      "examples": [
+        "뱃속이 든든하다."
+      ],
+      "aliases": [
+        "배속"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-096",
+      "word": "번듯하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "외양이나 행동이 반듯하고 훌륭하다는 뜻은 번듯하다입니다.",
+      "examples": [
+        "번듯한 집을 지었다."
+      ],
+      "aliases": [
+        "번듯타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-097",
+      "word": "벗기다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "겉에 있는 것을 벗게 한다는 뜻은 벗기다입니다.",
+      "examples": [
+        "껍질을 벗겼다."
+      ],
+      "aliases": [
+        "벗히다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-098",
+      "word": "별안간",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "갑작스럽게라는 뜻은 별안간입니다.",
+      "examples": [
+        "별안간 비가 내렸다."
+      ],
+      "aliases": [
+        "별안깐"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-099",
+      "word": "보드랍다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "감촉이 부드럽다는 뜻은 보드랍다입니다.",
+      "examples": [
+        "천이 보드랍다."
+      ],
+      "aliases": [
+        "보드랍따"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-100",
+      "word": "보슬비",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가늘고 성기게 내리는 비는 보슬비입니다.",
+      "examples": [
+        "보슬비가 내렸다."
+      ],
+      "aliases": [
+        "보슬삐"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-101",
+      "word": "부랴부랴",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "매우 급하게 서두르는 모양은 부랴부랴입니다.",
+      "examples": [
+        "부랴부랴 나갔다."
+      ],
+      "aliases": [
+        "부랴부라"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-102",
+      "word": "부스스",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "부스스는 흐트러지거나 힘없이 일어나는 모양입니다.",
+      "examples": [
+        "머리가 부스스하다."
+      ],
+      "aliases": [
+        "부시시"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-103",
+      "word": "부엉이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "새 이름은 부엉이입니다.",
+      "examples": [
+        "부엉이가 울었다."
+      ],
+      "aliases": [
+        "부엉위"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-104",
+      "word": "북돋우다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "기운이나 용기를 높인다는 뜻은 북돋우다입니다.",
+      "examples": [
+        "용기를 북돋웠다."
+      ],
+      "aliases": [
+        "북돋구다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-105",
+      "word": "비뚤다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "곧지 않고 기울었다는 뜻은 비뚤다입니다.",
+      "examples": [
+        "선이 비뚤다."
+      ],
+      "aliases": [
+        "비뚫다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-106",
+      "word": "비로소",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어떤 일이 이루어진 뒤에 처음으로라는 뜻은 비로소입니다.",
+      "examples": [
+        "비로소 알았다."
+      ],
+      "aliases": [
+        "비로써"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-107",
+      "word": "빗나가다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "목표나 예상에서 어긋난다는 뜻은 빗나가다입니다.",
+      "examples": [
+        "예상이 빗나갔다."
+      ],
+      "aliases": [
+        "빚나가다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-108",
+      "word": "사뿐히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가볍고 부드럽게라는 뜻은 사뿐히입니다.",
+      "examples": [
+        "사뿐히 걸었다."
+      ],
+      "aliases": [
+        "사뿐이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-109",
+      "word": "살며시",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "조용하고 가볍게라는 뜻은 살며시입니다.",
+      "examples": [
+        "문을 살며시 열었다."
+      ],
+      "aliases": [
+        "살며씨"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-110",
+      "word": "샅샅이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "빠짐없이 구석구석이라는 뜻은 샅샅이입니다.",
+      "examples": [
+        "샅샅이 살폈다."
+      ],
+      "aliases": [
+        "샅샅히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-111",
+      "word": "새빨갛다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "매우 빨갛다는 뜻은 새빨갛다입니다.",
+      "examples": [
+        "새빨간 사과다."
+      ],
+      "aliases": [
+        "새빨가다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-112",
+      "word": "서슴다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "결단을 내리지 못하고 머뭇거린다는 뜻은 서슴다입니다.",
+      "examples": [
+        "서슴지 않고 말했다."
+      ],
+      "aliases": [
+        "서슴치다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-113",
+      "word": "섣불리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "신중하지 않게라는 뜻은 섣불리입니다.",
+      "examples": [
+        "섣불리 판단하지 않았다."
+      ],
+      "aliases": [
+        "섯불리"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-114",
+      "word": "성큼",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "큰 걸음을 내딛는 모양은 성큼입니다.",
+      "examples": [
+        "성큼 다가왔다."
+      ],
+      "aliases": [
+        "성큼히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-115",
+      "word": "소곤소곤",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "작은 목소리로 이야기하는 모양은 소곤소곤입니다.",
+      "examples": [
+        "소곤소곤 이야기했다."
+      ],
+      "aliases": [
+        "소근소근"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-116",
+      "word": "속속들이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "깊은 속까지 빠짐없이의 뜻은 속속들이입니다.",
+      "examples": [
+        "사정을 속속들이 알았다."
+      ],
+      "aliases": [
+        "속속들히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-117",
+      "word": "손쉽다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어렵지 않고 간편하다는 뜻은 손쉽다입니다.",
+      "examples": [
+        "손쉽게 해결했다."
+      ],
+      "aliases": [
+        "손쉽따"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-118",
+      "word": "수북이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "쌓인 모양이 많은 상태를 뜻하는 부사는 수북이입니다.",
+      "examples": [
+        "그릇에 수북이 담았다."
+      ],
+      "aliases": [
+        "수북히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-119",
+      "word": "수월하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "까다롭지 않고 쉽다는 뜻은 수월하다입니다.",
+      "examples": [
+        "작업이 수월했다."
+      ],
+      "aliases": [
+        "수훨하다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-120",
+      "word": "숙이다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "고개나 몸을 아래로 낮춘다는 뜻은 숙이다입니다.",
+      "examples": [
+        "고개를 숙였다."
+      ],
+      "aliases": [
+        "숙히다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-121",
+      "word": "스스럼없다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "조심하거나 거리끼는 마음이 없다는 뜻은 스스럼없다입니다.",
+      "examples": [
+        "스스럼없이 말했다."
+      ],
+      "aliases": [
+        "스스럼업다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-122",
+      "word": "슬그머니",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "남이 모르게 조용히라는 뜻은 슬그머니입니다.",
+      "examples": [
+        "슬그머니 자리를 떴다."
+      ],
+      "aliases": [
+        "슬그머이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-123",
+      "word": "시나브로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "모르는 사이에 조금씩이라는 뜻은 시나브로입니다.",
+      "examples": [
+        "시나브로 익숙해졌다."
+      ],
+      "aliases": [
+        "시나브루"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-124",
+      "word": "싫증",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "싫은 생각이나 느낌은 싫증으로 적습니다.",
+      "examples": [
+        "반복되는 일에 싫증이 났다."
+      ],
+      "aliases": [
+        "실증"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-125",
+      "word": "심심찮다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "드물지 않다는 뜻은 심심찮다입니다.",
+      "examples": [
+        "심심찮게 볼 수 있다."
+      ],
+      "aliases": [
+        "심심찬다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-126",
+      "word": "쌍둥이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "한 어머니에게서 같은 번에 태어난 아이들은 쌍둥이입니다.",
+      "examples": [
+        "쌍둥이 형제다."
+      ],
+      "aliases": [
+        "쌍동이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-127",
+      "word": "쌓다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "물건을 포개거나 경험 등을 모은다는 뜻은 쌓다입니다.",
+      "examples": [
+        "경험을 쌓았다."
+      ],
+      "aliases": [
+        "쌋다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-128",
+      "word": "쓸쓸하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "외롭고 적적하다는 뜻은 쓸쓸하다입니다.",
+      "examples": [
+        "거리가 쓸쓸했다."
+      ],
+      "aliases": [
+        "쓸쓸타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-129",
+      "word": "씻다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "물 등으로 깨끗하게 한다는 뜻은 씻다입니다.",
+      "examples": [
+        "손을 씻었다."
+      ],
+      "aliases": [
+        "씻따"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-130",
+      "word": "아득하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "멀거나 희미하다는 뜻은 아득하다입니다.",
+      "examples": [
+        "기억이 아득하다."
+      ],
+      "aliases": [
+        "아득타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-131",
+      "word": "아무렴",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "당연하다고 인정하는 감탄사는 아무렴입니다.",
+      "examples": [
+        "아무렴, 그렇고말고."
+      ],
+      "aliases": [
+        "아무럼"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-132",
+      "word": "아쉬움",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "아쉽다의 명사형은 아쉬움입니다.",
+      "examples": [
+        "아쉬움이 남았다."
+      ],
+      "aliases": [
+        "아쉬음"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-133",
+      "word": "안간힘",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "힘을 다해 버티려는 힘은 안간힘입니다.",
+      "examples": [
+        "안간힘을 썼다."
+      ],
+      "aliases": [
+        "앙간힘"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-134",
+      "word": "안쓰럽다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "안타깝고 가엾다는 뜻은 안쓰럽다입니다.",
+      "examples": [
+        "모습이 안쓰러웠다."
+      ],
+      "aliases": [
+        "안스럽다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-135",
+      "word": "알맞다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "적당하다는 형용사의 기본형은 알맞다입니다.",
+      "examples": [
+        "상황에 알맞은 답이다."
+      ],
+      "aliases": [
+        "알맞는다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-136",
+      "word": "앞서다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "앞에 위치하거나 앞질러 나간다는 뜻은 앞서다입니다.",
+      "examples": [
+        "한발 앞서 나갔다."
+      ],
+      "aliases": [
+        "압서다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-137",
+      "word": "애달프다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "슬프고 안타깝다는 뜻은 애달프다입니다.",
+      "examples": [
+        "애달픈 사연이다."
+      ],
+      "aliases": [
+        "애달푸다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-138",
+      "word": "어렴풋이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "희미하게라는 뜻의 부사는 어렴풋이입니다.",
+      "examples": [
+        "어렴풋이 기억난다."
+      ],
+      "aliases": [
+        "어렴풋히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-139",
+      "word": "어른스럽다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어른다운 성질을 나타내는 말은 어른스럽다입니다.",
+      "examples": [
+        "어른스러운 행동이다."
+      ],
+      "aliases": [
+        "어른스러우다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-140",
+      "word": "어설프다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "익숙하거나 완전하지 않다는 뜻은 어설프다입니다.",
+      "examples": [
+        "솜씨가 어설프다."
+      ],
+      "aliases": [
+        "어설푸다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-141",
+      "word": "억지로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "무리하게 힘을 써서라는 뜻은 억지로입니다.",
+      "examples": [
+        "억지로 웃었다."
+      ],
+      "aliases": [
+        "억지루"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-142",
+      "word": "얼마나",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "정도나 수량을 묻는 말은 얼마나입니다.",
+      "examples": [
+        "얼마나 기다렸니?"
+      ],
+      "aliases": [
+        "얼마낳"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-143",
+      "word": "엉뚱하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "예상과 다르거나 터무니없다는 뜻은 엉뚱하다입니다.",
+      "examples": [
+        "엉뚱한 답을 했다."
+      ],
+      "aliases": [
+        "엉뚱타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-144",
+      "word": "여태껏",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "지금까지라는 뜻은 여태껏입니다.",
+      "examples": [
+        "여태껏 기다렸다."
+      ],
+      "aliases": [
+        "여태것"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-145",
+      "word": "여하튼",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어떻든지라는 뜻의 부사는 여하튼입니다.",
+      "examples": [
+        "여하튼 진행하자."
+      ],
+      "aliases": [
+        "여하튼지"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-146",
+      "word": "엿보다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "몰래 살피거나 기회를 노린다는 뜻은 엿보다입니다.",
+      "examples": [
+        "기회를 엿보았다."
+      ],
+      "aliases": [
+        "엿보오다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-147",
+      "word": "오롯이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "온전하게라는 뜻은 오롯이입니다.",
+      "examples": [
+        "기억이 오롯이 남았다."
+      ],
+      "aliases": [
+        "오롯히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-148",
+      "word": "온전히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "완전하게라는 뜻의 부사는 온전히입니다.",
+      "examples": [
+        "온전히 보존했다."
+      ],
+      "aliases": [
+        "온전이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-149",
+      "word": "옳다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "이치에 맞는다는 뜻은 옳다입니다.",
+      "examples": [
+        "옳은 판단이다."
+      ],
+      "aliases": [
+        "올타"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-150",
+      "word": "우두커니",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "넋을 잃은 듯 서거나 앉은 모양은 우두커니입니다.",
+      "examples": [
+        "우두커니 서 있었다."
+      ],
+      "aliases": [
+        "우두커이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-151",
+      "word": "우연히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "뜻하지 않게라는 뜻의 부사는 우연히입니다.",
+      "examples": [
+        "우연히 만났다."
+      ],
+      "aliases": [
+        "우연이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-152",
+      "word": "움큼",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "손으로 한 줌 쥔 분량을 나타내는 말은 움큼입니다.",
+      "examples": [
+        "한 움큼 집었다."
+      ],
+      "aliases": [
+        "웅큼"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-153",
+      "word": "웅크리다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "몸을 움츠려 작게 한다는 뜻은 웅크리다입니다.",
+      "examples": [
+        "몸을 웅크렸다."
+      ],
+      "aliases": [
+        "웅쿠리다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-154",
+      "word": "유난히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "특별히 두드러지게라는 뜻은 유난히입니다.",
+      "examples": [
+        "유난히 밝았다."
+      ],
+      "aliases": [
+        "유난이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-155",
+      "word": "으레",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "당연한 일로 여긴다는 뜻은 으레입니다.",
+      "examples": [
+        "으레 하는 인사다."
+      ],
+      "aliases": [
+        "으례"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-156",
+      "word": "읊다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "시나 글을 소리 내어 읽는다는 뜻은 읊다입니다.",
+      "examples": [
+        "시를 읊었다."
+      ],
+      "aliases": [
+        "읍다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-157",
+      "word": "이윽고",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "얼마쯤 시간이 지난 뒤에라는 뜻은 이윽고입니다.",
+      "examples": [
+        "이윽고 문이 열렸다."
+      ],
+      "aliases": [
+        "이윽꼬"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-158",
+      "word": "익숙하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "오래 접해 낯설지 않다는 뜻은 익숙하다입니다.",
+      "examples": [
+        "이 환경에 익숙하다."
+      ],
+      "aliases": [
+        "익숙타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-159",
+      "word": "자그마하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "조금 작다는 뜻은 자그마하다입니다.",
+      "examples": [
+        "자그마한 방이다."
+      ],
+      "aliases": [
+        "자그만하다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-160",
+      "word": "자세히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "세세하고 분명하게라는 뜻은 자세히입니다.",
+      "examples": [
+        "자세히 설명했다."
+      ],
+      "aliases": [
+        "자세이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-161",
+      "word": "잠깐",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "아주 짧은 시간은 잠깐입니다.",
+      "examples": [
+        "잠깐 기다렸다."
+      ],
+      "aliases": [
+        "잠간"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-162",
+      "word": "잦다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "횟수가 많거나 물기가 줄어드는 뜻의 말은 잦다입니다.",
+      "examples": [
+        "비가 잦다."
+      ],
+      "aliases": [
+        "잦따"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-163",
+      "word": "재빠르다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "동작이 날래고 빠르다는 뜻은 재빠르다입니다.",
+      "examples": [
+        "재빠르게 움직였다."
+      ],
+      "aliases": [
+        "재빨르다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-164",
+      "word": "저절로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "인위적인 힘 없이 스스로라는 뜻은 저절로입니다.",
+      "examples": [
+        "문이 저절로 열렸다."
+      ],
+      "aliases": [
+        "저절루"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-165",
+      "word": "전혀",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "도무지 또는 완전히라는 뜻은 전혀입니다.",
+      "examples": [
+        "전혀 몰랐다."
+      ],
+      "aliases": [
+        "전혀히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-166",
+      "word": "점잖다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "언행이 의젓하다는 뜻은 점잖다입니다.",
+      "examples": [
+        "점잖은 태도였다."
+      ],
+      "aliases": [
+        "점잔타"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-167",
+      "word": "조용히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "소리가 없거나 적게라는 뜻은 조용히입니다.",
+      "examples": [
+        "조용히 읽었다."
+      ],
+      "aliases": [
+        "조용이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-168",
+      "word": "주저앉다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "그 자리에 내려앉는다는 뜻은 주저앉다입니다.",
+      "examples": [
+        "바닥에 주저앉았다."
+      ],
+      "aliases": [
+        "주저안다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-169",
+      "word": "줍다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "떨어진 물건을 집는다는 뜻은 줍다입니다.",
+      "examples": [
+        "종이를 주웠다."
+      ],
+      "aliases": [
+        "줍따"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-170",
+      "word": "즐거이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "즐겁게라는 뜻의 부사는 즐거이입니다.",
+      "examples": [
+        "즐거이 참여했다."
+      ],
+      "aliases": [
+        "즐거히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-171",
+      "word": "지루하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "오래 지속되어 싫증 난다는 뜻은 지루하다입니다.",
+      "examples": [
+        "기다림이 지루했다."
+      ],
+      "aliases": [
+        "지루타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-172",
+      "word": "질끈",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "힘주어 묶거나 감는 모양은 질끈입니다.",
+      "examples": [
+        "끈을 질끈 묶었다."
+      ],
+      "aliases": [
+        "질끈히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-173",
+      "word": "차곡차곡",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "가지런히 포개는 모양은 차곡차곡입니다.",
+      "examples": [
+        "책을 차곡차곡 쌓았다."
+      ],
+      "aliases": [
+        "차곡차곱"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-174",
+      "word": "차라리",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "다른 것보다 낫다고 선택하는 뜻은 차라리입니다.",
+      "examples": [
+        "차라리 쉬는 편이 낫다."
+      ],
+      "aliases": [
+        "차라리히"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-175",
+      "word": "차분하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "마음이나 태도가 가라앉아 안정되었다는 뜻은 차분하다입니다.",
+      "examples": [
+        "차분하게 설명했다."
+      ],
+      "aliases": [
+        "차분타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-176",
+      "word": "찬찬히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "조급하지 않고 차분하게라는 뜻은 찬찬히입니다.",
+      "examples": [
+        "찬찬히 읽었다."
+      ],
+      "aliases": [
+        "찬찬이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-177",
+      "word": "촘촘히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "틈이 좁게라는 뜻은 촘촘히입니다.",
+      "examples": [
+        "촘촘히 배열했다."
+      ],
+      "aliases": [
+        "촘촘이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-178",
+      "word": "추스르다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "몸이나 마음을 가다듬는다는 뜻은 추스르다입니다.",
+      "examples": [
+        "마음을 추슬렀다."
+      ],
+      "aliases": [
+        "추스리다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-179",
+      "word": "충분히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "모자라지 않게라는 뜻은 충분히입니다.",
+      "examples": [
+        "충분히 쉬었다."
+      ],
+      "aliases": [
+        "충분이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-180",
+      "word": "치르다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "일을 겪거나 대금을 지급한다는 뜻은 치르다입니다.",
+      "examples": [
+        "시험을 치렀다."
+      ],
+      "aliases": [
+        "치루다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-181",
+      "word": "커다랗다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "매우 크다는 뜻은 커다랗다입니다.",
+      "examples": [
+        "커다란 나무다."
+      ],
+      "aliases": [
+        "커다라다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-182",
+      "word": "큼직하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "상당히 크다는 뜻은 큼직하다입니다.",
+      "examples": [
+        "큼직한 글씨다."
+      ],
+      "aliases": [
+        "큼직타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-183",
+      "word": "탐탁하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "마음에 들어 만족스럽다는 뜻은 탐탁하다입니다.",
+      "examples": [
+        "탐탁하지 않다."
+      ],
+      "aliases": [
+        "탐탁타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-184",
+      "word": "터무니없다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "근거나 이치가 없다는 뜻은 터무니없다입니다.",
+      "examples": [
+        "터무니없는 주장이다."
+      ],
+      "aliases": [
+        "터무니업다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-185",
+      "word": "톡톡히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "충분하게 또는 단단하게라는 뜻은 톡톡히입니다.",
+      "examples": [
+        "역할을 톡톡히 했다."
+      ],
+      "aliases": [
+        "톡톡이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-186",
+      "word": "튼튼하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "단단하고 굳세다는 뜻은 튼튼하다입니다.",
+      "examples": [
+        "튼튼한 의자다."
+      ],
+      "aliases": [
+        "튼튼타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-187",
+      "word": "파랗다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "푸른 빛깔이라는 뜻은 파랗다입니다.",
+      "examples": [
+        "하늘이 파랗다."
+      ],
+      "aliases": [
+        "파라다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-188",
+      "word": "푸르다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "푸른 빛깔을 띤다는 뜻은 푸르다입니다.",
+      "examples": [
+        "숲이 푸르다."
+      ],
+      "aliases": [
+        "푸르르다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-189",
+      "word": "하염없이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "끝없이 또는 시름에 잠겨라는 뜻은 하염없이입니다.",
+      "examples": [
+        "하염없이 기다렸다."
+      ],
+      "aliases": [
+        "하염업이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-190",
+      "word": "한결같이",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "변함없이 일정하게라는 뜻은 한결같이입니다.",
+      "examples": [
+        "한결같이 노력했다."
+      ],
+      "aliases": [
+        "한결갖이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-191",
+      "word": "함부로",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "조심하지 않고 마구라는 뜻은 함부로입니다.",
+      "examples": [
+        "함부로 말하지 않았다."
+      ],
+      "aliases": [
+        "함부루"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-192",
+      "word": "허둥지둥",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "어찌할 바를 몰라 서두르는 모양은 허둥지둥입니다.",
+      "examples": [
+        "허둥지둥 뛰었다."
+      ],
+      "aliases": [
+        "허둥지둠"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-193",
+      "word": "헐렁하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "공간이 넉넉하고 느슨하다는 뜻은 헐렁하다입니다.",
+      "examples": [
+        "옷이 헐렁하다."
+      ],
+      "aliases": [
+        "헐렁타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-194",
+      "word": "훌륭하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "매우 좋고 뛰어나다는 뜻은 훌륭하다입니다.",
+      "examples": [
+        "훌륭한 작품이다."
+      ],
+      "aliases": [
+        "훌륭타다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-195",
+      "word": "흔쾌히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "기쁘고 시원스럽게라는 뜻은 흔쾌히입니다.",
+      "examples": [
+        "흔쾌히 수락했다."
+      ],
+      "aliases": [
+        "흔쾌이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-196",
+      "word": "힘껏",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "힘을 다하여라는 뜻은 힘껏입니다.",
+      "examples": [
+        "힘껏 밀었다."
+      ],
+      "aliases": [
+        "힘것"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-197",
+      "word": "희끗희끗",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "흰 빛깔이 드문드문 보이는 모양은 희끗희끗입니다.",
+      "examples": [
+        "머리가 희끗희끗하다."
+      ],
+      "aliases": [
+        "희끗희끗이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-198",
+      "word": "흐뭇하다",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "마음이 만족스럽다는 뜻은 흐뭇하다입니다.",
+      "examples": [
+        "흐뭇한 표정이다."
+      ],
+      "aliases": [
+        "흐믓하다"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-199",
+      "word": "훨씬",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "정도가 크게 차이 난다는 뜻은 훨씬입니다.",
+      "examples": [
+        "훨씬 좋아졌다."
+      ],
+      "aliases": [
+        "훨신"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "spelling-200",
+      "word": "꼼꼼히",
+      "category": "맞춤법",
+      "pos": "",
+      "definition": "빈틈없이 세밀하게라는 뜻은 꼼꼼히입니다.",
+      "examples": [
+        "꼼꼼히 읽었다."
+      ],
+      "aliases": [
+        "꼼꼼이"
+      ],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    }
+  ]
+}

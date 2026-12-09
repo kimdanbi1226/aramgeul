@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "collection": "native",
+  "entries": [
+    {
+      "id": "native-001",
+      "word": "너울",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "바다에서 일어나는 크고 사나운 물결 등을 이르는 말",
+      "examples": [
+        "바다에 큰 너울이 일었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-002",
+      "word": "여울",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "강이나 개울에서 물이 얕거나 좁아 빠르게 흐르는 곳",
+      "examples": [
+        "여울을 따라 물이 흘렀다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-003",
+      "word": "미리내",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "은하수를 이르는 말",
+      "examples": [
+        "맑은 밤하늘에 미리내가 보였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-004",
+      "word": "보름달",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "음력 보름 무렵에 둥글게 보이는 달",
+      "examples": [
+        "보름달이 지붕 위에 떠올랐다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-005",
+      "word": "윤슬",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "햇빛이나 달빛에 비치어 반짝이는 잔물결",
+      "examples": [
+        "호수 위로 윤슬이 반짝였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-006",
+      "word": "물비늘",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "잔잔한 물결에 햇빛이 비치어 비늘처럼 반짝이는 모양",
+      "examples": [
+        "강물 위에 물비늘이 일었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-007",
+      "word": "산들바람",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "가볍고 시원하게 부는 바람",
+      "examples": [
+        "산들바람이 창으로 들어왔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-008",
+      "word": "한들한들",
+      "category": "순우리말·관용",
+      "pos": "부사",
+      "definition": "가볍게 이리저리 자꾸 흔들리는 모양",
+      "examples": [
+        "꽃이 한들한들 흔들렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-009",
+      "word": "도란도란",
+      "category": "순우리말·관용",
+      "pos": "부사",
+      "definition": "여러 사람이 나지막한 목소리로 정답게 이야기하는 모양",
+      "examples": [
+        "식탁에서 도란도란 이야기를 나누었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-010",
+      "word": "소담스럽다",
+      "category": "순우리말·관용",
+      "pos": "형용사",
+      "definition": "생김새가 탐스럽거나 음식이 먹음직스럽다는 뜻",
+      "examples": [
+        "소담스러운 꽃이 피었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-011",
+      "word": "마루",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "집에서 판자 등을 깔아 만든 바닥 또는 산 등의 꼭대기를 뜻하는 말",
+      "examples": [
+        "마루에 앉아 바람을 쐬었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-012",
+      "word": "새벽녘",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "날이 밝아 올 무렵",
+      "examples": [
+        "새벽녘에 비가 그쳤다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-013",
+      "word": "해거름",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "해가 서쪽으로 넘어가는 무렵",
+      "examples": [
+        "해거름에 집으로 돌아왔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-014",
+      "word": "알짬",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "내용 가운데 가장 중요하고 알찬 부분",
+      "examples": [
+        "이야기의 알짬만 간추렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-015",
+      "word": "더께",
+      "category": "순우리말·관용",
+      "pos": "명사",
+      "definition": "물건에 오랫동안 쌓여 두껍게 붙은 때나 먼지",
+      "examples": [
+        "가구에 먼지 더께가 앉았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-016",
+      "word": "가시방석에 앉다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "마음이 몹시 불편하고 불안한 상태를 비유하는 말",
+      "examples": [
+        "실수를 들킬까 가시방석에 앉은 듯했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-017",
+      "word": "가슴을 쓸어내리다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "걱정하던 일이 무사히 지나가 안심한다는 뜻",
+      "examples": [
+        "무사하다는 소식에 가슴을 쓸어내렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-018",
+      "word": "간이 콩알만 해지다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "몹시 놀라거나 두렵다는 뜻",
+      "examples": [
+        "갑작스러운 소리에 간이 콩알만 해졌다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-019",
+      "word": "귀가 얇다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "남의 말을 쉽게 믿고 영향을 받는 성향을 이르는 말",
+      "examples": [
+        "귀가 얇아 자주 생각을 바꾼다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-020",
+      "word": "귀에 못이 박히다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "같은 말을 너무 많이 들어 싫증이 난다는 뜻",
+      "examples": [
+        "그 말을 귀에 못이 박히도록 들었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-021",
+      "word": "눈이 높다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "대상을 고르는 기준이나 기대 수준이 높다는 뜻",
+      "examples": [
+        "작품을 보는 눈이 높다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-022",
+      "word": "눈코 뜰 새 없다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "몹시 바빠서 쉴 틈이 없다는 뜻",
+      "examples": [
+        "마감 준비로 눈코 뜰 새 없었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-023",
+      "word": "눈에 밟히다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "어떤 모습이 자꾸 생각나 마음에 걸린다는 뜻",
+      "examples": [
+        "남겨 두고 온 아이가 눈에 밟혔다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-024",
+      "word": "발이 넓다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "알고 지내는 사람이 많다는 뜻",
+      "examples": [
+        "그는 업계에서 발이 넓다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-025",
+      "word": "발 벗고 나서다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "어떤 일을 위해 적극적으로 나선다는 뜻",
+      "examples": [
+        "동료들이 문제 해결에 발 벗고 나섰다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-026",
+      "word": "손이 크다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "물건이나 음식 등을 넉넉하게 마련하는 성향을 뜻하기도 하는 말",
+      "examples": [
+        "어머니는 손이 커서 음식을 넉넉히 준비한다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-027",
+      "word": "손에 땀을 쥐다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "긴장되거나 아슬아슬한 상황에 깊이 몰입한다는 뜻",
+      "examples": [
+        "경기를 보며 손에 땀을 쥐었다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-028",
+      "word": "손을 놓다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "하던 일을 그만두거나 관여하지 않는다는 뜻",
+      "examples": [
+        "잠시 작업에서 손을 놓았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-029",
+      "word": "어깨가 무겁다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "책임이나 부담이 크다는 뜻",
+      "examples": [
+        "새로운 역할을 맡아 어깨가 무겁다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-030",
+      "word": "입이 무겁다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "비밀이나 들은 이야기를 함부로 말하지 않는다는 뜻",
+      "examples": [
+        "그는 입이 무거워 비밀을 지킨다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-031",
+      "word": "입을 모으다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "여러 사람이 같은 의견을 말한다는 뜻",
+      "examples": [
+        "참석자들은 개선이 필요하다고 입을 모았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-032",
+      "word": "코앞에 닥치다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "어떤 일이 시간상 매우 가까워졌다는 뜻",
+      "examples": [
+        "마감이 코앞에 닥쳤다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-033",
+      "word": "허리띠를 졸라매다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "지출을 줄이고 생활을 아낀다는 뜻",
+      "examples": [
+        "가계 지출을 줄이려고 허리띠를 졸라맸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-034",
+      "word": "머리를 맞대다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "여러 사람이 함께 의논하거나 생각한다는 뜻",
+      "examples": [
+        "팀원들이 머리를 맞대고 해결책을 찾았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-035",
+      "word": "마음에 새기다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "말이나 경험 등을 잊지 않도록 깊이 기억한다는 뜻",
+      "examples": [
+        "선생님의 조언을 마음에 새겼다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-036",
+      "word": "기를 쓰다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "온 힘을 다해 애쓴다는 뜻",
+      "examples": [
+        "그는 목표를 이루려고 기를 썼다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-037",
+      "word": "고개를 끄덕이다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "동의나 이해의 뜻을 나타내는 행동을 이르는 말",
+      "examples": [
+        "설명을 듣고 고개를 끄덕였다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-038",
+      "word": "등을 돌리다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "관계를 끊거나 외면한다는 뜻",
+      "examples": [
+        "그는 부당한 제안에 등을 돌렸다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-039",
+      "word": "날개를 달다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "어떤 일이 더 활발하게 이루어질 힘이나 조건을 얻는다는 뜻",
+      "examples": [
+        "지원 사업으로 연구에 날개를 달았다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    },
+    {
+      "id": "native-040",
+      "word": "눈앞이 캄캄하다",
+      "category": "순우리말·관용",
+      "pos": "관용 표현",
+      "definition": "어려운 상황에서 어떻게 해야 할지 막막하다는 뜻",
+      "examples": [
+        "자료를 잃어버려 눈앞이 캄캄했다."
+      ],
+      "aliases": [],
+      "related": [],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요"
+    }
+  ]
+}

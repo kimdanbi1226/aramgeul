@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "collection": "spacing",
+  "entries": [
+    {
+      "id": "spacing-001",
+      "word": "먹을 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "먹을 수 있다."
+      ],
+      "aliases": [
+        "먹을수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-002",
+      "word": "읽을 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "읽을 수 있다."
+      ],
+      "aliases": [
+        "읽을수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-003",
+      "word": "쓸 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "쓸 수 있다."
+      ],
+      "aliases": [
+        "쓸수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-004",
+      "word": "볼 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "볼 수 있다."
+      ],
+      "aliases": [
+        "볼수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-005",
+      "word": "갈 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "갈 수 있다."
+      ],
+      "aliases": [
+        "갈수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-006",
+      "word": "올 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "올 수 있다."
+      ],
+      "aliases": [
+        "올수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-007",
+      "word": "들을 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "들을 수 있다."
+      ],
+      "aliases": [
+        "들을수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-008",
+      "word": "만들 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "만들 수 있다."
+      ],
+      "aliases": [
+        "만들수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-009",
+      "word": "찾을 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "찾을 수 있다."
+      ],
+      "aliases": [
+        "찾을수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-010",
+      "word": "배울 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "배울 수 있다."
+      ],
+      "aliases": [
+        "배울수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-011",
+      "word": "설명할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "설명할 수 있다."
+      ],
+      "aliases": [
+        "설명할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-012",
+      "word": "확인할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "확인할 수 있다."
+      ],
+      "aliases": [
+        "확인할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-013",
+      "word": "선택할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "선택할 수 있다."
+      ],
+      "aliases": [
+        "선택할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-014",
+      "word": "비교할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "비교할 수 있다."
+      ],
+      "aliases": [
+        "비교할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-015",
+      "word": "수정할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "수정할 수 있다."
+      ],
+      "aliases": [
+        "수정할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-016",
+      "word": "이용할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "이용할 수 있다."
+      ],
+      "aliases": [
+        "이용할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-017",
+      "word": "참여할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "참여할 수 있다."
+      ],
+      "aliases": [
+        "참여할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-018",
+      "word": "기다릴 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "기다릴 수 있다."
+      ],
+      "aliases": [
+        "기다릴수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-019",
+      "word": "도와줄 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "도와줄 수 있다."
+      ],
+      "aliases": [
+        "도와줄수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-020",
+      "word": "이해할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "이해할 수 있다."
+      ],
+      "aliases": [
+        "이해할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-021",
+      "word": "분석할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "분석할 수 있다."
+      ],
+      "aliases": [
+        "분석할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-022",
+      "word": "해결할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "해결할 수 있다."
+      ],
+      "aliases": [
+        "해결할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-023",
+      "word": "준비할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "준비할 수 있다."
+      ],
+      "aliases": [
+        "준비할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-024",
+      "word": "제출할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "제출할 수 있다."
+      ],
+      "aliases": [
+        "제출할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-025",
+      "word": "기록할 수 있다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성을 나타내는 의존 명사 ‘수’는 관형어와 띄어 쓰고, 뒤의 ‘있다’도 띄어 씁니다.",
+      "examples": [
+        "기록할 수 있다."
+      ],
+      "aliases": [
+        "기록할수있다"
+      ],
+      "related": [
+        "수 있다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 있다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-026",
+      "word": "먹을 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "먹을 수 없다."
+      ],
+      "aliases": [
+        "먹을수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-027",
+      "word": "읽을 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "읽을 수 없다."
+      ],
+      "aliases": [
+        "읽을수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-028",
+      "word": "쓸 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "쓸 수 없다."
+      ],
+      "aliases": [
+        "쓸수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-029",
+      "word": "볼 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "볼 수 없다."
+      ],
+      "aliases": [
+        "볼수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-030",
+      "word": "갈 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "갈 수 없다."
+      ],
+      "aliases": [
+        "갈수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-031",
+      "word": "올 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "올 수 없다."
+      ],
+      "aliases": [
+        "올수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-032",
+      "word": "들을 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "들을 수 없다."
+      ],
+      "aliases": [
+        "들을수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-033",
+      "word": "만들 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "만들 수 없다."
+      ],
+      "aliases": [
+        "만들수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-034",
+      "word": "찾을 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "찾을 수 없다."
+      ],
+      "aliases": [
+        "찾을수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-035",
+      "word": "배울 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "배울 수 없다."
+      ],
+      "aliases": [
+        "배울수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-036",
+      "word": "설명할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "설명할 수 없다."
+      ],
+      "aliases": [
+        "설명할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-037",
+      "word": "확인할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "확인할 수 없다."
+      ],
+      "aliases": [
+        "확인할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-038",
+      "word": "선택할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "선택할 수 없다."
+      ],
+      "aliases": [
+        "선택할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-039",
+      "word": "비교할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "비교할 수 없다."
+      ],
+      "aliases": [
+        "비교할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-040",
+      "word": "수정할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "수정할 수 없다."
+      ],
+      "aliases": [
+        "수정할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-041",
+      "word": "이용할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "이용할 수 없다."
+      ],
+      "aliases": [
+        "이용할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-042",
+      "word": "참여할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "참여할 수 없다."
+      ],
+      "aliases": [
+        "참여할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-043",
+      "word": "기다릴 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "기다릴 수 없다."
+      ],
+      "aliases": [
+        "기다릴수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-044",
+      "word": "도와줄 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "도와줄 수 없다."
+      ],
+      "aliases": [
+        "도와줄수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-045",
+      "word": "이해할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "이해할 수 없다."
+      ],
+      "aliases": [
+        "이해할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-046",
+      "word": "분석할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "분석할 수 없다."
+      ],
+      "aliases": [
+        "분석할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-047",
+      "word": "해결할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "해결할 수 없다."
+      ],
+      "aliases": [
+        "해결할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-048",
+      "word": "준비할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "준비할 수 없다."
+      ],
+      "aliases": [
+        "준비할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-049",
+      "word": "제출할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "제출할 수 없다."
+      ],
+      "aliases": [
+        "제출할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-050",
+      "word": "기록할 수 없다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "가능성의 부정을 나타내는 ‘수 없다’에서 의존 명사 ‘수’는 앞말 및 ‘없다’와 띄어 씁니다.",
+      "examples": [
+        "기록할 수 없다."
+      ],
+      "aliases": [
+        "기록할수없다"
+      ],
+      "related": [
+        "수 없다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "수 없다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-051",
+      "word": "좋을 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "좋을 것 같다."
+      ],
+      "aliases": [
+        "좋을것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-052",
+      "word": "나쁠 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "나쁠 것 같다."
+      ],
+      "aliases": [
+        "나쁠것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-053",
+      "word": "쉬울 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "쉬울 것 같다."
+      ],
+      "aliases": [
+        "쉬울것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-054",
+      "word": "어려울 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "어려울 것 같다."
+      ],
+      "aliases": [
+        "어려울것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-055",
+      "word": "빠를 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "빠를 것 같다."
+      ],
+      "aliases": [
+        "빠를것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-056",
+      "word": "느릴 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "느릴 것 같다."
+      ],
+      "aliases": [
+        "느릴것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-057",
+      "word": "맞을 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "맞을 것 같다."
+      ],
+      "aliases": [
+        "맞을것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-058",
+      "word": "틀릴 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "틀릴 것 같다."
+      ],
+      "aliases": [
+        "틀릴것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-059",
+      "word": "필요할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "필요할 것 같다."
+      ],
+      "aliases": [
+        "필요할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-060",
+      "word": "가능할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "가능할 것 같다."
+      ],
+      "aliases": [
+        "가능할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-061",
+      "word": "충분할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "충분할 것 같다."
+      ],
+      "aliases": [
+        "충분할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-062",
+      "word": "부족할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "부족할 것 같다."
+      ],
+      "aliases": [
+        "부족할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-063",
+      "word": "비슷할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "비슷할 것 같다."
+      ],
+      "aliases": [
+        "비슷할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-064",
+      "word": "다를 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "다를 것 같다."
+      ],
+      "aliases": [
+        "다를것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-065",
+      "word": "편할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "편할 것 같다."
+      ],
+      "aliases": [
+        "편할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-066",
+      "word": "불편할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "불편할 것 같다."
+      ],
+      "aliases": [
+        "불편할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-067",
+      "word": "늦을 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "늦을 것 같다."
+      ],
+      "aliases": [
+        "늦을것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-068",
+      "word": "도착할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "도착할 것 같다."
+      ],
+      "aliases": [
+        "도착할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-069",
+      "word": "성공할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "성공할 것 같다."
+      ],
+      "aliases": [
+        "성공할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-070",
+      "word": "실패할 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "실패할 것 같다."
+      ],
+      "aliases": [
+        "실패할것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-071",
+      "word": "변경될 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "변경될 것 같다."
+      ],
+      "aliases": [
+        "변경될것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-072",
+      "word": "완료될 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "완료될 것 같다."
+      ],
+      "aliases": [
+        "완료될것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-073",
+      "word": "늘어날 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "늘어날 것 같다."
+      ],
+      "aliases": [
+        "늘어날것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-074",
+      "word": "줄어들 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "줄어들 것 같다."
+      ],
+      "aliases": [
+        "줄어들것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-075",
+      "word": "이어질 것 같다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "추측을 나타내는 ‘것 같다’에서 의존 명사 ‘것’은 앞말과 띄어 쓰고 ‘같다’도 띄어 씁니다.",
+      "examples": [
+        "이어질 것 같다."
+      ],
+      "aliases": [
+        "이어질것같다"
+      ],
+      "related": [
+        "것 같다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "것 같다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-076",
+      "word": "먹을 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "먹을 때 주의하세요."
+      ],
+      "aliases": [
+        "먹을때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-077",
+      "word": "읽을 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "읽을 때 주의하세요."
+      ],
+      "aliases": [
+        "읽을때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-078",
+      "word": "쓸 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "쓸 때 주의하세요."
+      ],
+      "aliases": [
+        "쓸때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-079",
+      "word": "볼 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "볼 때 주의하세요."
+      ],
+      "aliases": [
+        "볼때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-080",
+      "word": "갈 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "갈 때 주의하세요."
+      ],
+      "aliases": [
+        "갈때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-081",
+      "word": "올 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "올 때 주의하세요."
+      ],
+      "aliases": [
+        "올때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-082",
+      "word": "들을 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "들을 때 주의하세요."
+      ],
+      "aliases": [
+        "들을때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-083",
+      "word": "만들 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "만들 때 주의하세요."
+      ],
+      "aliases": [
+        "만들때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-084",
+      "word": "찾을 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "찾을 때 주의하세요."
+      ],
+      "aliases": [
+        "찾을때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-085",
+      "word": "배울 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "배울 때 주의하세요."
+      ],
+      "aliases": [
+        "배울때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-086",
+      "word": "설명할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "설명할 때 주의하세요."
+      ],
+      "aliases": [
+        "설명할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-087",
+      "word": "확인할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "확인할 때 주의하세요."
+      ],
+      "aliases": [
+        "확인할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-088",
+      "word": "선택할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "선택할 때 주의하세요."
+      ],
+      "aliases": [
+        "선택할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-089",
+      "word": "비교할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "비교할 때 주의하세요."
+      ],
+      "aliases": [
+        "비교할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-090",
+      "word": "수정할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "수정할 때 주의하세요."
+      ],
+      "aliases": [
+        "수정할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-091",
+      "word": "이용할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "이용할 때 주의하세요."
+      ],
+      "aliases": [
+        "이용할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-092",
+      "word": "참여할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "참여할 때 주의하세요."
+      ],
+      "aliases": [
+        "참여할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-093",
+      "word": "기다릴 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "기다릴 때 주의하세요."
+      ],
+      "aliases": [
+        "기다릴때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-094",
+      "word": "도와줄 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "도와줄 때 주의하세요."
+      ],
+      "aliases": [
+        "도와줄때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-095",
+      "word": "이해할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "이해할 때 주의하세요."
+      ],
+      "aliases": [
+        "이해할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-096",
+      "word": "분석할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "분석할 때 주의하세요."
+      ],
+      "aliases": [
+        "분석할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-097",
+      "word": "해결할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "해결할 때 주의하세요."
+      ],
+      "aliases": [
+        "해결할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-098",
+      "word": "준비할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "준비할 때 주의하세요."
+      ],
+      "aliases": [
+        "준비할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-099",
+      "word": "제출할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "제출할 때 주의하세요."
+      ],
+      "aliases": [
+        "제출할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-100",
+      "word": "기록할 때",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "시간이나 경우를 뜻하는 명사 ‘때’는 앞의 관형어와 띄어 씁니다.",
+      "examples": [
+        "기록할 때 주의하세요."
+      ],
+      "aliases": [
+        "기록할때"
+      ],
+      "related": [
+        "때"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "때",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-101",
+      "word": "기다릴 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "기다릴 뿐이다."
+      ],
+      "aliases": [
+        "기다릴뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-102",
+      "word": "바랄 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "바랄 뿐이다."
+      ],
+      "aliases": [
+        "바랄뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-103",
+      "word": "믿을 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "믿을 뿐이다."
+      ],
+      "aliases": [
+        "믿을뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-104",
+      "word": "지켜볼 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "지켜볼 뿐이다."
+      ],
+      "aliases": [
+        "지켜볼뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-105",
+      "word": "살펴볼 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "살펴볼 뿐이다."
+      ],
+      "aliases": [
+        "살펴볼뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-106",
+      "word": "읽을 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "읽을 뿐이다."
+      ],
+      "aliases": [
+        "읽을뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-107",
+      "word": "들을 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "들을 뿐이다."
+      ],
+      "aliases": [
+        "들을뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-108",
+      "word": "웃을 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "웃을 뿐이다."
+      ],
+      "aliases": [
+        "웃을뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-109",
+      "word": "울 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "울 뿐이다."
+      ],
+      "aliases": [
+        "울뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-110",
+      "word": "놀랄 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "놀랄 뿐이다."
+      ],
+      "aliases": [
+        "놀랄뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-111",
+      "word": "감탄할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "감탄할 뿐이다."
+      ],
+      "aliases": [
+        "감탄할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-112",
+      "word": "아쉬워할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "아쉬워할 뿐이다."
+      ],
+      "aliases": [
+        "아쉬워할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-113",
+      "word": "고마워할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "고마워할 뿐이다."
+      ],
+      "aliases": [
+        "고마워할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-114",
+      "word": "노력할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "노력할 뿐이다."
+      ],
+      "aliases": [
+        "노력할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-115",
+      "word": "집중할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "집중할 뿐이다."
+      ],
+      "aliases": [
+        "집중할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-116",
+      "word": "기억할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "기억할 뿐이다."
+      ],
+      "aliases": [
+        "기억할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-117",
+      "word": "확인할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "확인할 뿐이다."
+      ],
+      "aliases": [
+        "확인할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-118",
+      "word": "검토할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "검토할 뿐이다."
+      ],
+      "aliases": [
+        "검토할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-119",
+      "word": "설명할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "설명할 뿐이다."
+      ],
+      "aliases": [
+        "설명할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-120",
+      "word": "전달할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "전달할 뿐이다."
+      ],
+      "aliases": [
+        "전달할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-121",
+      "word": "참고할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "참고할 뿐이다."
+      ],
+      "aliases": [
+        "참고할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-122",
+      "word": "비교할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "비교할 뿐이다."
+      ],
+      "aliases": [
+        "비교할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-123",
+      "word": "선택할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "선택할 뿐이다."
+      ],
+      "aliases": [
+        "선택할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-124",
+      "word": "정리할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "정리할 뿐이다."
+      ],
+      "aliases": [
+        "정리할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-125",
+      "word": "기록할 뿐이다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "관형어 뒤의 의존 명사 ‘뿐’은 앞말과 띄어 쓰고 서술격 조사 ‘이다’는 붙여 씁니다.",
+      "examples": [
+        "기록할 뿐이다."
+      ],
+      "aliases": [
+        "기록할뿐이다"
+      ],
+      "related": [
+        "뿐이다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "뿐이다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-126",
+      "word": "먹을 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "먹을 줄 안다."
+      ],
+      "aliases": [
+        "먹을줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-127",
+      "word": "읽을 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "읽을 줄 안다."
+      ],
+      "aliases": [
+        "읽을줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-128",
+      "word": "쓸 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "쓸 줄 안다."
+      ],
+      "aliases": [
+        "쓸줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-129",
+      "word": "볼 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "볼 줄 안다."
+      ],
+      "aliases": [
+        "볼줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-130",
+      "word": "들을 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "들을 줄 안다."
+      ],
+      "aliases": [
+        "들을줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-131",
+      "word": "만들 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "만들 줄 안다."
+      ],
+      "aliases": [
+        "만들줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-132",
+      "word": "찾을 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "찾을 줄 안다."
+      ],
+      "aliases": [
+        "찾을줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-133",
+      "word": "배울 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "배울 줄 안다."
+      ],
+      "aliases": [
+        "배울줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-134",
+      "word": "설명할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "설명할 줄 안다."
+      ],
+      "aliases": [
+        "설명할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-135",
+      "word": "확인할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "확인할 줄 안다."
+      ],
+      "aliases": [
+        "확인할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-136",
+      "word": "선택할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "선택할 줄 안다."
+      ],
+      "aliases": [
+        "선택할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-137",
+      "word": "비교할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "비교할 줄 안다."
+      ],
+      "aliases": [
+        "비교할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-138",
+      "word": "수정할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "수정할 줄 안다."
+      ],
+      "aliases": [
+        "수정할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-139",
+      "word": "이용할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "이용할 줄 안다."
+      ],
+      "aliases": [
+        "이용할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-140",
+      "word": "기다릴 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "기다릴 줄 안다."
+      ],
+      "aliases": [
+        "기다릴줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-141",
+      "word": "도와줄 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "도와줄 줄 안다."
+      ],
+      "aliases": [
+        "도와줄줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-142",
+      "word": "이해할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "이해할 줄 안다."
+      ],
+      "aliases": [
+        "이해할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-143",
+      "word": "분석할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "분석할 줄 안다."
+      ],
+      "aliases": [
+        "분석할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-144",
+      "word": "해결할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "해결할 줄 안다."
+      ],
+      "aliases": [
+        "해결할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-145",
+      "word": "준비할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "준비할 줄 안다."
+      ],
+      "aliases": [
+        "준비할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-146",
+      "word": "기록할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "기록할 줄 안다."
+      ],
+      "aliases": [
+        "기록할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-147",
+      "word": "요리할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "요리할 줄 안다."
+      ],
+      "aliases": [
+        "요리할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-148",
+      "word": "운전할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "운전할 줄 안다."
+      ],
+      "aliases": [
+        "운전할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-149",
+      "word": "수영할 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "수영할 줄 안다."
+      ],
+      "aliases": [
+        "수영할줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    },
+    {
+      "id": "spacing-150",
+      "word": "그릴 줄 안다",
+      "category": "띄어쓰기",
+      "pos": "",
+      "definition": "방법이나 능력을 나타내는 의존 명사 ‘줄’은 앞의 관형어와 띄어 쓰고 ‘안다’도 띄어 씁니다.",
+      "examples": [
+        "그릴 줄 안다."
+      ],
+      "aliases": [
+        "그릴줄안다"
+      ],
+      "related": [
+        "줄 안다"
+      ],
+      "source": "아람글 자체 작성",
+      "review": "검수 필요",
+      "ruleGroup": "줄 안다",
+      "ruleReference": "한글 맞춤법 제42항 참고"
+    }
+  ]
+}
