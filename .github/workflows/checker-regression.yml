@@ -1,0 +1,37 @@
+name: Korean checker regression
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'lib/rules/**'
+      - 'data/lexicon/**'
+      - 'data/qa/**'
+      - 'scripts/run-regression.mjs'
+      - '.github/workflows/checker-regression.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run complete regression
+        shell: bash
+        run: |
+          set +e
+          node scripts/run-regression.mjs > regression-results.json
+          code=$?
+          node -e 'const r=require("./regression-results.json"); console.log(JSON.stringify({engine:r.engine,total:r.total,passed:r.passed,groups:r.groups,firstFailures:r.failures.slice(0,20)},null,2))'
+          exit "$code"
+      - name: Preserve complete results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checker-regression-results
+          path: regression-results.json
+          if-no-files-found: warn
+          retention-days: 30
