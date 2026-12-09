@@ -37,6 +37,7 @@ jobs:
           for name in LICENSE NOTICE; do
             curl --fail --location "https://raw.githubusercontent.com/bab2min/Kiwi/v0.24.0/$name" -o "_site/lib/rules/kiwi-assets/$name"
           done
+          python3 -c 'from pathlib import Path; p=Path("_site/checker.html"); s=p.read_text(); assert "</head>" in s; p.write_text(s.replace("</head>", "<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>", 1))'
           du -sh _site
       - uses: actions/upload-pages-artifact@v3
         with:
