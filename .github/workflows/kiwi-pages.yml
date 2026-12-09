@@ -1,0 +1,53 @@
+name: Build Aramgeul Pages with Kiwi
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: aramgeul-pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts kiwi-nlp@0.24.0
+      - name: Prepare static assets
+        run: |
+          mkdir -p .kiwi-model _site
+          curl --fail --location --retry 2 https://github.com/bab2min/Kiwi/releases/download/v0.24.0/kiwi_model_v0.24.0_base.tgz -o /tmp/kiwi-model.tgz
+          tar -xzf /tmp/kiwi-model.tgz -C .kiwi-model
+          node scripts/kiwi-smoke.mjs
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/.github
+          mkdir -p _site/lib/rules/kiwi-assets/models
+          cp -R node_modules/kiwi-nlp/dist _site/lib/rules/kiwi-assets/
+          for name in combiningRule.txt cong.mdl default.dict dialect.dict extract.mdl multi.dict nounchr.mdl sj.morph typo.dict; do
+            file=$(find .kiwi-model -type f -name "$name" -print -quit)
+            test -n "$file"
+            cp "$file" "_site/lib/rules/kiwi-assets/models/$name"
+          done
+          for name in LICENSE NOTICE; do
+            curl --fail --location "https://raw.githubusercontent.com/bab2min/Kiwi/v0.24.0/$name" -o "_site/lib/rules/kiwi-assets/$name"
+          done
+          du -sh _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    if: ${{ vars.ARAM_KIWI_PAGES == 'enabled' }}
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
