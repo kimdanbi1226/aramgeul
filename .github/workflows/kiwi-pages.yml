@@ -72,6 +72,19 @@ jobs:
             await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
             await page.locator('.checker-review').filter({hasText:'그렇게 하면 안 돼요'}).locator('.checker-choice-apply').click();
             if(await page.locator('#editResultText').inputValue()!=='그렇게 하면 안 돼요')throw Error('Combined correction failed');
+            for(const [input,expected] of [['회의를진헹합니다','회의를 진행합니다'],['오늘은 산책하러 가요.','오늘은 산책하러 가요.'],['새로운 프로젝트를 시작합니다.','새로운 프로젝트를 시작합니다.']]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const revised=await page.locator('#editResultText').inputValue();
+              const findings=await page.locator('#resultContent').innerText();
+              console.log('INTEGRATION_CASE '+JSON.stringify({input,expected,revised,findings}));
+              if(input===expected&&revised!==input)throw Error('Clean sentence modified: '+input);
+              if(input!==expected&&revised!==expected){
+                await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
+                if(await page.locator('#editResultText').inputValue()!==expected)throw Error('Combined correction failed');
+              }
+            }
             const kiwiOnly=await page.evaluate(()=>new Promise((resolve,reject)=>{
               const w=new Worker(new URL('./lib/rules/kiwi-browser-worker.mjs',document.baseURI),{type:'module'});
               const timer=setTimeout(()=>{w.terminate();reject(Error('Independent Kiwi timeout'));},60000);
