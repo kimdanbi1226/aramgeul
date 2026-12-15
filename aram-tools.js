@@ -77,7 +77,7 @@ function checkInWorker(text,criterion,terms,token){return new Promise((resolve,r
 let reusableKiwiWorker, kiwiBusy=false;
 async function kiwiReview(data,text,terms,criterion,token){
  // Keep the existing rules authoritative; offer independent spacing candidates only.
- if(criterion==="academic"||terms.length||/[^가-힣0-9 \t\r\n.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
+ if(criterion==="academic"||terms.length||/[^가-힣A-Za-z0-9 \t\r\n.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
  let w, shared=false;
  try{
   const kiwiResult=await new Promise((resolve,reject)=>{
