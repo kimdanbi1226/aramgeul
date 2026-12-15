@@ -72,6 +72,15 @@ jobs:
             await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
             await page.locator('.checker-review').filter({hasText:'그렇게 하면 안 돼요'}).locator('.checker-choice-apply').click();
             if(await page.locator('#editResultText').inputValue()!=='그렇게 하면 안 돼요')throw Error('Combined correction failed');
+            await page.locator('#text').fill('회의를 진헹합니다');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            console.log('TYPO_BROWSER '+JSON.stringify({revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText()}));
+            const typoChoice=page.locator('.checker-review').filter({hasText:'진행'}).locator('.checker-choice-apply');
+            if(await page.locator('#editResultText').inputValue()!=='회의를 진행합니다'){
+              await typoChoice.first().click();
+              if(await page.locator('#editResultText').inputValue()!=='회의를 진행합니다')throw Error('Typo correction failed');
+            }
             for(const input of ['너를내 가 왜?','오늘은산택하러가요','그렇게하면안되요','할수있을거같아']){
               await page.locator('#text').fill(input);
               await page.locator('#check').click();
