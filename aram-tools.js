@@ -74,13 +74,16 @@ out.append(list);refreshSelection();
 let activeWorker=null,cancelWorker=null;
 function stopWorker(){if(cancelWorker)cancelWorker();else if(activeWorker){activeWorker.terminate();activeWorker=null}}
 function checkInWorker(text,criterion,terms,token){return new Promise((resolve,reject)=>{let w;try{w=new Worker(new URL("./lib/rules/checker-worker.js?v=19",document.baseURI))}catch(e){reject(e);return}activeWorker=w;let settled=false;const done=(error,data)=>{if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(activeWorker===w){activeWorker=null;cancelWorker=null}error?reject(error):resolve(data)};const timer=setTimeout(()=>done(Error("검사 시간 초과")),5000);cancelWorker=()=>done(Error("검사 취소"));w.onmessage=e=>{if(e.data?.token!==token)return;if(e.data.error)done(Error(e.data.error));else done(null,e.data.result)};w.onerror=()=>done(Error("백그라운드 검사기 실행 실패"));w.postMessage({text,criterion,protected_terms:terms,token})})}
+let reusableKiwiWorker, kiwiBusy=false;
 async function kiwiReview(data,text,terms,criterion,token){
  // Keep the existing rules authoritative; offer independent spacing candidates only.
  if(criterion==="academic"||terms.length||/[^가-힣0-9 \t\r\n.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
- let w;
+ let w, shared=false;
  try{
   const kiwiResult=await new Promise((resolve,reject)=>{
-   w=new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"});
+   shared=!kiwiBusy;
+   if(shared)kiwiBusy=true;
+   w=shared?(reusableKiwiWorker ||= new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"})):new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"});
    const timer=setTimeout(()=>reject(Error("Kiwi timeout")),45000);
    w.onmessage=e=>{clearTimeout(timer);e.data.error?reject(Error(e.data.error)):resolve(e.data)};
    w.onerror=()=>{clearTimeout(timer);reject(Error("Kiwi worker unavailable"))};
@@ -131,8 +134,8 @@ async function kiwiReview(data,text,terms,criterion,token){
     data.criterion_review.items.push({start,end,text:original,alternative,category:"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 형태소 분석에 따른 띄어쓰기 제안입니다."});
    }
   }
- }catch(e){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" Kiwi 분석을 불러오지 못했습니다. 기존 규칙 검사만 제공했습니다."}
- finally{w?.terminate()}
+ }catch(e){w?.terminate();if(reusableKiwiWorker===w)reusableKiwiWorker=undefined;data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" Kiwi 분석을 불러오지 못했습니다. 기존 규칙 검사만 제공했습니다."}
+ finally{if(w){w.onmessage=null;w.onerror=null;if(!shared)w.terminate();}if(shared)kiwiBusy=false;}
  return data;
 }
 async function run(){if(running)return;const text=source.value;if(!text.trim()){reset();showStatus("입력 필요","warning");notice("검사할 문장을 먼저 입력해 주세요.","warning");source.focus();return}if(text.length>5000){reset();showStatus("입력 범위 초과","warning");notice("한 번에 최대 5,000자까지 검사할 수 있습니다.","warning");return}if(!/[가-힣]/u.test(text)){reset();showStatus("검사 대상 아님","warning");notice("한글이 포함된 문장을 입력해 주세요.","warning");return}
