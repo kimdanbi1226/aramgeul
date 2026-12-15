@@ -94,12 +94,23 @@ async function kiwiReview(data,text,terms,criterion,token){
    data.criterion_review.items ||= [];
    if(!data.edits.length&&!data.criterion_review.items.length){
     let alternative=spaced;
+    // Transfer verified same-length noun corrections across whitespace-only changes.
+    const positions=Array.from(spaced.matchAll(/\S/gu),m=>m.index);
+    const originalPositions=Array.from(text.matchAll(/\S/gu),m=>m.index);
+    const mapped=[];
+    for(const t of typos){
+     const i=originalPositions.indexOf(t.start),j=originalPositions.indexOf(t.end-1);
+     if(i<0||j<i||positions[j]-positions[i]!==j-i)continue;
+     const start=positions[i],end=positions[j]+1;
+     if(spaced.slice(start,end)===t.text)mapped.push({...t,start,end});
+    }
+    for(const t of mapped.sort((a,b)=>b.start-a.start))alternative=alternative.slice(0,t.start)+t.alternative+alternative.slice(t.end);
     try{
-     const second=await checkInWorker(spaced,criterion,terms,token);
+     const second=await checkInWorker(alternative,criterion,terms,token);
      if(token!==serial)return data;
      if(typeof second.revised==="string"&&Array.isArray(second.edits)&&second.edits.length)alternative=second.revised;
     }catch(e){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 띄어쓰기 후 재검사를 완료하지 못했습니다.";}
-    data.criterion_review.items.push({start:0,end:text.length,text,alternative,category:"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 띄어쓰기 분석 및 기존 맞춤법 규칙 재검사에 따른 제안입니다."});return data;
+    data.criterion_review.items.push({start:0,end:text.length,text,alternative,category:mapped.length?"복합 교정 후보":"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 띄어쓰기·오탈자 분석 및 기존 맞춤법 규칙 재검사에 따른 제안입니다."});return data;
    }
    // Map changed whitespace to original character offsets, preserving independent rule edits.
    const scan=s=>{const chars=[],gaps=[];let gap="";for(let i=0;i<s.length;i++){if(/\s/u.test(s[i]))gap+=s[i];else{gaps.push(gap);chars.push(i);gap="";}}gaps.push(gap);return {chars,gaps};};
