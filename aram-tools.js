@@ -76,7 +76,7 @@ function stopWorker(){if(cancelWorker)cancelWorker();else if(activeWorker){activ
 function checkInWorker(text,criterion,terms,token){return new Promise((resolve,reject)=>{let w;try{w=new Worker(new URL("./lib/rules/checker-worker.js?v=19",document.baseURI))}catch(e){reject(e);return}activeWorker=w;let settled=false;const done=(error,data)=>{if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(activeWorker===w){activeWorker=null;cancelWorker=null}error?reject(error):resolve(data)};const timer=setTimeout(()=>done(Error("검사 시간 초과")),5000);cancelWorker=()=>done(Error("검사 취소"));w.onmessage=e=>{if(e.data?.token!==token)return;if(e.data.error)done(Error(e.data.error));else done(null,e.data.result)};w.onerror=()=>done(Error("백그라운드 검사기 실행 실패"));w.postMessage({text,criterion,protected_terms:terms,token})})}
 async function kiwiReview(data,text,terms,criterion){
  // Keep the existing rules authoritative; offer independent spacing candidates only.
- if(criterion==="academic"||terms.length||/[^가-힣 \t.,!?]/u.test(text)||text.length>500||data.edits.length||data.criterion_review?.items?.length){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
+ if(criterion==="academic"||terms.length||/[^가-힣 \t.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
  let w;
  try{
   const spaced=await new Promise((resolve,reject)=>{
@@ -89,7 +89,17 @@ async function kiwiReview(data,text,terms,criterion){
   if(typeof spaced==="string"&&spaced!==text&&spaced.replace(/\s/g,"")===text.replace(/\s/g,"")){
    data.criterion_review ||= {items:[]};
    data.criterion_review.items ||= [];
-   data.criterion_review.items.push({start:0,end:text.length,text,alternative:spaced,category:"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 형태소 분석에 따른 띄어쓰기 제안입니다. 문맥을 확인한 후 적용해 주세요."});
+   if(!data.edits.length&&!data.criterion_review.items.length){data.criterion_review.items.push({start:0,end:text.length,text,alternative:spaced,category:"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 형태소 분석에 따른 띄어쓰기 제안입니다."});return data;}
+   // Map changed whitespace to original character offsets, preserving independent rule edits.
+   const scan=s=>{const chars=[],gaps=[];let gap="";for(let i=0;i<s.length;i++){if(/\s/u.test(s[i]))gap+=s[i];else{gaps.push(gap);chars.push(i);gap="";}}gaps.push(gap);return {chars,gaps};};
+   const a=scan(text),b=scan(spaced);
+   for(let i=1;i<a.chars.length;i++){
+    if(a.gaps[i]===b.gaps[i])continue;
+    const start=a.chars[i-1],end=a.chars[i]+1,original=text.slice(start,end),alternative=text[start]+b.gaps[i]+text[end-1];
+    if(data.edits.some(e=>start<e.end&&e.start<end))continue;
+    if(data.criterion_review.items.some(e=>Number.isInteger(e.start)&&start<e.end&&e.start<end))continue;
+    data.criterion_review.items.push({start,end,text:original,alternative,category:"띄어쓰기 후보",confidence_tier:"contextual",reason:"Kiwi 형태소 분석에 따른 띄어쓰기 제안입니다."});
+   }
   }
  }catch(e){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" Kiwi 분석을 불러오지 못했습니다. 기존 규칙 검사만 제공했습니다."}
  finally{w?.terminate()}
