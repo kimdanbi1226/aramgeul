@@ -79,14 +79,17 @@ async function kiwiReview(data,text,terms,criterion,token){
  if(criterion==="academic"||terms.length||/[^가-힣 \t.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
  let w;
  try{
-  const spaced=await new Promise((resolve,reject)=>{
+  const kiwiResult=await new Promise((resolve,reject)=>{
    w=new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"});
    const timer=setTimeout(()=>reject(Error("Kiwi timeout")),45000);
-   w.onmessage=e=>{clearTimeout(timer);e.data.error?reject(Error(e.data.error)):resolve(e.data.spaced)};
+   w.onmessage=e=>{clearTimeout(timer);e.data.error?reject(Error(e.data.error)):resolve(e.data)};
    w.onerror=()=>{clearTimeout(timer);reject(Error("Kiwi worker unavailable"))};
    w.postMessage({id:1,text});
   });
-  if(typeof spaced==="string"&&spaced!==text&&spaced.replace(/\s/g,"")===text.replace(/\s/g,"")){
+  const {spaced,typos=[]}=kiwiResult;
+ data.criterion_review ||= {items:[]};data.criterion_review.items ||= [];
+ if(spaced===text)for(const t of typos){if(!data.edits.some(e=>t.start<e.end&&e.start<t.end)&&!data.criterion_review.items.some(e=>t.start<e.end&&e.start<t.end))data.criterion_review.items.push(t);}
+ if(typeof spaced==="string"&&spaced!==text&&spaced.replace(/\s/g,"")===text.replace(/\s/g,"")){
    data.criterion_review ||= {items:[]};
    data.criterion_review.items ||= [];
    if(!data.edits.length&&!data.criterion_review.items.length){
