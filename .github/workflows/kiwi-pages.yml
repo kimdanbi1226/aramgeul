@@ -39,6 +39,27 @@ jobs:
           done
           python3 -c 'from pathlib import Path; p=Path("_site/checker.html"); s=p.read_text(); assert "</head>" in s; p.write_text(s.replace("</head>", "<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>", 1))'
           du -sh _site
+      - name: Verify actual browser checker
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site >/tmp/aram-http.log 2>&1 &
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          const browser=await chromium.launch({headless:true});
+          try {
+            const page=await browser.newPage();
+            page.on('pageerror',e=>console.error(e));
+            await page.goto('http://localhost:8765/checker.html');
+            for(const [input,expected] of [['오늘은산책하러가요','오늘은 산책하러 가요'],['오늘날씨가너무좋아','오늘 날씨가 너무 좋아'],['밥을먹을수있어','밥을 먹을 수 있어']]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const output=await page.locator('#resultContent').innerText();
+              if(!output.includes(expected))throw Error(JSON.stringify({input,expected,output}));
+            }
+          } finally {await browser.close();}
+          JS
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
