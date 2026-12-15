@@ -90,6 +90,10 @@ jobs:
               const started=Date.now();
               await page.locator('#check').click();
               await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              if(input==='회의는 2026년 12월 15일에 진행합니다.'){
+                if(await page.locator('#editResultText').inputValue()!==input)throw Error('Numeric sentence modified');
+                if((await page.locator('#resultContent').innerText()).includes('제한된 검사 결과입니다.'))throw Error('Numeric analysis still limited');
+              }
               console.log('COVERAGE_CASE '+JSON.stringify({input,revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText(),elapsedMs:Date.now()-started}));
             }
             const kiwiOnly=await page.evaluate(()=>new Promise((resolve,reject)=>{
