@@ -58,6 +58,15 @@ jobs:
               const output=await page.locator('#resultContent').innerText();
               if(!output.includes(expected))throw Error(JSON.stringify({input,expected,output}));
             }
+            await page.locator('#text').fill('오늘은 산책하러 가요.');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            if(await page.locator('#editResultText').inputValue()!=='오늘은 산책하러 가요.')throw Error('Clean sentence changed');
+            await page.locator('#text').fill('오늘날씨가너무좋아');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            await page.locator('.checker-review').filter({hasText:'오늘 날씨가 너무 좋아'}).locator('.checker-choice-apply').click();
+            if(await page.locator('#editResultText').inputValue()!=='오늘 날씨가 너무 좋아')throw Error('Spacing candidate application failed');
           } finally {await browser.close();}
           JS
       - uses: actions/upload-pages-artifact@v3
