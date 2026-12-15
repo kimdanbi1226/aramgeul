@@ -86,8 +86,16 @@ async function kiwiReview(data,text,terms,criterion,token){
    w.onerror=()=>{clearTimeout(timer);reject(Error("Kiwi worker unavailable"))};
    w.postMessage({id:1,text});
   });
-  const {spaced,typos=[]}=kiwiResult;
+  const {spaced,typos=[],correctedSpaced}=kiwiResult;
  data.criterion_review ||= {items:[]};data.criterion_review.items ||= [];
+ if(typos.length&&typeof correctedSpaced==="string"&&correctedSpaced!==text&&!data.edits.length&&!data.criterion_review.items.length){
+   const corrected= [...typos].sort((a,b)=>b.start-a.start).reduce((s,t)=>s.slice(0,t.start)+t.alternative+s.slice(t.end),text);
+   if(correctedSpaced.replace(/\s/g,"")===corrected.replace(/\s/g,"")&&correctedSpaced!==corrected){
+    let alternative=correctedSpaced;
+    try{const second=await checkInWorker(alternative,criterion,terms,token);if(token!==serial)return data;if(typeof second.revised==="string"&&second.edits?.length)alternative=second.revised;}catch(e){data.inspection_limited=true;}
+    data.criterion_review.items.push({start:0,end:text.length,text,alternative,category:"복합 교정 후보",confidence_tier:"contextual",reason:"오탈자 교정 후 띄어쓰기와 맞춤법을 재검사한 제안입니다."});return data;
+   }
+ }
  if(spaced===text)for(const t of typos){if(!data.edits.some(e=>t.start<e.end&&e.start<t.end)&&!data.criterion_review.items.some(e=>t.start<e.end&&e.start<t.end))data.criterion_review.items.push(t);}
  if(typeof spaced==="string"&&spaced!==text&&spaced.replace(/\s/g,"")===text.replace(/\s/g,"")){
    data.criterion_review ||= {items:[]};
