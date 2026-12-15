@@ -94,6 +94,10 @@ jobs:
                 if(await page.locator('#editResultText').inputValue()!==input)throw Error('Numeric sentence modified');
                 if((await page.locator('#resultContent').innerText()).includes('제한된 검사 결과입니다.'))throw Error('Numeric analysis still limited');
               }
+              if(input.includes('\n')){
+                if(await page.locator('#editResultText').inputValue()!==input)throw Error('Line breaks modified');
+                if((await page.locator('#resultContent').innerText()).includes('제한된 검사 결과입니다.'))throw Error('Multiline analysis still limited');
+              }
               console.log('COVERAGE_CASE '+JSON.stringify({input,revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText(),elapsedMs:Date.now()-started}));
             }
             const kiwiOnly=await page.evaluate(()=>new Promise((resolve,reject)=>{
