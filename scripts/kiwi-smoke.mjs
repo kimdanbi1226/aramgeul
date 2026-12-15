@@ -15,3 +15,6 @@ for(const [input,expected] of cases){const tokens=kiwi.analyze(input,Match.allWi
 const required=[['오늘은산책하러가요','오늘은 산책하러 가요'],['오늘날씨가너무좋아','오늘 날씨가 너무 좋아'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은 산책하러 가요.','오늘은 산책하러 가요.']];
 for(const [input,expected] of required){const actual=await kiwi.space(input);if(actual!==expected)throw Error(JSON.stringify({input,expected,actual}));}
 console.log('Kiwi initialization and API smoke test completed; exact matches are reported separately.');
+
+// Inspect the installed package's actual typo API before enabling any character-changing corrections.
+for(const p of files('node_modules/kiwi-nlp').filter(p=>p.endsWith('.d.ts'))){const lines=fs.readFileSync(p,'utf8').split('\n');for(let i=0;i<lines.length;i++){if(/typo|analyze\(|join\(|space\(/i.test(lines[i]))console.log('KIWI_API '+path.basename(p)+':'+(i+1)+' '+lines.slice(Math.max(0,i-1),i+2).join(' ').slice(0,500));}}
