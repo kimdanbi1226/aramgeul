@@ -85,7 +85,7 @@ jobs:
                 if(await page.locator('#editResultText').inputValue()!==expected)throw Error('Combined correction failed');
               }
             }
-            for(const input of ['안녕하세여','내일회의가있습니다','오늘은 날씨가 좋고 내일은 비가 올 것 같아요.','회의는 2026년 12월 15일에 진행합니다.','첫 번째 문장입니다.\n두 번째 문장입니다.','산을 택하러 가요.']){
+            for(const input of ['안녕하세여','내일회의가있습니다','오늘은 날씨가 좋고 내일은 비가 올 것 같아요.','회의는 2026년 12월 15일에 진행합니다.','첫 번째 문장입니다.\n두 번째 문장입니다.','산을 택하러 가요.','AI 기술을 활용합니다.','PDF 파일을 확인합니다.']){
               await page.locator('#text').fill(input);
               const started=Date.now();
               await page.locator('#check').click();
@@ -97,6 +97,11 @@ jobs:
               if(input.includes('\n')){
                 if(await page.locator('#editResultText').inputValue()!==input)throw Error('Line breaks modified');
                 if((await page.locator('#resultContent').innerText()).includes('제한된 검사 결과입니다.'))throw Error('Multiline analysis still limited');
+              }
+              if(/^[A-Z]/.test(input)){
+                if(await page.locator('#editResultText').inputValue()!==input)throw Error('Latin text modified');
+                const findings=await page.locator('#resultContent').innerText();
+                if(!findings.includes('남은 검토 0건')||findings.includes('제한된 검사 결과입니다.'))throw Error('Mixed Latin analysis failed: '+findings);
               }
               console.log('COVERAGE_CASE '+JSON.stringify({input,revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText(),elapsedMs:Date.now()-started}));
             }
