@@ -76,7 +76,7 @@ function stopWorker(){if(cancelWorker)cancelWorker();else if(activeWorker){activ
 function checkInWorker(text,criterion,terms,token){return new Promise((resolve,reject)=>{let w;try{w=new Worker(new URL("./lib/rules/checker-worker.js?v=19",document.baseURI))}catch(e){reject(e);return}activeWorker=w;let settled=false;const done=(error,data)=>{if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(activeWorker===w){activeWorker=null;cancelWorker=null}error?reject(error):resolve(data)};const timer=setTimeout(()=>done(Error("검사 시간 초과")),5000);cancelWorker=()=>done(Error("검사 취소"));w.onmessage=e=>{if(e.data?.token!==token)return;if(e.data.error)done(Error(e.data.error));else done(null,e.data.result)};w.onerror=()=>done(Error("백그라운드 검사기 실행 실패"));w.postMessage({text,criterion,protected_terms:terms,token})})}
 async function kiwiReview(data,text,terms,criterion,token){
  // Keep the existing rules authoritative; offer independent spacing candidates only.
- if(criterion==="academic"||terms.length||/[^가-힣0-9 \t.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
+ if(criterion==="academic"||terms.length||/[^가-힣0-9 \t\r\n.,!?]/u.test(text)||text.length>500){data.inspection_limited=true;data.engine_warning=(data.engine_warning||"")+" 현재 입력 조건에서는 Kiwi 분석을 생략했습니다.";return data;}
  let w;
  try{
   const kiwiResult=await new Promise((resolve,reject)=>{
