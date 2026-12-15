@@ -18,3 +18,9 @@ console.log('Kiwi initialization and API smoke test completed; exact matches are
 
 // Inspect the installed package's actual typo API before enabling any character-changing corrections.
 for(const p of files('node_modules/kiwi-nlp').filter(p=>p.endsWith('.d.ts'))){const lines=fs.readFileSync(p,'utf8').split('\n');for(let i=0;i<lines.length;i++){if(/typo|analyze\(|join\(|space\(/i.test(lines[i]))console.log('KIWI_API '+path.basename(p)+':'+(i+1)+' '+lines.slice(Math.max(0,i-1),i+2).join(' ').slice(0,500));}}
+
+for(const input of ['오늘은산택하러가요','오늘은 산 택하러 가요','오늘은 산책하러 가요.','그렇게하면안되요','안녕하세여','회의를 진헹합니다','새로운 프로젝트를 시작합니다.']){
+ for(const mode of ['none','basic','basicWithContinual']){
+  try{const result=await kiwi.analyzeTopN(input,3,Match.allWithNormalizing,undefined,undefined,mode,2.5);console.log('TYPO_PROBE '+JSON.stringify({input,mode,result:result.map(r=>({score:r.score,tokens:r.tokens.map(t=>({str:t.str,tag:t.tag,position:t.position,length:t.length,typoCost:t.typoCost}))}))}));}catch(e){console.log('TYPO_PROBE_ERROR '+JSON.stringify({input,mode,error:String(e)}));}
+ }
+}
