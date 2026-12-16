@@ -248,3 +248,31 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify public deployed checker
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          const browser=await chromium.launch();
+          try {
+            const page=await browser.newPage();
+            page.on('pageerror',e=>console.error('PUBLIC_PAGE_ERROR',e.message));
+            page.on('requestfailed',r=>console.error('PUBLIC_REQUEST_FAILED',r.url(),r.failure()));
+            await page.goto('https://kimdanbi1226.github.io/aramgeul/checker.html?deploy='+process.env.GITHUB_SHA);
+            if(!await page.evaluate(()=>globalThis.ARAM_KIWI_ENABLED===true))throw Error('Public Kiwi flag missing');
+            for(const [input,expected] of [['오늘은산책하러가요','오늘은 산책하러 가요'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은집에서쉬겟습니다.','오늘은 집에서 쉬겠습니다.']]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await page.locator('#resultContent').innerText();
+              if(findings.includes('제한된 검사 결과입니다.'))throw Error('Public checker limited: '+findings);
+              if(await page.locator('#editResultText').inputValue()!==expected){
+                await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
+              }
+              const revised=await page.locator('#editResultText').inputValue();
+              console.log('PUBLIC_CASE '+JSON.stringify({input,expected,revised,findings}));
+              if(revised!==expected)throw Error('Public correction mismatch');
+            }
+          } finally {await browser.close();}
+          JS
