@@ -19,7 +19,16 @@ function render(data,text,local,reason){
 clearPreview();result.dataset.ready="true";out.replaceChildren();
 const raw=Array.isArray(data.edits)?data.edits:Array.isArray(data.rule_edits)?data.rule_edits:[];
 const edits=[];let end=0;for(const e of raw.slice().sort((a,b)=>a.start-b.start||b.end-a.end)){if(!Number.isInteger(e.start)||!Number.isInteger(e.end)||e.start<end||e.end<=e.start||e.end>text.length||typeof e.replacement!=="string")continue;edits.push(e);end=e.end;}
-const reviews=Array.isArray(data.criterion_review?.items)?data.criterion_review.items:[];
+const rawReviews=Array.isArray(data.criterion_review?.items)?data.criterion_review.items:[];
+// Suppress a whitespace-only suggestion inside a specific contextual correction
+// when it would split the very expression that the contextual rule replaces.
+const contextual=rawReviews.filter(r=>r.sourceId==="V15"&&typeof r.alternative==="string"&&r.alternative&&Number.isInteger(r.start)&&Number.isInteger(r.end));
+const reviews=rawReviews.filter(r=>{
+ if(typeof r.alternative!=="string"||!Number.isInteger(r.start)||!Number.isInteger(r.end))return true;
+ const original=text.slice(r.start,r.end);
+ if(original.replace(/\s/g,"")!==r.alternative.replace(/\s/g,"")||original===r.alternative)return true;
+ return !contextual.some(c=>c.start<=r.start&&r.end<=c.end&&c.alternative.replace(/\s/g,"")!==text.slice(c.start,c.end).replace(/\s/g,""));
+});
 edited.value=data.revised;edited.scrollTop=0;edited.scrollLeft=0;edited.readOnly=true;renderedText=edited.value;valid=true;result.classList.add("show");if(edit)edit.disabled=false;if(copy)copy.disabled=false;if(recheck)recheck.disabled=false;
 const restricted=local||data.inspection_limited===true||/로딩 실패|로딩하지 못|생략했습니다|제한 검사|일부 검사|자료 일부/.test(data.engine_warning||"");
 showStatus(restricted?"제한 검사 완료":edits.length?"교정 제안 확인":reviews.length?"검토 제안 확인":"검사 완료",restricted?"warning":edits.length||reviews.length?"success":"idle");
