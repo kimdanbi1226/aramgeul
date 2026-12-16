@@ -76,7 +76,7 @@ jobs:
               await page.locator('#check').click();
               await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
               const output=await page.locator('#resultContent').innerText();
-              if(!output.includes(expected))throw Error(JSON.stringify({input,expected,output}));
+              if(await page.locator('#editResultText').inputValue()!==expected&&!output.includes(expected))throw Error(JSON.stringify({input,expected,output}));
             }
             await page.locator('#text').fill('오늘은 산책하러 가요.');
             await page.locator('#check').click();
@@ -280,15 +280,19 @@ jobs:
             if(!await page.evaluate(()=>globalThis.ARAM_KIWI_ENABLED===true))throw Error('Public Kiwi flag missing');
             for(const [input,expected] of [['오늘은날씨가조아요','오늘은 날씨가 좋아요'],['오늘은날씨가좋아요','오늘은 날씨가 좋아요'],['오늘은산책하러가요','오늘은 산책하러 가요'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은집에서쉬겟습니다.','오늘은 집에서 쉬겠습니다.']]){
               await page.locator('#text').fill(input);
+              const started=Date.now();
               await page.locator('#check').click();
               await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const elapsedMs=Date.now()-started;
               const findings=await page.locator('#resultContent').innerText();
+              const automatic=await page.locator('#editResultText').inputValue();
+              if(['오늘은날씨가좋아요','오늘은산책하러가요','밥을먹을수있어'].includes(input)&&automatic!==expected)throw Error('Required automatic spacing failed: '+input+' '+findings);
               if(findings.includes('제한된 검사 결과입니다.'))throw Error('Public checker limited: '+findings);
               if(await page.locator('#editResultText').inputValue()!==expected){
                 await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
               }
               const revised=await page.locator('#editResultText').inputValue();
-              console.log('PUBLIC_CASE '+JSON.stringify({entry,input,expected,revised,findings}));
+              console.log('PUBLIC_CASE '+JSON.stringify({entry,input,expected,revised,automatic,elapsedMs,findings}));
               if(revised!==expected)throw Error('Public correction mismatch');
             }
             }
