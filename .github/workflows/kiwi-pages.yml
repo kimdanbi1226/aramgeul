@@ -39,6 +39,14 @@ jobs:
             curl --fail --location "https://raw.githubusercontent.com/bab2min/Kiwi/v0.24.0/$name" -o "_site/lib/rules/kiwi-assets/$name"
           done
           python3 -c 'from pathlib import Path; p=Path("_site/checker.html"); s=p.read_text(); assert "</head>" in s; p.write_text(s.replace("</head>", "<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>", 1))'
+          python3 - <<'PY'
+          import os,re
+          from pathlib import Path
+          p=Path("_site/checker.html")
+          s=p.read_text()
+          s=re.sub(r'(src="(?:\./)?(?:lib/rules/[^"?]+\.js|aram-tools\.js))(?:\?[^"]*)?"',lambda m:m.group(1)+"?v="+os.environ["GITHUB_SHA"]+'"',s)
+          p.write_text(s)
+          PY
           du -sh _site
       - name: Verify actual browser checker
         run: |
@@ -261,7 +269,7 @@ jobs:
             page.on('requestfailed',r=>console.error('PUBLIC_REQUEST_FAILED',r.url(),r.failure()));
             await page.goto('https://kimdanbi1226.github.io/aramgeul/checker.html?deploy='+process.env.GITHUB_SHA);
             if(!await page.evaluate(()=>globalThis.ARAM_KIWI_ENABLED===true))throw Error('Public Kiwi flag missing');
-            for(const [input,expected] of [['오늘은산책하러가요','오늘은 산책하러 가요'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은집에서쉬겟습니다.','오늘은 집에서 쉬겠습니다.']]){
+            for(const [input,expected] of [['오늘은날씨가좋아요','오늘은 날씨가 좋아요'],['오늘은산책하러가요','오늘은 산책하러 가요'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은집에서쉬겟습니다.','오늘은 집에서 쉬겠습니다.']]){
               await page.locator('#text').fill(input);
               await page.locator('#check').click();
               await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
