@@ -139,7 +139,7 @@ jobs:
               let revised=await page.locator('#editResultText').inputValue();
               const limited=findings.includes('제한된 검사 결과입니다.');
               if(input!==expected&&revised!==expected){
-                const choices=page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply');
+                const choices=page.locator('.checker-review').filter({hasText:input==='계약서를 확이합니다.'?'권장 표현: 확인합니다':input==='자료를 검토햇습니다.'?'권장 표현: 검토했습니다':expected}).locator('.checker-choice-apply');
                 if(await choices.count()===1){await choices.click();revised=await page.locator('#editResultText').inputValue();}
               }
               const clean=input===expected;
