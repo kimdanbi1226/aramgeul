@@ -46,6 +46,7 @@ jobs:
           npx playwright install --with-deps chromium
           python3 -m http.server 8765 --directory _site >/tmp/aram-http.log 2>&1 &
           node scripts/run-benchmark.mjs evaluation/development-draft.jsonl /tmp/aram-development-report.json
+          node scripts/run-benchmark.mjs evaluation/development-expansion.jsonl /tmp/aram-expansion-report.json
           node --input-type=module <<'JS'
           import { chromium } from 'playwright';
           const browser=await chromium.launch({headless:true});
