@@ -95,7 +95,14 @@ function verifiedSpacing(text,spaced){
  const words=spaced.match(/[가-힣]+/gu)||[];let offset=0;const positions=Array.from(text.matchAll(/[^ ]/gu),m=>m.index);const edits=[];
  const subject=/^(?:오늘은|내일은|어제는|날씨가|기분이|친구가|아이가|학생이|저는|나는|우리는|밥을|책을|물을|집에서|학교에서)$/u;
  const predicate=/^(?:좋아요|좋습니다|좋아|나빠요|맑아요|흐려요|먹어요|먹을|읽을|마실|쉬겠습니다|쉬어요|가요|갑니다|산책하러|공부하러|운동하러|날씨가|기분이|집에서|학교에서)$/u;
- for(let i=0;i<words.length-1;i++){offset+=words[i].length;const a=positions[offset-1],b=positions[offset];if(b!==a+1)continue;const left=words[i],right=words[i+1];if(!(subject.test(left)&&predicate.test(right)||/^(?:산책하러|공부하러|운동하러)$/.test(left)&&/^(?:가요|갑니다|가다|와요)$/.test(right)||/^(?:먹을|읽을|마실|할|갈|볼)$/.test(left)&&right==='수'||left==='수'&&/^(?:있어|있어요|있습니다|없어|없어요|없습니다)$/.test(right)))return [];edits.push({start:a,end:b+1,replacement:text[a]+' '+text[b],category:'spacing',confidence_tier:'rule',reason:'독립된 단어와 의존 명사는 띄어 씁니다.'});}
+ for(let i=0;i<words.length-1;i++){offset+=words[i].length;const a=positions[offset-1],b=positions[offset];if(b!==a+1)continue;const left=words[i],right=words[i+1];const morph=globalThis.AramV2Inflection;
+ const dependent=(right==='수'&&morph?.analyze(left).some(x=>/^(?:ㄹ|을)$/.test(x.ending)))||(right==='만큼'&&/^(?:아는|먹는|읽는|노력한|공부한|일한)$/.test(left))||(right==='대로'&&/^(?:말한|정한|계획한|배운|들은)$/.test(left));
+ const afterDependent=/^(?:만큼|대로)$/.test(left)&&!!morph?.has(right);
+ const temporal=/^(?:오늘|내일|어제|모레|지금|아까)$/.test(left)&&/^(?:회의에|회의가|날씨가|학교에|집에|친구를|출근합니다|퇴근합니다)$/.test(right);
+ const argument=/^(?:회의에|학교에|집에|친구를|자료를|문서를|파일을|메일을|신청서를|책을|물을|밥을)$/.test(left)&&!!morph?.has(right);
+ const adverb=/^(?:너무|정말|매우|아주|다시|함께)$/.test(left)&&!!morph?.has(right);
+ const stateAdverb=/^(?:날씨가|기분이|아이가|친구가|저는|나는|우리는)$/.test(left)&&/^(?:너무|정말|매우|아주|다시|함께)$/.test(right);
+ if(!(dependent||afterDependent||temporal||argument||adverb||stateAdverb||subject.test(left)&&predicate.test(right)||/^(?:산책하러|공부하러|운동하러)$/.test(left)&&/^(?:가요|갑니다|가다|와요)$/.test(right)||/^(?:먹을|읽을|마실|할|갈|볼)$/.test(left)&&right==='수'||left==='수'&&/^(?:있어|있어요|있습니다|없어|없어요|없습니다)$/.test(right)))return [];edits.push({start:a,end:b+1,replacement:text[a]+' '+text[b],category:'spacing',confidence_tier:'rule',reason:'독립된 단어와 의존 명사는 띄어 씁니다.'});}
  if(!edits.length)return [];for(let i=1;i<edits.length;){const a=edits[i-1],b=edits[i];if(a.end>b.start){a.replacement+=b.replacement.slice(1);a.end=b.end;edits.splice(i,1);}else i++;}let revised=text;for(const e of [...edits].reverse())revised=revised.slice(0,e.start)+e.replacement+revised.slice(e.end);return revised===spaced?edits:[];
 }
 async function kiwiReview(data,text,terms,criterion,token){
