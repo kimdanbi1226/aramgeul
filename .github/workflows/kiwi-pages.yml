@@ -38,14 +38,21 @@ jobs:
           for name in LICENSE NOTICE; do
             curl --fail --location "https://raw.githubusercontent.com/bab2min/Kiwi/v0.24.0/$name" -o "_site/lib/rules/kiwi-assets/$name"
           done
-          python3 -c 'from pathlib import Path; p=Path("_site/checker.html"); s=p.read_text(); assert "</head>" in s; p.write_text(s.replace("</head>", "<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>", 1))'
           python3 - <<'PY'
           import os,re
           from pathlib import Path
-          p=Path("_site/checker.html")
-          s=p.read_text()
-          s=re.sub(r'(src="(?:\./)?(?:lib/rules/[^"?]+\.js|aram-tools\.js))(?:\?[^"]*)?"',lambda m:m.group(1)+"?v="+os.environ["GITHUB_SHA"]+'"',s)
-          p.write_text(s)
+          version=os.environ["GITHUB_SHA"]
+          for name in ("index.html","checker.html"):
+              p=Path("_site")/name
+              s=p.read_text()
+              assert "</head>" in s
+              s=s.replace("</head>",'<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>',1)
+              s=re.sub(r'(src="(?:\./)?(?:lib/rules/[^"?]+\.js|aram-tools\.js))(?:\?[^"]*)?"',lambda m:m.group(1)+"?v="+version+'"',s)
+              p.write_text(s)
+          p=Path("_site/lib/rules/checker-worker.js")
+          p.write_text(re.sub(r'\.js\?v=[^"]+',".js?v="+version,p.read_text()))
+          p=Path("_site/aram-tools.js")
+          p.write_text(p.read_text().replace("checker-worker.js?v=19","checker-worker.js?v="+version).replace("kiwi-browser-worker.mjs\"","kiwi-browser-worker.mjs?v="+version+"\""))
           PY
           du -sh _site
       - name: Verify actual browser checker
@@ -267,9 +274,10 @@ jobs:
             const page=await browser.newPage();
             page.on('pageerror',e=>console.error('PUBLIC_PAGE_ERROR',e.message));
             page.on('requestfailed',r=>console.error('PUBLIC_REQUEST_FAILED',r.url(),r.failure()));
-            await page.goto('https://kimdanbi1226.github.io/aramgeul/checker.html?deploy='+process.env.GITHUB_SHA);
+            for(const entry of ['','checker.html']){
+            await page.goto('https://kimdanbi1226.github.io/aramgeul/'+entry+'?deploy='+process.env.GITHUB_SHA);
             if(!await page.evaluate(()=>globalThis.ARAM_KIWI_ENABLED===true))throw Error('Public Kiwi flag missing');
-            for(const [input,expected] of [['오늘은날씨가좋아요','오늘은 날씨가 좋아요'],['오늘은산책하러가요','오늘은 산책하러 가요'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은집에서쉬겟습니다.','오늘은 집에서 쉬겠습니다.']]){
+            for(const [input,expected] of [['오늘은날씨가조아요','오늘은 날씨가 좋아요'],['오늘은날씨가좋아요','오늘은 날씨가 좋아요'],['오늘은산책하러가요','오늘은 산책하러 가요'],['밥을먹을수있어','밥을 먹을 수 있어'],['오늘은집에서쉬겟습니다.','오늘은 집에서 쉬겠습니다.']]){
               await page.locator('#text').fill(input);
               await page.locator('#check').click();
               await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
@@ -279,8 +287,9 @@ jobs:
                 await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
               }
               const revised=await page.locator('#editResultText').inputValue();
-              console.log('PUBLIC_CASE '+JSON.stringify({input,expected,revised,findings}));
+              console.log('PUBLIC_CASE '+JSON.stringify({entry,input,expected,revised,findings}));
               if(revised!==expected)throw Error('Public correction mismatch');
+            }
             }
           } finally {await browser.close();}
           JS
