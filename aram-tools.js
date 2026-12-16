@@ -92,6 +92,24 @@ async function kiwiReview(data,text,terms,criterion,token){
   });
   const {spaced,typos=[],correctedSpaced}=kiwiResult;
  data.criterion_review ||= {items:[]};data.criterion_review.items ||= [];
+ // A whole-token spelling correction can conceal missing word boundaries.
+ // Reanalyse the corrected text; downgrade the combined edit to a review rather than auto-apply guessed spacing.
+ if(data.edits.length===1&&!data.criterion_review.items.length&&data.revised!==text){
+   const e=data.edits[0];
+   if(e.start===0&&e.end>=text.trimEnd().replace(/[.!?]+$/u,"").length){
+    const again=await new Promise((resolve,reject)=>{
+     const timer=setTimeout(()=>reject(Error("Kiwi reanalysis timeout")),45000);
+     w.onmessage=ev=>{clearTimeout(timer);ev.data.error?reject(Error(ev.data.error)):resolve(ev.data)};
+     w.onerror=()=>{clearTimeout(timer);reject(Error("Kiwi reanalysis failed"))};
+     w.postMessage({id:2,text:data.revised});
+    });
+    if(token!==serial)return data;
+    if(typeof again.spaced==="string"&&again.spaced!==data.revised&&again.spaced.replace(/\s/g,"")===data.revised.replace(/\s/g,"")){
+     data.criterion_review.items.push({start:0,end:text.length,text,alternative:again.spaced,category:"복합 교정 후보",confidence_tier:"contextual",reason:"맞춤법 교정 결과를 형태소 분석으로 다시 검사한 띄어쓰기 제안입니다."});
+     data.edits=[];data.revised=text;return data;
+    }
+   }
+ }
  if(typos.length&&typeof correctedSpaced==="string"&&correctedSpaced!==text&&!data.edits.length&&!data.criterion_review.items.length){
    const corrected= [...typos].sort((a,b)=>b.start-a.start).reduce((s,t)=>s.slice(0,t.start)+t.alternative+s.slice(t.end),text);
    if(correctedSpaced.replace(/\s/g,"")===corrected.replace(/\s/g,"")&&correctedSpaced!==corrected){
