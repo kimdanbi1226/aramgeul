@@ -114,6 +114,37 @@ async function kiwiReview(data,text,terms,criterion,token){
   });
   const {spaced,typos=[],correctedSpaced}=kiwiResult;
  if(token!==serial)return data;
+ // Auto-apply compound corrections only when a contextual spelling rule and
+ // independently verified spacing boundaries both agree, with no competing findings.
+ if(!data.edits.length&&!data.criterion_review?.items?.length&&typeof spaced==="string"&&/(?:조아요|겟습니다)[.!?]?$/u.test(text)){
+  const base=typeof correctedSpaced==="string"?correctedSpaced:spaced;
+  const second=await checkInWorker(base,criterion,terms,token).catch(()=>null);
+  if(token!==serial)return data;
+  const target=second?.revised||base;
+  const compact=target.replace(/ /g,""),original=text.replace(/ /g,"");
+  const differences=[];
+  if(compact.length===original.length&&/^[가-힣 ]+[.!?]?$/u.test(text)&&!second?.criterion_review?.items?.length){
+   for(let k=0;k<compact.length;k++)if(compact[k]!==original[k])differences.push(k);
+   const positions=Array.from(text.matchAll(/[^ ]/gu),m=>m.index);
+   if(differences.length===1){
+    const k=differences[0],at=positions[k];
+    const safe=(original[k]==="조"&&compact[k]==="좋"&&/(?:날씨가|기분이|정말|너무)조아요[.!?]?$/u.test(original))||(original[k]==="겟"&&compact[k]==="겠"&&/(?:쉬|하|가|먹|읽)겟습니다[.!?]?$/u.test(original));
+    if(safe){
+     const corrected=text.slice(0,at)+compact[k]+text.slice(at+1);
+     const gaps=verifiedSpacing(corrected,target);
+     if(gaps.length){
+      const edits=gaps.map(e=>({...e}));
+      const overlap=edits.find(e=>e.start<=at&&at<e.end);
+      if(overlap){overlap.category="orthography";overlap.reason="문맥상 명백한 맞춤법 오류와 띄어쓰기를 함께 교정합니다.";}
+      else edits.push({start:at,end:at+1,replacement:compact[k],category:"orthography",confidence_tier:"rule",reason:"문맥에 따른 명백한 맞춤법 오류입니다."});
+      edits.sort((a,b)=>a.start-b.start);
+      let result=text;for(const e of [...edits].reverse())result=result.slice(0,e.start)+e.replacement+result.slice(e.end);
+      if(result===target){data.edits=edits;data.revised=result;return data;}
+     }
+    }
+   }
+  }
+ }
  if(!typos.length&&!data.edits.length&&!data.criterion_review?.items?.length){const verified=verifiedSpacing(text,spaced);if(verified.length){data.edits=verified;data.revised=spaced;return data;}}
  data.criterion_review ||= {items:[]};data.criterion_review.items ||= [];
  // A whole-token spelling correction can conceal missing word boundaries.
