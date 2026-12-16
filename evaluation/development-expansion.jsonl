@@ -13,7 +13,7 @@
 {"id":"dev2-정상-5","split":"development","category":"정상","input":"왕실의 어의가 자리를 비웠습니다.","acceptedOutputs":["왕실의 어의가 자리를 비웠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
 {"id":"dev2-정상-6","split":"development","category":"정상","input":"업무가 끝났습니다.","acceptedOutputs":["업무가 끝났습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
 {"id":"dev2-정상-7","split":"development","category":"정상","input":"아기를 업어요.","acceptedOutputs":["아기를 업어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
-{"id":"dev2-정상-8","split":"development","category":"정상","input":"두 줄을 잇어요.","acceptedOutputs":["두 줄을 잇어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-8","split":"development","category":"맞춤법","input":"두 줄을 잇어요.","acceptedOutputs":["두 줄을 이어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null,"note":"Corrected draft reference: 잇다 is ㅅ-irregular; original was incorrectly labeled clean."}
 {"id":"dev2-정상-9","split":"development","category":"정상","input":"햇살이 따뜻합니다.","acceptedOutputs":["햇살이 따뜻합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
 {"id":"dev2-정상-10","split":"development","category":"정상","input":"햇과일을 샀습니다.","acceptedOutputs":["햇과일을 샀습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
 {"id":"dev2-정상-11","split":"development","category":"정상","input":"회의를 마친 뒤에 연락하겠습니다.","acceptedOutputs":["회의를 마친 뒤에 연락하겠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
