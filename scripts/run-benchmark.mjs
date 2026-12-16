@@ -25,6 +25,25 @@ try{
   }catch(e){records.push({...r,limited:true,failed:true,revised:r.input,automatic:[],suggested:[],elapsedMs:Date.now()-started,error:String(e)});await page.reload();}
  }
 }finally{await browser.close();}
+// Apply candidates in engine order, without consulting references.
+for(const r of records){
+ const selected=[...r.automatic];
+ for(const e of r.suggested){
+  if(selected.some(x=>x.start<e.end&&e.start<x.end))continue;
+  selected.push(e);
+ }
+ let cursor=0,out='';
+ for(const e of selected.sort((a,b)=>a.start-b.start)){out+=r.input.slice(cursor,e.start)+e.replacement;cursor=e.end;}
+ r.candidateOutput=out+r.input.slice(cursor);
+ r.autoMatch=!r.limited&&r.acceptedOutputs.includes(r.revised);
+ r.candidateMatch=!r.limited&&r.acceptedOutputs.includes(r.candidateOutput);
+ r.clean=r.acceptedOutputs.includes(r.input);
+ r.cleanPreserved=r.clean&&!r.limited&&r.revised===r.input&&!r.suggested.length&&!r.unscoredReviews;
+ console.log('DEV_CASE '+JSON.stringify({id:r.id,category:r.category,input:r.input,expected:r.acceptedOutputs,revised:r.revised,candidateOutput:r.candidateOutput,autoMatch:r.autoMatch,candidateMatch:r.candidateMatch,clean:r.clean,cleanPreserved:r.cleanPreserved,suggested:r.suggested,limited:r.limited,elapsedMs:r.elapsedMs}));
+}
+const categories={};
+for(const r of records){const b=categories[r.category]||={total:0,automaticMatch:0,candidateMatch:0,clean:0,cleanPreserved:0};b.total++;b.automaticMatch+=Number(r.autoMatch);b.candidateMatch+=Number(r.candidateMatch);b.clean+=Number(r.clean);b.cleanPreserved+=Number(r.cleanPreserved);}
+console.log('DEV_CATEGORY_SUMMARY '+JSON.stringify(categories));
 const annotated=records.filter(r=>Array.isArray(r.gold)&&r.reviewStatus==='verified');
 const report={count:records.length,failed:records.filter(r=>r.failed).length,limited:records.filter(r=>r.limited).length,automaticReferenceMatch:records.filter(r=>!r.limited&&r.acceptedOutputs.includes(r.revised)).length,verifiedEditCount:annotated.length,automaticMetrics:annotated.length?evaluate(annotated.map(r=>({...r,predicted:r.automatic}))):null,suggestionMetrics:annotated.length?evaluate(annotated.map(r=>({...r,predicted:r.suggested}))):null,records};
 writeFileSync(output,JSON.stringify(report,null,2),{flag:'wx'});
