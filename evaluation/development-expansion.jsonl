@@ -1,0 +1,43 @@
+{"id":"dev2-맞춤법-1","split":"development","category":"맞춤법","input":"며칠 전에 도착했습니다.","acceptedOutputs":["며칠 전에 도착했습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-2","split":"development","category":"맞춤법","input":"왠지 불안합니다.","acceptedOutputs":["왠지 불안합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-3","split":"development","category":"맞춤법","input":"웬일로 일찍 왔어요.","acceptedOutputs":["웬일로 일찍 왔어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-4","split":"development","category":"맞춤법","input":"금새를 알아보았다.","acceptedOutputs":["금새를 알아보았다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-5","split":"development","category":"맞춤법","input":"오랜만에 연락합니다.","acceptedOutputs":["오랜만에 연락합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-6","split":"development","category":"맞춤법","input":"내일 뵈어요.","acceptedOutputs":["내일 뵈어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-7","split":"development","category":"맞춤법","input":"내일 봬요.","acceptedOutputs":["내일 봬요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-맞춤법-8","split":"development","category":"맞춤법","input":"설거지를 끝냈습니다.","acceptedOutputs":["설거지를 끝냈습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-1","split":"development","category":"정상","input":"어제 책을 샀어요.","acceptedOutputs":["어제 책을 샀어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-2","split":"development","category":"정상","input":"잠시 쉬었다 갑니다.","acceptedOutputs":["잠시 쉬었다 갑니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-3","split":"development","category":"정상","input":"편지를 썼습니다.","acceptedOutputs":["편지를 썼습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-4","split":"development","category":"정상","input":"아이가 잠을 잤습니다.","acceptedOutputs":["아이가 잠을 잤습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-5","split":"development","category":"정상","input":"왕실의 어의가 자리를 비웠습니다.","acceptedOutputs":["왕실의 어의가 자리를 비웠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-6","split":"development","category":"정상","input":"업무가 끝났습니다.","acceptedOutputs":["업무가 끝났습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-7","split":"development","category":"정상","input":"아기를 업어요.","acceptedOutputs":["아기를 업어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-8","split":"development","category":"정상","input":"두 줄을 잇어요.","acceptedOutputs":["두 줄을 잇어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-9","split":"development","category":"정상","input":"햇살이 따뜻합니다.","acceptedOutputs":["햇살이 따뜻합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-10","split":"development","category":"정상","input":"햇과일을 샀습니다.","acceptedOutputs":["햇과일을 샀습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-11","split":"development","category":"정상","input":"회의를 마친 뒤에 연락하겠습니다.","acceptedOutputs":["회의를 마친 뒤에 연락하겠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-12","split":"development","category":"정상","input":"책을 읽어 보았습니다.","acceptedOutputs":["책을 읽어 보았습니다.","책을 읽어보았습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-13","split":"development","category":"정상","input":"책을 읽어보았습니다.","acceptedOutputs":["책을 읽어 보았습니다.","책을 읽어보았습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-정상-14","split":"development","category":"정상","input":"오늘은 산책하러 갑니다.","acceptedOutputs":["오늘은 산책하러 갑니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-띄어쓰기-1","split":"development","category":"띄어쓰기","input":"도착한지오래됐습니다.","acceptedOutputs":["도착한 지 오래됐습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-띄어쓰기-2","split":"development","category":"띄어쓰기","input":"할수있는일입니다.","acceptedOutputs":["할 수 있는 일입니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-띄어쓰기-3","split":"development","category":"띄어쓰기","input":"세명에게연락했습니다.","acceptedOutputs":["세 명에게 연락했습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-띄어쓰기-4","split":"development","category":"띄어쓰기","input":"그럴수밖에없습니다.","acceptedOutputs":["그럴 수밖에 없습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-띄어쓰기-5","split":"development","category":"띄어쓰기","input":"회의가끝난뒤에보내겠습니다.","acceptedOutputs":["회의가 끝난 뒤에 보내겠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-오탈자-1","split":"development","category":"오탈자","input":"견적서를 수정햇어요.","acceptedOutputs":["견적서를 수정했어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-오탈자-2","split":"development","category":"오탈자","input":"일정이 변경됫습니다.","acceptedOutputs":["일정이 변경됐습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-오탈자-3","split":"development","category":"오탈자","input":"자료를 확인합니디.","acceptedOutputs":["자료를 확인합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-오탈자-4","split":"development","category":"오탈자","input":"상품을 발송햇습니다.","acceptedOutputs":["상품을 발송했습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-오탈자-5","split":"development","category":"오탈자","input":"회의를 진헹했습니다.","acceptedOutputs":["회의를 진행했습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-복합-1","split":"development","category":"복합","input":"견적서를수정햇어요.","acceptedOutputs":["견적서를 수정했어요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-복합-2","split":"development","category":"복합","input":"일정이변경됫습니다.","acceptedOutputs":["일정이 변경됐습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-복합-3","split":"development","category":"복합","input":"오랫만에연락드려요.","acceptedOutputs":["오랜만에 연락드려요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-복합-4","split":"development","category":"복합","input":"내일은집에서쉬겠습니다.","acceptedOutputs":["내일은 집에서 쉬겠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-복합-5","split":"development","category":"복합","input":"사과세개를샀습니다.","acceptedOutputs":["사과 세 개를 샀습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-혼용-1","split":"development","category":"혼용","input":"PDF 파일을 첨부했습니다.","acceptedOutputs":["PDF 파일을 첨부했습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-혼용-2","split":"development","category":"혼용","input":"AI 기술을 활용합니다.","acceptedOutputs":["AI 기술을 활용합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-혼용-3","split":"development","category":"혼용","input":"회의는 10시에 시작합니다.","acceptedOutputs":["회의는 10시에 시작합니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-혼용-4","split":"development","category":"혼용","input":"상품명(최종)을 확인하세요.","acceptedOutputs":["상품명(최종)을 확인하세요."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-혼용-5","split":"development","category":"혼용","input":"PDF파일을보냈습니다.","acceptedOutputs":["PDF 파일을 보냈습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
+{"id":"dev2-혼용-6","split":"development","category":"혼용","input":"오늘은산책하러갑니다.\n\n내일은 집에서 쉬겠습니다.","acceptedOutputs":["오늘은 산책하러 갑니다.\n\n내일은 집에서 쉬겠습니다."],"source":"original AI-authored diagnostic","reviewStatus":"unverified","gold":null}
