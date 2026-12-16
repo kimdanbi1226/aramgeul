@@ -85,7 +85,7 @@ jobs:
             await page.locator('#text').fill('오늘날씨가너무좋아');
             await page.locator('#check').click();
             await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
-            await page.locator('.checker-review').filter({hasText:'오늘 날씨가 너무 좋아'}).locator('.checker-choice-apply').click();
+            if(await page.locator('#editResultText').inputValue()!=='오늘 날씨가 너무 좋아')await page.locator('.checker-review').filter({hasText:'오늘 날씨가 너무 좋아'}).locator('.checker-choice-apply').click({timeout:5000});
             if(await page.locator('#editResultText').inputValue()!=='오늘 날씨가 너무 좋아')throw Error('Spacing candidate application failed');
             await page.locator('#text').fill('그렇게하면안되요');
             await page.locator('#check').click();
