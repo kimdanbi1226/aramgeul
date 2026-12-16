@@ -86,9 +86,9 @@ function stopWorker(){if(cancelWorker)cancelWorker();else if(activeWorker){activ
 function checkInWorker(text,criterion,terms,token){return new Promise((resolve,reject)=>{let w;try{w=new Worker(new URL("./lib/rules/checker-worker.js?v=19",document.baseURI))}catch(e){reject(e);return}activeWorker=w;let settled=false;const done=(error,data)=>{if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(activeWorker===w){activeWorker=null;cancelWorker=null}error?reject(error):resolve(data)};const timer=setTimeout(()=>done(Error("검사 시간 초과")),5000);cancelWorker=()=>done(Error("검사 취소"));w.onmessage=e=>{if(e.data?.token!==token)return;if(e.data.error)done(Error(e.data.error));else done(null,e.data.result)};w.onerror=()=>done(Error("백그라운드 검사기 실행 실패"));w.postMessage({text,criterion,protected_terms:terms,token})})}
 let reusableKiwiWorker, kiwiBusy=false;
 // Start model loading while the user is composing, without blocking page rendering.
-function warmKiwi(){if(globalThis.ARAM_KIWI_ENABLED!==true||reusableKiwiWorker)return;try{reusableKiwiWorker=new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"});reusableKiwiWorker.postMessage({warm:true});}catch(e){reusableKiwiWorker=undefined;}}
+function warmKiwi(){if(globalThis.ARAM_KIWI_ENABLED!==true||reusableKiwiWorker)return;try{reusableKiwiWorker=new Worker(new URL("./lib/rules/kiwi-browser-worker.mjs",document.baseURI),{type:"module"});const worker=reusableKiwiWorker;worker.onerror=()=>{if(reusableKiwiWorker===worker){worker.terminate();reusableKiwiWorker=undefined;}};worker.postMessage({warm:true});}catch(e){reusableKiwiWorker=undefined;}}
 source.addEventListener('focus',warmKiwi,{once:true});
-if(globalThis.ARAM_KIWI_ENABLED===true){if(typeof requestIdleCallback==='function')requestIdleCallback(warmKiwi,{timeout:1500});else setTimeout(warmKiwi,500);}
+if(globalThis.ARAM_KIWI_ENABLED===true)warmKiwi();
 // Conservative grammatical boundaries: require agreement with Kiwi and every changed gap to be a registered construction.
 function verifiedSpacing(text,spaced){
  if(!/^[가-힣 ]+[.!?]?$/u.test(text)||text===spaced||text.replace(/ /g,'')!==spaced.replace(/ /g,''))return [];
