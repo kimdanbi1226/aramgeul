@@ -26,7 +26,8 @@ jobs:
           tar -xzf /tmp/kiwi-model.tgz -C .kiwi-model
           node scripts/kiwi-smoke.mjs
           git archive HEAD | tar -x -C _site
-          rm -rf _site/.github
+          rm -rf _site/.github _site/evaluation _site/scripts
+          node scripts/quality-metrics.test.mjs
           mkdir -p _site/lib/rules/kiwi-assets/models
           cp -R node_modules/kiwi-nlp/dist _site/lib/rules/kiwi-assets/
           for name in combiningRule.txt cong.mdl default.dict dialect.dict extract.mdl multi.dict nounchr.mdl sj.morph typo.dict; do
@@ -49,6 +50,7 @@ jobs:
           const browser=await chromium.launch({headless:true});
           try {
             const page=await browser.newPage();
+            await page.addInitScript(()=>{globalThis.ARAM_BENCHMARK_CAPTURE=true;});
             page.on('pageerror',e=>console.error(e));
             await page.goto('http://localhost:8765/checker.html');
             for(const [input,expected] of [['오늘은산책하러가요','오늘은 산책하러 가요'],['오늘날씨가너무좋아','오늘 날씨가 너무 좋아'],['밥을먹을수있어','밥을 먹을 수 있어']]){
@@ -157,6 +159,9 @@ jobs:
               console.log('QUALITY_CASE '+JSON.stringify({type,input,expected,revised,pass,limited,findings,elapsedMs:Date.now()-started}));
             }
             console.log('QUALITY_SUMMARY '+JSON.stringify(scores));
+            const captured=await page.evaluate(()=>globalThis.ARAM_BENCHMARK_RESULT);
+            if(!captured||captured.input!==audit.at(-1)[1]||!Array.isArray(captured.suggested))throw Error('Benchmark capture unavailable');
+            console.log('BENCHMARK_CAPTURE '+JSON.stringify(captured));
             // Stable baseline must not regress.
             if(Object.values(scores).some(v=>v.pass!==v.total))throw Error('Established quality baseline regressed');
             // Unseen diagnostic cases are kept separate from the established baseline.
