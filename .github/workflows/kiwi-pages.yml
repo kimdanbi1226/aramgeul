@@ -274,6 +274,7 @@ jobs:
             const page=await browser.newPage();
             page.on('pageerror',e=>console.error('PUBLIC_PAGE_ERROR',e.message));
             page.on('requestfailed',r=>console.error('PUBLIC_REQUEST_FAILED',r.url(),r.failure()));
+            page.on('console',m=>{if(m.text().startsWith('ARAM_KIWI_LOAD '))console.log(m.text());});
             for(const entry of ['','checker.html']){
             await page.goto('https://kimdanbi1226.github.io/aramgeul/'+entry+'?deploy='+process.env.GITHUB_SHA);
             await page.evaluate(()=>{const dialog=document.querySelector('#aramWelcome');if(dialog?.open)dialog.close();});
@@ -286,7 +287,7 @@ jobs:
               const elapsedMs=Date.now()-started;
               const findings=await page.locator('#resultContent').innerText();
               const automatic=await page.locator('#editResultText').inputValue();
-              if(['오늘은날씨가좋아요','오늘은산책하러가요','밥을먹을수있어'].includes(input)&&automatic!==expected)throw Error('Required automatic spacing failed: '+input+' '+findings);
+              if(automatic!==expected)throw Error('Required automatic spacing failed: '+input+' '+findings);
               if(findings.includes('제한된 검사 결과입니다.'))throw Error('Public checker limited: '+findings);
               if(await page.locator('#editResultText').inputValue()!==expected){
                 await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
