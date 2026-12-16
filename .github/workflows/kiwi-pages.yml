@@ -47,6 +47,7 @@ jobs:
           python3 -m http.server 8765 --directory _site >/tmp/aram-http.log 2>&1 &
           ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs evaluation/development-draft.jsonl /tmp/aram-development-report.json
           ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs evaluation/development-expansion.jsonl /tmp/aram-expansion-report.json
+          ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs evaluation/development-grammar.jsonl /tmp/aram-grammar-report.json
           node --input-type=module <<'JS'
           import { chromium } from 'playwright';
           const browser=await chromium.launch({headless:true});
