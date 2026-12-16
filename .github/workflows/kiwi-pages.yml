@@ -162,6 +162,15 @@ jobs:
             const captured=await page.evaluate(()=>globalThis.ARAM_BENCHMARK_RESULT);
             if(!captured||captured.input!==audit.at(-1)[1]||!Array.isArray(captured.suggested))throw Error('Benchmark capture unavailable');
             console.log('BENCHMARK_CAPTURE '+JSON.stringify(captured));
+            for(const [input,kind,expected] of [['몇일 전에 연락했습니다.','automatic','며칠'],['어의가 없습니다.','suggested','어이']]){
+              await page.locator('#text').fill(input);
+              await page.evaluate(()=>{globalThis.ARAM_BENCHMARK_RESULT=null;});
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true'&&globalThis.ARAM_BENCHMARK_RESULT!==null,{},{timeout:90000});
+              const record=await page.evaluate(()=>globalThis.ARAM_BENCHMARK_RESULT);
+              if(record.input!==input||!record[kind].some(e=>e.replacement===expected&&e.start===0&&e.end===2))throw Error('Incorrect benchmark edit capture '+JSON.stringify(record));
+              console.log('BENCHMARK_EDIT '+JSON.stringify(record));
+            }
             // Stable baseline must not regress.
             if(Object.values(scores).some(v=>v.pass!==v.total))throw Error('Established quality baseline regressed');
             // Unseen diagnostic cases are kept separate from the established baseline.
