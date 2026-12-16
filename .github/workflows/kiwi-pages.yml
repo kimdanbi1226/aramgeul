@@ -157,6 +157,41 @@ jobs:
               console.log('QUALITY_CASE '+JSON.stringify({type,input,expected,revised,pass,limited,findings,elapsedMs:Date.now()-started}));
             }
             console.log('QUALITY_SUMMARY '+JSON.stringify(scores));
+            // Stable baseline must not regress.
+            if(Object.values(scores).some(v=>v.pass!==v.total))throw Error('Established quality baseline regressed');
+            // Unseen diagnostic cases are kept separate from the established baseline.
+            for(const [input,expected] of [
+              ['오늘은산책하러가요.\n\n내일은 집에서 쉬겠습니다.','오늘은 산책하러 가요.\n\n내일은 집에서 쉬겠습니다.'],
+              ['AI기술을활용합니다.','AI 기술을 활용합니다.'],
+              ['회의가 끝난뒤 연락하겠습니다.','회의가 끝난 뒤 연락하겠습니다.'],
+              ['문서를 검토해주시기 바랍니다.','문서를 검토해 주시기 바랍니다.'],
+              ['일정을 다시 확인해 주세요.','일정을 다시 확인해 주세요.'],
+              ['오늘은 날씨가 좋습니다.\n'.repeat(100).trim(),'오늘은 날씨가 좋습니다.\n'.repeat(100).trim()]
+            ]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await page.locator('#resultContent').innerText();
+              let revised=await page.locator('#editResultText').inputValue();
+              if(input!==expected&&revised!==expected){
+                const choices=page.locator('.checker-review').locator('.checker-choice-apply');
+                if(await choices.count()===1){await choices.click();revised=await page.locator('#editResultText').inputValue();}
+              }
+              console.log('HOLDOUT_CASE '+JSON.stringify({input:input.slice(0,150),length:input.length,expected:expected.slice(0,150),revised:revised.slice(0,150),pass:revised===expected&&!findings.includes('제한된 검사 결과입니다.')&&(input!==expected||findings.includes('남은 검토 0건')),findings:findings.slice(0,1500)}));
+            }
+            // Force Kiwi asset failure in a fresh page and verify honest fallback.
+            const fallback=await browser.newPage();
+            try{
+              await fallback.route('**/kiwi-browser-worker.mjs',route=>route.abort());
+              await fallback.goto('http://localhost:8765/checker.html');
+              await fallback.locator('#text').fill('몇일 전에 연락했습니다.');
+              await fallback.locator('#check').click();
+              await fallback.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await fallback.locator('#resultContent').innerText();
+              const revised=await fallback.locator('#editResultText').inputValue();
+              console.log('FALLBACK_CASE '+JSON.stringify({revised,findings}));
+              if(revised!=='며칠 전에 연락했습니다.'||!findings.includes('제한된 검사 결과입니다.'))throw Error('Kiwi failure fallback did not preserve basic correction and limitation notice');
+            }finally{await fallback.close();}
             const kiwiOnly=await page.evaluate(()=>new Promise((resolve,reject)=>{
               const w=new Worker(new URL('./lib/rules/kiwi-browser-worker.mjs',document.baseURI),{type:'module'});
               const timer=setTimeout(()=>{w.terminate();reject(Error('Independent Kiwi timeout'));},60000);
