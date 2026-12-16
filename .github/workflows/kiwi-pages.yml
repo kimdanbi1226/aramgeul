@@ -214,7 +214,7 @@ jobs:
             // Force Kiwi asset failure in a fresh page and verify honest fallback.
             const fallback=await browser.newPage();
             try{
-              await fallback.route('**/kiwi-browser-worker.mjs',route=>route.abort());
+              await fallback.route(/\/kiwi-browser-worker\.mjs(?:\?.*)?$/,route=>route.abort());
               await fallback.goto('http://localhost:8765/checker.html');
               await fallback.locator('#text').fill('몇일 전에 연락했습니다.');
               await fallback.locator('#check').click();
