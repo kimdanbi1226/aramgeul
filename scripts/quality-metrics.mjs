@@ -8,14 +8,14 @@ export function evaluate(records){
   const g=new Set(r.gold.map(key)),p=new Set(r.predicted.map(key));
   for(const k of p)g.has(k)?tp++:fp++;
   for(const k of g)if(!p.has(k))fn++;
-  if(!g.size){clean++;if(!p.size&&!r.limited)preserved++;}
+  if(!g.size){clean++;if(!p.size&&!r.limited&&!r.failed&&r.revised===r.input&&!r.unscoredReviews)preserved++;}
   if(r.limited)limited++;
-  if(!r.limited&&r.acceptedOutputs.includes(r.revised))exact++;
+  if(!r.limited&&!r.failed&&r.acceptedOutputs.includes(r.revised))exact++;
   if(Number.isFinite(r.elapsedMs))times.push(r.elapsedMs);
  }
  const ratio=(a,b)=>b?a/b:null;
  const precision=ratio(tp,tp+fp),recall=ratio(tp,tp+fn);
  times.sort((a,b)=>a-b);
  const quantile=q=>times.length?times[Math.ceil(q*times.length)-1]:null;
- return {count:records.length,tp,fp,fn,precision,recall,f1:precision===null||recall===null?null:precision+recall?2*precision*recall/(precision+recall):0,exactMatch:ratio(exact,records.length),cleanPreservation:ratio(preserved,clean),limitedRate:ratio(limited,records.length),latency:{median:quantile(.5),p95:quantile(.95)}};
+ return {count:records.length,tp,fp,fn,precision,recall,f1:ratio(2*tp,2*tp+fp+fn),exactMatch:ratio(exact,records.length),cleanPreservation:ratio(preserved,clean),limitedRate:ratio(limited,records.length),latency:{median:quantile(.5),p95:quantile(.95)}};
 }
