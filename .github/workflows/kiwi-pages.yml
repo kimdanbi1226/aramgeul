@@ -109,6 +109,46 @@ jobs:
               }
               console.log('COVERAGE_CASE '+JSON.stringify({input,revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText(),elapsedMs:Date.now()-started}));
             }
+            // Independent quality audit: report misses without blocking the stable deployment.
+            const audit=[
+              ['띄어쓰기','지금집에가는중이야','지금 집에 가는 중이야'],
+              ['띄어쓰기','내일아침에연락할게','내일 아침에 연락할게'],
+              ['띄어쓰기','자료를검토한후회신부탁드립니다.','자료를 검토한 후 회신 부탁드립니다.'],
+              ['띄어쓰기','오늘까지제출해야합니다.','오늘까지 제출해야 합니다.'],
+              ['맞춤법','몇일 전에 연락했습니다.','며칠 전에 연락했습니다.'],
+              ['맞춤법','어의가 없습니다.','어이가 없습니다.'],
+              ['맞춤법','왠만하면 참석하겠습니다.','웬만하면 참석하겠습니다.'],
+              ['맞춤법','결재 서류를 검토해 주세요.','결재 서류를 검토해 주세요.'],
+              ['오탈자','계약서를 확이합니다.','계약서를 확인합니다.'],
+              ['오탈자','자료를 검토햇습니다.','자료를 검토했습니다.'],
+              ['복합','내일회의를진헹합니다.','내일 회의를 진행합니다.'],
+              ['복합','이렇게하면안되요.','이렇게 하면 안 돼요.'],
+              ['정상','할 수 있을 거 같아.','할 수 있을 거 같아.'],
+              ['정상','상품 대금을 결제했습니다.','상품 대금을 결제했습니다.'],
+              ['정상','담당자에게 회신 부탁드립니다.','담당자에게 회신 부탁드립니다.'],
+              ['정상','2026년 12월 16일(수)에 PDF 파일을 전달합니다.','2026년 12월 16일(수)에 PDF 파일을 전달합니다.'],
+              ['정상','오늘은 산책하러 가요.','오늘은 산책하러 가요.']
+            ];
+            const scores={};
+            for(const [type,input,expected] of audit){
+              await page.locator('#text').fill(input);
+              const started=Date.now();
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await page.locator('#resultContent').innerText();
+              let revised=await page.locator('#editResultText').inputValue();
+              const limited=findings.includes('제한된 검사 결과입니다.');
+              if(input!==expected&&revised!==expected){
+                const choices=page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply');
+                if(await choices.count()===1){await choices.click();revised=await page.locator('#editResultText').inputValue();}
+              }
+              const clean=input===expected;
+              const pass=!limited&&revised===expected&&(!clean||findings.includes('남은 검토 0건'));
+              const bucket=scores[type]||={total:0,pass:0};
+              bucket.total++;bucket.pass+=Number(pass);
+              console.log('QUALITY_CASE '+JSON.stringify({type,input,expected,revised,pass,limited,findings,elapsedMs:Date.now()-started}));
+            }
+            console.log('QUALITY_SUMMARY '+JSON.stringify(scores));
             const kiwiOnly=await page.evaluate(()=>new Promise((resolve,reject)=>{
               const w=new Worker(new URL('./lib/rules/kiwi-browser-worker.mjs',document.baseURI),{type:'module'});
               const timer=setTimeout(()=>{w.terminate();reject(Error('Independent Kiwi timeout'));},60000);
