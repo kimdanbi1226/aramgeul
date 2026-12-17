@@ -120,8 +120,23 @@ async function kiwiReview(data,text,terms,criterion,token){
    w.onerror=()=>{clearTimeout(timer);reject(Error("Kiwi worker unavailable"))};
    w.postMessage({id:1,text});
   });
-  const {spaced,typos=[],correctedSpaced}=kiwiResult;
+  const {spaced,typos=[],correctedSpaced,recovered}=kiwiResult;
  if(token!==serial)return data;
+ if(recovered&&!data.edits.length&&!data.criterion_review?.items?.length){
+  const {out,start,replacement}=recovered;
+  const corrected=text.slice(0,start)+replacement+text.slice(start+1);
+  if(Number.isInteger(start)&&start>=0&&start<text.length&&/^[가-힣]$/u.test(replacement)&&out.replace(/ /g,'')===corrected.replace(/ /g,'')){
+   const second=await checkInWorker(out,criterion,terms,token);
+   if(token!==serial)return data;
+   if(!second.inspection_limited&&second.revised===out&&!second.criterion_review?.items?.length){
+    let a=0,b=text.length,c=out.length;
+    while(a<b&&a<c&&text[a]===out[a])a++;
+    while(b>a&&c>a&&text[b-1]===out[c-1]){b--;c--;}
+    data.edits=[{start:a,end:b,replacement:out.slice(a,c),category:"orthography",confidence_tier:"rule",reason:"자모 후보와 용언 형태소 분석을 비교하여 맞춤법과 띄어쓰기를 교정했습니다."}];
+    data.revised=out;return data;
+   }
+  }
+ }
  // Auto-apply compound corrections only when a contextual spelling rule and
  // independently verified spacing boundaries both agree, with no competing findings.
  if(!data.edits.length&&!data.criterion_review?.items?.length&&typeof spaced==="string"&&/(?:조아요|겟습니다|햇어요|햇습니다|됫습니다|됬습니다)[.!?]?$/u.test(text)){
