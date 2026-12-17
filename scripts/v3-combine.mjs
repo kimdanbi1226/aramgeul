@@ -36,6 +36,46 @@ function merge(input,r,k,d){
  }
  return out;
 }
+// Reference-blind guard: rule-supported character changes only; preserve original
+// auxiliary boundaries when morphology indicates VX and no explicit rule requires separation.
+const compact=s=>s.replace(/ /g,'');
+const gaps=s=>{let i=0;const set=new Set();for(const ch of s){if(ch===' ')set.add(i);else i++;}return set};
+function restoreAux(input,output,mandatory){
+ if(compact(input)!==compact(output)||/[\t\r\n]| {2,}/u.test(input))return output;
+ const original=gaps(input), required=gaps(mandatory), proposed=gaps(output);
+ const tokens=kiwi.analyze(output)[0].tokens;
+ for(const token of tokens){
+  if(!/^VX(?:-|$)/.test(token.tag))continue;
+  const at=compact(output.slice(0,token.position)).length;
+  if(!original.has(at)&&!required.has(at))proposed.delete(at);
+ }
+ const chars=compact(output);let result='';
+ for(let i=0;i<=chars.length;i++){if(proposed.has(i))result+=' ';if(i<chars.length)result+=chars[i]}
+ return result;
+}
+async function guarded(input,dadeum){
+ const direct=rule(input);
+ if(/[^가-힣 .,!?"'“”‘’]/u.test(input)||/ {2,}/u.test(input))return {output:direct,review:dadeum!==direct?[dadeum]:[]};
+ const spaced=await space(input);
+ const corroborated=rule(spaced);
+ // Use the rule-corrected, morphologically segmented text as the trusted character path.
+ // Neural-only character edits remain review candidates, not automatic edits.
+ const base=compact(direct)!==compact(input)&&compact(corroborated)===compact(input)?direct:corroborated;
+ const candidate=rule(await space(base));
+ const originalChars=compact(input), finalChars=compact(candidate);
+ // Preserve spacing boundaries from the original even when character substitutions occurred,
+ // provided character offsets remain stable.
+ let anchor=input;
+ if(originalChars.length===finalChars.length){
+  const g=gaps(input);anchor='';
+  for(let i=0;i<=finalChars.length;i++){if(g.has(i))anchor+=' ';if(i<finalChars.length)anchor+=finalChars[i]}
+ }
+ const mandatory=compact(base)===finalChars?base:candidate;
+ // Mandatory rule gaps are derived from the original, not from Kiwi's spacing output.
+ const explicit=compact(direct)===finalChars?direct:anchor;
+ const output=restoreAux(anchor,candidate,explicit);
+ return {output,review:compact(dadeum)!==compact(output)?[dadeum]:[],mandatory};
+}
 for await(const line of readline.createInterface({input:process.stdin})){
  try{
  const {input,dadeum}=JSON.parse(line);
@@ -45,6 +85,7 @@ for await(const line of readline.createInterface({input:process.stdin})){
  await run('B',async()=>rule(await space(input)));
  await run('C',async()=>rule(await space(dadeum)));
  await run('D',async()=>{const [r,k]=await Promise.all([rule(input),space(input)]);return merge(input,r,k,dadeum)});
+ const t=performance.now();try{results.E={...await guarded(input,dadeum),ms:performance.now()-t}}catch(e){results.E={error:String(e),ms:performance.now()-t}}
  console.log(JSON.stringify(results));
  }catch(e){console.log(JSON.stringify({error:String(e)}))}
 }
