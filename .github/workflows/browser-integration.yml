@@ -1,0 +1,274 @@
+name: Browser integration quality gate
+on:
+  workflow_dispatch:
+  push:
+    branches: [experiment/v3-benchmark]
+    paths: ['.github/workflows/browser-integration.yml']
+permissions:
+  contents: read
+concurrency:
+  group: aramgeul-browser-integration
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts kiwi-nlp@0.24.0
+      - name: Prepare static assets
+        run: |
+          mkdir -p .kiwi-model _site
+          curl --fail --location --retry 2 https://github.com/bab2min/Kiwi/releases/download/v0.24.0/kiwi_model_v0.24.0_base.tgz -o /tmp/kiwi-model.tgz
+          tar -xzf /tmp/kiwi-model.tgz -C .kiwi-model
+          node scripts/kiwi-smoke.mjs
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/.github _site/evaluation _site/scripts
+          node scripts/quality-metrics.test.mjs
+          mkdir -p _site/lib/rules/kiwi-assets/models
+          cp -R node_modules/kiwi-nlp/dist _site/lib/rules/kiwi-assets/
+          for name in combiningRule.txt cong.mdl default.dict dialect.dict extract.mdl multi.dict nounchr.mdl sj.morph typo.dict; do
+            file=$(find .kiwi-model -type f -name "$name" -print -quit)
+            test -n "$file"
+            cp "$file" "_site/lib/rules/kiwi-assets/models/$name"
+          done
+          for name in LICENSE NOTICE; do
+            curl --fail --location "https://raw.githubusercontent.com/bab2min/Kiwi/v0.24.0/$name" -o "_site/lib/rules/kiwi-assets/$name"
+          done
+          python3 - <<'PY'
+          import os,re
+          from pathlib import Path
+          version=os.environ["GITHUB_SHA"]
+          for name in ("index.html","checker.html"):
+              p=Path("_site")/name
+              s=p.read_text()
+              assert "</head>" in s
+              s=s.replace("</head>",'<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>',1)
+              s=re.sub(r'(src="(?:\./)?(?:lib/rules/[^"?]+\.js|aram-tools\.js))(?:\?[^"]*)?"',lambda m:m.group(1)+"?v="+version+'"',s)
+              p.write_text(s)
+          p=Path("_site/lib/rules/checker-worker.js")
+          p.write_text(re.sub(r'\.js\?v=[^"]+',".js?v="+version,p.read_text()))
+          p=Path("_site/aram-tools.js")
+          p.write_text(p.read_text().replace("checker-worker.js?v=19","checker-worker.js?v="+version).replace("kiwi-browser-worker.mjs\"","kiwi-browser-worker.mjs?v="+version+"\""))
+          PY
+          du -sh _site
+      - name: Verify actual browser checker
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site >/tmp/aram-http.log 2>&1 &
+          ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs evaluation/development-draft.jsonl /tmp/aram-development-report.json
+          ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs evaluation/development-expansion.jsonl /tmp/aram-expansion-report.json
+          ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs evaluation/development-grammar.jsonl /tmp/aram-grammar-report.json
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          const browser=await chromium.launch({headless:true});
+          try {
+            const page=await browser.newPage();
+            await page.addInitScript(()=>{globalThis.ARAM_BENCHMARK_CAPTURE=true;});
+            page.on('pageerror',e=>console.error(e));
+            await page.goto('http://localhost:8765/checker.html');
+            for(const [input,expected] of [['오늘은산책하러가요','오늘은 산책하러 가요'],['오늘날씨가너무좋아','오늘 날씨가 너무 좋아'],['밥을먹을수있어','밥을 먹을 수 있어']]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const output=await page.locator('#resultContent').innerText();
+              if(await page.locator('#editResultText').inputValue()!==expected&&!output.includes(expected))throw Error(JSON.stringify({input,expected,output}));
+            }
+            await page.locator('#text').fill('오늘은 산책하러 가요.');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            if(await page.locator('#editResultText').inputValue()!=='오늘은 산책하러 가요.')throw Error('Clean sentence changed');
+            await page.locator('#text').fill('오늘날씨가너무좋아');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            if(await page.locator('#editResultText').inputValue()!=='오늘 날씨가 너무 좋아')await page.locator('.checker-review').filter({hasText:'오늘 날씨가 너무 좋아'}).locator('.checker-choice-apply').click({timeout:5000});
+            if(await page.locator('#editResultText').inputValue()!=='오늘 날씨가 너무 좋아')throw Error('Spacing candidate application failed');
+            await page.locator('#text').fill('그렇게하면안되요');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            await page.locator('.checker-review').filter({hasText:'그렇게 하면 안 돼요'}).locator('.checker-choice-apply').click();
+            if(await page.locator('#editResultText').inputValue()!=='그렇게 하면 안 돼요')throw Error('Combined correction failed');
+            for(const [input,expected] of [['오늘은산택하러가요','오늘은 산책하러 가요'],['회의를진헹합니다','회의를 진행합니다'],['오늘은 산책하러 가요.','오늘은 산책하러 가요.'],['새로운 프로젝트를 시작합니다.','새로운 프로젝트를 시작합니다.']]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const revised=await page.locator('#editResultText').inputValue();
+              const findings=await page.locator('#resultContent').innerText();
+              console.log('INTEGRATION_CASE '+JSON.stringify({input,expected,revised,findings}));
+              if(input===expected&&revised!==input)throw Error('Clean sentence modified: '+input);
+              if(input!==expected&&revised!==expected){
+                await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
+                if(await page.locator('#editResultText').inputValue()!==expected)throw Error('Combined correction failed');
+              }
+            }
+            for(const input of ['안녕하세여','내일회의가있습니다','오늘은 날씨가 좋고 내일은 비가 올 것 같아요.','회의는 2026년 12월 15일에 진행합니다.','첫 번째 문장입니다.\n두 번째 문장입니다.','산을 택하러 가요.','AI 기술을 활용합니다.','PDF 파일을 확인합니다.','회의 자료(초안)를 확인합니다.','“안녕하세요.”라고 인사했습니다.','오늘은 날씨가 좋습니다.\n'.repeat(40).trim()]){
+              await page.locator('#text').fill(input);
+              const started=Date.now();
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              if(input==='회의는 2026년 12월 15일에 진행합니다.'){
+                if(await page.locator('#editResultText').inputValue()!==input)throw Error('Numeric sentence modified');
+                if((await page.locator('#resultContent').innerText()).includes('제한된 검사 결과입니다.'))throw Error('Numeric analysis still limited');
+              }
+              if(input.includes('\n')){
+                if(await page.locator('#editResultText').inputValue()!==input)throw Error('Line breaks modified');
+                if((await page.locator('#resultContent').innerText()).includes('제한된 검사 결과입니다.'))throw Error('Multiline analysis still limited');
+              }
+              if(/^[A-Z]/.test(input)){
+                if(await page.locator('#editResultText').inputValue()!==input)throw Error('Latin text modified');
+                const findings=await page.locator('#resultContent').innerText();
+                if(!findings.includes('남은 검토 0건')||findings.includes('제한된 검사 결과입니다.'))throw Error('Mixed Latin analysis failed: '+findings);
+              }
+              if(input.includes('(')||input.includes('“')||input.length>500){
+                const findings=await page.locator('#resultContent').innerText();
+                if(await page.locator('#editResultText').inputValue()!==input||!findings.includes('남은 검토 0건')||findings.includes('제한된 검사 결과입니다.'))throw Error('Extended coverage failed: '+findings);
+              }
+              console.log('COVERAGE_CASE '+JSON.stringify({input,revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText(),elapsedMs:Date.now()-started}));
+            }
+            // Independent quality audit: report misses without blocking the stable deployment.
+            const audit=[
+              ['띄어쓰기','지금집에가는중이야','지금 집에 가는 중이야'],
+              ['띄어쓰기','내일아침에연락할게','내일 아침에 연락할게'],
+              ['띄어쓰기','자료를검토한후회신부탁드립니다.','자료를 검토한 후 회신 부탁드립니다.'],
+              ['띄어쓰기','오늘까지제출해야합니다.','오늘까지 제출해야 합니다.'],
+              ['맞춤법','몇일 전에 연락했습니다.','며칠 전에 연락했습니다.'],
+              ['맞춤법','어의가 없습니다.','어이가 없습니다.'],
+              ['맞춤법','왠만하면 참석하겠습니다.','웬만하면 참석하겠습니다.'],
+              ['맞춤법','결재 서류를 검토해 주세요.','결재 서류를 검토해 주세요.'],
+              ['오탈자','계약서를 확이합니다.','계약서를 확인합니다.'],
+              ['오탈자','자료를 검토햇습니다.','자료를 검토했습니다.'],
+              ['복합','내일회의를진헹합니다.','내일 회의를 진행합니다.'],
+              ['복합','이렇게하면안되요.','이렇게 하면 안 돼요.'],
+              ['정상','할 수 있을 거 같아.','할 수 있을 거 같아.'],
+              ['정상','상품 대금을 결제했습니다.','상품 대금을 결제했습니다.'],
+              ['정상','담당자에게 회신 부탁드립니다.','담당자에게 회신 부탁드립니다.'],
+              ['정상','2026년 12월 16일(수)에 PDF 파일을 전달합니다.','2026년 12월 16일(수)에 PDF 파일을 전달합니다.'],
+              ['정상','오늘은 산책하러 가요.','오늘은 산책하러 가요.'],
+              ['정상','어의가 왕을 진찰했습니다.','어의가 왕을 진찰했습니다.'],
+              ['정상','어이가 없었습니다.','어이가 없었습니다.'],
+              ['띄어쓰기','회의가끝나면연락해주세요.','회의가 끝나면 연락해 주세요.'],
+              ['복합','오늘은날씨가너무조아요.','오늘은 날씨가 너무 좋아요.'],
+              ['정상','오늘은 날씨가 좋지만 바람이 강합니다.','오늘은 날씨가 좋지만 바람이 강합니다.'],
+              ['복합','기분이정말조아요.','기분이 정말 좋아요.'],
+              ['정상','정말 좋아요.','정말 좋아요.'],
+              ['정상','조 씨와 아는 사이입니다.','조 씨와 아는 사이입니다.']
+            ];
+            const scores={};
+            for(const [type,input,expected] of audit){
+              await page.locator('#text').fill(input);
+              const started=Date.now();
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await page.locator('#resultContent').innerText();
+              let revised=await page.locator('#editResultText').inputValue();
+              const limited=findings.includes('제한된 검사 결과입니다.');
+              if(input!==expected&&revised!==expected){
+                const choices=page.locator('.checker-review').filter({hasText:input==='어의가 없습니다.'?'권장 표현: 어이':input==='계약서를 확이합니다.'?'권장 표현: 확인합니다':input==='자료를 검토햇습니다.'?'권장 표현: 검토했습니다':expected}).locator('.checker-choice-apply');
+                if(await choices.count()===1){await choices.click();revised=await page.locator('#editResultText').inputValue();}
+              }
+              const clean=input===expected;
+              const pass=!limited&&revised===expected&&(!clean||findings.includes('남은 검토 0건'));
+              const bucket=scores[type]||={total:0,pass:0};
+              bucket.total++;bucket.pass+=Number(pass);
+              console.log('QUALITY_CASE '+JSON.stringify({type,input,expected,revised,pass,limited,findings,elapsedMs:Date.now()-started}));
+            }
+            console.log('QUALITY_SUMMARY '+JSON.stringify(scores));
+            const captured=await page.evaluate(()=>globalThis.ARAM_BENCHMARK_RESULT);
+            if(!captured||captured.input!==audit.at(-1)[1]||!Array.isArray(captured.suggested))throw Error('Benchmark capture unavailable');
+            console.log('BENCHMARK_CAPTURE '+JSON.stringify(captured));
+            for(const [input,kind,expected] of [['몇일 전에 연락했습니다.','automatic','며칠'],['어의가 없습니다.','suggested','어이']]){
+              await page.locator('#text').fill(input);
+              await page.evaluate(()=>{globalThis.ARAM_BENCHMARK_RESULT=null;});
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true'&&globalThis.ARAM_BENCHMARK_RESULT!==null,{},{timeout:90000});
+              const record=await page.evaluate(()=>globalThis.ARAM_BENCHMARK_RESULT);
+              if(record.input!==input||!record[kind].some(e=>e.replacement===expected&&e.start===0&&e.end===2))throw Error('Incorrect benchmark edit capture '+JSON.stringify(record));
+              console.log('BENCHMARK_EDIT '+JSON.stringify(record));
+            }
+            // Stable baseline must not regress.
+            if(Object.values(scores).some(v=>v.pass!==v.total))throw Error('Established quality baseline regressed');
+            // Unseen diagnostic cases are kept separate from the established baseline.
+            for(const [input,expected] of [
+              ['오늘은산책하러가요.\n\n내일은 집에서 쉬겠습니다.','오늘은 산책하러 가요.\n\n내일은 집에서 쉬겠습니다.'],
+              ['AI기술을활용합니다.','AI 기술을 활용합니다.'],
+              ['회의가 끝난뒤 연락하겠습니다.','회의가 끝난 뒤 연락하겠습니다.'],
+              ['문서를 검토해주시기 바랍니다.','문서를 검토해 주시기 바랍니다.'],
+              ['일정을 다시 확인해 주세요.','일정을 다시 확인해 주세요.'],
+              ['오늘은 날씨가 좋습니다.\n'.repeat(100).trim(),'오늘은 날씨가 좋습니다.\n'.repeat(100).trim()]
+            ]){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await page.locator('#resultContent').innerText();
+              let revised=await page.locator('#editResultText').inputValue();
+              if(input!==expected&&revised!==expected){
+                const choices=page.locator('.checker-review').locator('.checker-choice-apply');
+                if(await choices.count()===1){await choices.click();revised=await page.locator('#editResultText').inputValue();}
+              }
+              console.log('HOLDOUT_CASE '+JSON.stringify({input:input.slice(0,150),length:input.length,expected:expected.slice(0,150),revised:revised.slice(0,150),pass:revised===expected&&!findings.includes('제한된 검사 결과입니다.')&&(input!==expected||findings.includes('남은 검토 0건')),findings:findings.slice(0,1500)}));
+            }
+            // Force Kiwi asset failure in a fresh page and verify honest fallback.
+            const fallback=await browser.newPage();
+            try{
+              await fallback.route(/\/kiwi-browser-worker\.mjs(?:\?.*)?$/,route=>route.abort());
+              await fallback.goto('http://localhost:8765/checker.html');
+              await fallback.locator('#text').fill('몇일 전에 연락했습니다.');
+              await fallback.locator('#check').click();
+              await fallback.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              const findings=await fallback.locator('#resultContent').innerText();
+              const revised=await fallback.locator('#editResultText').inputValue();
+              console.log('FALLBACK_CASE '+JSON.stringify({revised,findings}));
+              if(revised!=='며칠 전에 연락했습니다.'||!findings.includes('제한된 검사 결과입니다.'))throw Error('Kiwi failure fallback did not preserve basic correction and limitation notice');
+            }finally{await fallback.close();}
+            const kiwiOnly=await page.evaluate(()=>new Promise((resolve,reject)=>{
+              const w=new Worker(new URL('./lib/rules/kiwi-browser-worker.mjs',document.baseURI),{type:'module'});
+              const timer=setTimeout(()=>{w.terminate();reject(Error('Independent Kiwi timeout'));},60000);
+              w.onmessage=e=>{clearTimeout(timer);w.terminate();e.data.error?reject(Error(e.data.error)):resolve(e.data);};
+              w.onerror=e=>{clearTimeout(timer);w.terminate();reject(Error(e.message));};
+              w.postMessage({id:1,text:'회의를 진헹합니다'});
+            }));
+            console.log('KIWI_INDEPENDENT '+JSON.stringify(kiwiOnly));
+            if(!kiwiOnly.typos?.some(t=>t.text==='진헹'&&t.alternative==='진행'&&t.start===4&&t.end===6))throw Error('Independent Kiwi typo extraction failed');
+            await page.locator('#text').fill('회의를 진헹합니다');
+            await page.locator('#check').click();
+            await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+            console.log('TYPO_BROWSER '+JSON.stringify({revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText()}));
+            const typoChoice=page.locator('.checker-review').filter({hasText:'진행'}).locator('.checker-choice-apply');
+            if(await page.locator('#editResultText').inputValue()!=='회의를 진행합니다'){
+              await typoChoice.first().click();
+              if(await page.locator('#editResultText').inputValue()!=='회의를 진행합니다')throw Error('Typo correction failed');
+            }
+            for(const input of ['너를내 가 왜?','오늘은산택하러가요','그렇게하면안되요','할수있을거같아']){
+              await page.locator('#text').fill(input);
+              await page.locator('#check').click();
+              await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+              console.log('COMPLEX_BASELINE '+JSON.stringify({input,revised:await page.locator('#editResultText').inputValue(),findings:await page.locator('#resultContent').innerText()}));
+            }
+          } finally {await browser.close();}
+          JS
+      - name: Verify incident on both actual page layouts
+        run: |
+          python3 -m http.server 8766 --directory _site >/tmp/aram-incident-http.log 2>&1 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          const browser=await chromium.launch();
+          try{
+            for(const entry of ['index.html','checker.html']){
+              const page=await browser.newPage();
+              await page.goto('http://localhost:8766/'+entry);
+              await page.evaluate(()=>{const d=document.querySelector('#aramWelcome');if(d?.open)d.close()});
+              for(const [input,expected] of [['날씨가조아서 산책을 해요','날씨가 좋아서 산책을 해요'],['날씨가 조아서 산책을 해요','날씨가 좋아서 산책을 해요'],['기분이조아서 웃었어요.','기분이 좋아서 웃었어요.'],['날씨가 좋아서 산책을 해요','날씨가 좋아서 산책을 해요'],['조 씨가 아서에게 편지를 보냈다.','조 씨가 아서에게 편지를 보냈다.']]){
+                await page.locator('#text').fill(input);
+                const t=Date.now();await page.locator('#check').click();
+                await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
+                const revised=await page.locator('#editResultText').inputValue(),findings=await page.locator('#resultContent').innerText();
+                console.log('INCIDENT_BROWSER '+JSON.stringify({entry,input,expected,revised,findings,ms:Date.now()-t}));
+                if(revised!==expected||findings.includes('제한된 검사 결과입니다.')||!findings.includes('남은 검토 0건'))throw Error('Incident browser quality gate failed');
+              }
+              await page.close();
+            }
+          }finally{await browser.close()}
+          JS
