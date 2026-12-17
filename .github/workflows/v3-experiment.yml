@@ -103,7 +103,7 @@ jobs:
             pip install torch --index-url https://download.pytorch.org/whl/cpu
             pip install 'transformers<5' huggingface_hub
           else
-            pip install 'tensorflow==2.16.1' 'setuptools<81' 'git+https://github.com/haven-jeon/PyKoSpacing.git'
+            pip install 'tensorflow==2.16.2' 'setuptools<81' 'git+https://github.com/haven-jeon/PyKoSpacing.git@174fc7bc69db138c713747f01a6c1b4eaecad0e5'
           fi
           python - <<'PY'
           import glob,json,time,os,sys
@@ -112,7 +112,7 @@ jobs:
           t=time.perf_counter()
           if os.environ['MODEL']=='dadeum':
               from huggingface_hub import snapshot_download
-              p=snapshot_download('onelastkissforme/dadeum-gec-small')
+              p=snapshot_download('onelastkissforme/dadeum-gec-small',revision='b15520287b04803da93c3f78e509c6c905d45df1')
               print('MODEL_DOWNLOAD',p, sum(x.stat().st_size for x in Path(p).rglob('*') if x.is_file()),flush=True)
               sys.path.insert(0,p)
               from dadeum_correct import Corrector
@@ -132,4 +132,49 @@ jobs:
               except Exception as e:
                   result=dict(error=str(e),ms=(time.perf_counter()-t)*1000)
               print('MODEL_CASE '+json.dumps(dict(r,**result),ensure_ascii=False),flush=True)
+          PY
+  combinations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned engines
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts kiwi-nlp@0.24.0
+          mkdir -p .kiwi-model
+          curl --fail --location --retry 2 https://github.com/bab2min/Kiwi/releases/download/v0.24.0/kiwi_model_v0.24.0_base.tgz -o /tmp/kiwi-model.tgz
+          tar -xzf /tmp/kiwi-model.tgz -C .kiwi-model
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers<5' huggingface_hub
+      - name: Execute combinations and score after prediction
+        run: |
+          python - <<'PY'
+          import glob,json,time,sys,subprocess
+          from huggingface_hub import snapshot_download
+          p=snapshot_download('onelastkissforme/dadeum-gec-small',revision='b15520287b04803da93c3f78e509c6c905d45df1')
+          sys.path.insert(0,p)
+          from dadeum_correct import Corrector
+          model=Corrector(p)
+          rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl')) for l in open(p) if l.strip()]
+          proc=subprocess.Popen(['node','scripts/v3-combine.mjs'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
+          for r in rows:
+              t=time.perf_counter()
+              d=model.correct(r['input'])
+              neural_ms=(time.perf_counter()-t)*1000
+              proc.stdin.write(json.dumps(dict(input=r['input'],dadeum=d),ensure_ascii=False)+'\n')
+              proc.stdin.flush()
+              line=proc.stdout.readline()
+              if not line: raise RuntimeError('Combination process stopped')
+              results=json.loads(line)
+              for key in ('C','D'):
+                  if key in results: results[key]['ms']+=neural_ms
+              print('COMBINATION_CASE '+json.dumps(dict(r,results=results),ensure_ascii=False),flush=True)
+          proc.stdin.close()
+          if proc.wait()!=0: raise RuntimeError('Combination process failed')
           PY
