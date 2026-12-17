@@ -255,6 +255,7 @@ jobs:
           node --input-type=module <<'JS'
           import {chromium} from 'playwright';
           const browser=await chromium.launch();
+          const failures=[],timings=[];
           try{
             for(const entry of ['index.html','checker.html']){
               const page=await browser.newPage();
@@ -266,9 +267,12 @@ jobs:
                 await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
                 const revised=await page.locator('#editResultText').inputValue(),findings=await page.locator('#resultContent').innerText();
                 console.log('INCIDENT_BROWSER '+JSON.stringify({entry,input,expected,revised,findings,ms:Date.now()-t}));
-                if(revised!==expected||findings.includes('제한된 검사 결과입니다.')||!findings.includes('남은 검토 0건'))throw Error('Incident browser quality gate failed');
+                timings.push({entry,ms:Date.now()-t});
+                if(revised!==expected||findings.includes('제한된 검사 결과입니다.')||!findings.includes('남은 검토 0건'))failures.push({entry,input,revised,expected});
               }
               await page.close();
             }
           }finally{await browser.close()}
+          console.log('INCIDENT_SUMMARY '+JSON.stringify({failures,timings}));
+          if(failures.length)throw Error('Incident browser quality gate failed');
           JS
