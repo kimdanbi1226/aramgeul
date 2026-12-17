@@ -161,7 +161,7 @@ jobs:
           sys.path.insert(0,p)
           from dadeum_correct import Corrector
           model=Corrector(p)
-          rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl')) for l in open(p) if l.strip()]
+          rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl'))+['evaluation/v3-new-diagnostic.jsonl'] for l in open(p) if l.strip()]
           proc=subprocess.Popen(['node','scripts/v3-combine.mjs'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
           for r in rows:
               t=time.perf_counter()
@@ -172,7 +172,7 @@ jobs:
               line=proc.stdout.readline()
               if not line: raise RuntimeError('Combination process stopped')
               results=json.loads(line)
-              for key in ('C','D'):
+              for key in ('C','D','E'):
                   if key in results: results[key]['ms']+=neural_ms
               print('COMBINATION_CASE '+json.dumps(dict(r,results=results),ensure_ascii=False),flush=True)
           proc.stdin.close()
