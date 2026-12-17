@@ -153,6 +153,34 @@ async function enhanced(input,dadeum){
 for(const [a,b] of [['가나다','가라다'],['가나다','가나다라'],['가나다','가다'],['가 나','가나']]){
  if(applyEdits(a,editsBetween(a,b))!==b)throw Error('F edit alignment unit failure');
 }
+// G: require independent morphological evidence for neural spelling changes.
+async function morphology(s){
+ const r=await kiwi.analyze(s);
+ if(!Array.isArray(r?.tokens)||!Number.isFinite(r.score))throw Error('G morphology contract');
+ return r;
+}
+const jamoDistance=(a,b)=>{
+ const x=a.normalize('NFD'),y=b.normalize('NFD');
+ return editsBetween(x,y).reduce((n,e)=>n+Math.max(e.end-e.start,e.text.length),0);
+};
+async function qualityGuard(input,dadeum){
+ const base=await enhanced(input,dadeum);
+ if(/[\r\n\t]| {2,}/u.test(input)||skeleton(input)!==skeleton(dadeum))return {output:base,review:[]};
+ const raw=compact(input), neural=compact(dadeum);
+ const delta=editsBetween(raw,neural);
+ const candidate=rule(await space(dadeum));
+ const before=await morphology(base),after=await morphology(candidate);
+ // Require local, low-distance changes and improved analysis, not a dictionary of examples.
+ const local=delta.length>0&&delta.length<=3&&delta.every(e=>e.end>e.start&&e.end-e.start<=2&&/^[가-힣]+$/u.test(e.text)&&/^[가-힣]+$/u.test(raw.slice(e.start,e.end))&&jamoDistance(raw.slice(e.start,e.end),e.text)<=2);
+ const pred=r=>r.tokens.filter(t=>/^(VV|VA|VX|XSV|XSA)(?:-|$)/u.test(t.tag)).length;
+ const strong=local&&skeleton(candidate)===skeleton(input)&&compact(candidate)===neural&&after.score-before.score>=5&&pred(after)>pred(before);
+ if(strong)return {output:candidate,review:[],evidence:{gain:after.score-before.score}};
+ // Never expose unvalidated neural alternatives. Suppress spacing-only proposals
+ // that split a Hangul run into a one-syllable fragment adjacent to another run.
+ const introduced=editsBetween(input,base).some(e=>e.start===e.end&&e.text===' '&&/[가-힣]/u.test(input[e.start-1]||'')&&/[가-힣]/u.test(input[e.start]||''));
+ const suspicious= introduced&&base.split(/ +/u).some((w,i,words)=>/^[가-힣]$/u.test(w)&&/^[가-힣]{2,}$/u.test(words[i+1]||'')&&!input.split(/ +/u).includes(w));
+ return {output:suspicious?input:base,review:[],suppressed:suspicious};
+}
 // Real installed API and module checks before accepting any benchmark input.
 const probe=await kiwi.analyze('책을 읽어 보았다.');
 if(!probe||!Array.isArray(probe.tokens)||!probe.tokens.length)throw Error('Kiwi TokenResult contract failed');
@@ -175,6 +203,7 @@ for await(const line of readline.createInterface({input:process.stdin})){
  await run('D',async()=>{const [r,k]=await Promise.all([rule(input),space(input)]);return merge(input,r,k,dadeum)});
  const t=performance.now();try{results.E={...await guarded(input,dadeum),ms:performance.now()-t}}catch(e){results.E={error:String(e),ms:performance.now()-t}}
  await run('F',async()=>enhanced(input,dadeum));
+ const tg=performance.now();try{results.G={...await qualityGuard(input,dadeum),ms:performance.now()-tg}}catch(e){results.G={error:String(e),ms:performance.now()-tg}}
  console.log(JSON.stringify(results));
  }catch(e){console.log(JSON.stringify({error:String(e)}))}
 }
