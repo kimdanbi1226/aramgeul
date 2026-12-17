@@ -173,6 +173,10 @@ jobs:
           from dadeum_correct import Corrector
           model=Corrector(p)
           rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl'))+['evaluation/v3-new-diagnostic.jsonl'] for l in open(p) if l.strip()]
+          existing={r['input'] for r in rows if r.get('split')!='new-diagnostic'}
+          for r in rows:
+              if r.get('split')=='new-diagnostic' and r['input'] in existing:
+                  r['split']='new-overlap'
           proc=subprocess.Popen(['node','scripts/v3-combine.mjs'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
           def execute(r):
               t=time.perf_counter()
@@ -183,14 +187,14 @@ jobs:
               line=proc.stdout.readline()
               if not line: raise RuntimeError('Combination process stopped')
               results=json.loads(line)
-              for key in ('C','D','E'):
+              for key in ('C','D','E','F'):
                   if key in results: results[key]['ms']+=neural_ms
               return results
           # Smoke cases are independent of the scored datasets.
           smoke=['꽃이 피었다.','꽃이피었다.','책을 읽어보았다.','문서를확인햇습니다.','ABC 파일을 열었다.']
           for input_text in smoke:
               results=execute(dict(input=input_text))
-              for key in ('A','B','C','D','E'):
+              for key in ('A','B','C','D','E','F'):
                   assert isinstance(results.get(key,{}).get('output'),str), (key,results)
               print('V3_INTEGRATION_GATE '+json.dumps(dict(input=input_text,results=results),ensure_ascii=False),flush=True)
           print('V3_INTEGRATION_GATE PASS',flush=True)
@@ -199,8 +203,8 @@ jobs:
               try:
                   results=execute(r)
               except Exception as e:
-                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E')}
-              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E'))
+                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E','F')}
+              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E','F'))
               print('COMBINATION_CASE '+json.dumps(dict(r,results=results),ensure_ascii=False),flush=True)
           proc.stdin.close()
           if proc.wait()!=0: raise RuntimeError('Combination process failed')
