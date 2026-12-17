@@ -189,14 +189,14 @@ jobs:
               line=proc.stdout.readline()
               if not line: raise RuntimeError('Combination process stopped')
               results=json.loads(line)
-              for key in ('C','D','E','F','G'):
+              for key in ('C','D','E','F','G','H'):
                   if key in results: results[key]['ms']+=neural_ms
               return results
           # Smoke cases are independent of the scored datasets.
           smoke=['꽃이 피었다.','꽃이피었다.','책을 읽어보았다.','문서를확인햇습니다.','ABC 파일을 열었다.']
           for input_text in smoke:
               results=execute(dict(input=input_text))
-              for key in ('A','B','C','D','E','F','G'):
+              for key in ('A','B','C','D','E','F','G','H'):
                   assert isinstance(results.get(key,{}).get('output'),str), (key,results)
               print('V3_INTEGRATION_GATE '+json.dumps(dict(input=input_text,results=results),ensure_ascii=False),flush=True)
           print('V3_INTEGRATION_GATE PASS',flush=True)
@@ -207,9 +207,9 @@ jobs:
               try:
                   results=execute(r)
               except Exception as e:
-                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E','F','G')}
-              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E','F','G'))
-              g=results.get('G',{})
+                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E','F','G','H')}
+              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E','F','G','H'))
+              g=results.get('H',{})
               f=results.get('F',{})
               if r['input'] in r['acceptedOutputs'] and g.get('output')!=r['input']: regressions+=1
               if f.get('output') in r['acceptedOutputs'] and g.get('output') not in r['acceptedOutputs']: regressions+=1
@@ -219,6 +219,6 @@ jobs:
           if proc.wait()!=0: raise RuntimeError('Combination process failed')
           if failures: raise RuntimeError(f'V3 execution quality gate failed: {failures} failed predictions')
           print('V3_EXECUTION_GATE PASS',flush=True)
-          print('G_QUALITY_GATE '+json.dumps(dict(regressions=regressions,incident_failures=incident_failures)),flush=True)
-          if regressions or incident_failures: raise RuntimeError('G quality gate failed')
+          print('H_QUALITY_GATE '+json.dumps(dict(regressions=regressions,incident_failures=incident_failures)),flush=True)
+          if regressions or incident_failures: raise RuntimeError('H quality gate failed')
           PY
