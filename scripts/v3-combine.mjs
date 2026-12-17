@@ -9,7 +9,7 @@ const modules=['local-rules.js','v2/core.js','v2/orthography.js','v2/spacing.js'
 for(const p of modules)vm.runInContext(read('lib/rules/'+p),scope,{filename:p});
 for(const p of ['seed-01.json','seed-02.json'])scope.AramV2Lexicon.load(JSON.parse(read('data/lexicon/'+p)));
 
-import {KiwiBuilder} from 'kiwi-nlp';
+import {KiwiBuilder, Match} from 'kiwi-nlp';
 import readline from 'node:readline';
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.resolve(dir,e.name)])}
 const names=['combiningRule.txt','cong.mdl','default.dict','dialect.dict','extract.mdl','multi.dict','nounchr.mdl','sj.morph','typo.dict'];
@@ -181,6 +181,53 @@ async function qualityGuard(input,dadeum){
  const suspicious= introduced&&base.split(/ +/u).some((w,i,words)=>/^[가-힣]$/u.test(w)&&/^[가-힣]{2,}$/u.test(words[i+1]||'')&&!input.split(/ +/u).includes(w));
  return {output:suspicious?input:base,review:[],suppressed:suspicious};
 }
+// H: generate inflection candidates from Hangul jamo, then verify full-sentence morphology.
+// No lexical exceptions. Preserve F unless independent evidence supports a repair.
+async function recovered(input,dadeum){
+ const base=await enhanced(input,dadeum);
+ if(/[^가-힣 .,!?]/u.test(input)||input.length>160)return {output:base,review:[]};
+ const raw=compact(input);
+ const normal=await morphology(base);
+ const top=await kiwi.analyzeTopN(input,3,Match.allWithNormalizing,undefined,undefined,'basic',2.5);
+ const candidates=new Map();
+ const add=(s,source)=>{if(s!==raw&&s.length===raw.length&&skeleton(s)===skeleton(raw)){if(!candidates.has(s))candidates.set(s,new Set());candidates.get(s).add(source)}};
+ add(compact(dadeum),'neural');
+ for(const r of top){
+  for(const t of r.tokens){
+   if(!(t.typoCost>0)||!Number.isInteger(t.position)||!Number.isInteger(t.length))continue;
+   const start=compact(input.slice(0,t.position)).length,end=start+compact(input.slice(t.position,t.position+t.length)).length;
+   if(t.str.length===end-start)add(raw.slice(0,start)+t.str+raw.slice(end),'kiwi');
+  }
+ }
+ // Search only around suspicious newly split fragments; generate final consonants
+ // algorithmically rather than memorizing surface forms.
+ const words=base.split(' ');let at=0;
+ for(let i=0;i<words.length;i++){
+  const w=words[i];
+  if(/^[가-힣]$/u.test(w)&&/^[가-힣]{2,}$/u.test(words[i+1]||'')&&!input.split(' ').includes(w)){
+   const cp=raw.charCodeAt(at)-0xAC00;
+   if(cp>=0&&cp<11172&&cp%28===0)for(let j=1;j<28;j++)add(raw.slice(0,at)+String.fromCharCode(0xAC00+cp+j)+raw.slice(at+1),'jamo');
+  }
+  at+=w.length;
+ }
+ const ranked=[];
+ for(const [s,sources] of candidates){
+  const d=editsBetween(raw,s);
+  if(d.length!==1||d[0].end-d[0].start!==1||jamoDistance(raw.slice(d[0].start,d[0].end),d[0].text)!==1)continue;
+  const out=rule(await space(s));
+  if(compact(out)!==s)continue;
+  const r=await morphology(out);
+  const pos=d[0].start;
+  const predicates=r.tokens.filter(t=>/^(VV|VA|VX)(?:-|$)/u.test(t.tag)&&compact(out.slice(0,t.position)).length<=pos&&compact(out.slice(0,t.position+t.length)).length>pos);
+  if(!predicates.length)continue;
+  const gain=r.score-normal.score;
+  if(gain>=8)ranked.push({out,gain,sources:[...sources],tags:predicates.map(t=>t.tag)});
+ }
+ ranked.sort((a,b)=>b.gain-a.gain);
+ const best=ranked[0];
+ if(best&&(!ranked[1]||best.gain-ranked[1].gain>=3))return {output:best.out,review:[],evidence:best,alternatives:ranked.slice(0,3)};
+ return {output:base,review:[],alternatives:ranked.slice(0,3)};
+}
 // Real installed API and module checks before accepting any benchmark input.
 const probe=await kiwi.analyze('책을 읽어 보았다.');
 if(!probe||!Array.isArray(probe.tokens)||!probe.tokens.length)throw Error('Kiwi TokenResult contract failed');
@@ -204,6 +251,7 @@ for await(const line of readline.createInterface({input:process.stdin})){
  const t=performance.now();try{results.E={...await guarded(input,dadeum),ms:performance.now()-t}}catch(e){results.E={error:String(e),ms:performance.now()-t}}
  await run('F',async()=>enhanced(input,dadeum));
  const tg=performance.now();try{results.G={...await qualityGuard(input,dadeum),ms:performance.now()-tg}}catch(e){results.G={error:String(e),ms:performance.now()-tg}}
+ const th=performance.now();try{results.H={...await recovered(input,dadeum),ms:performance.now()-th}}catch(e){results.H={error:String(e),ms:performance.now()-th}}
  console.log(JSON.stringify(results));
  }catch(e){console.log(JSON.stringify({error:String(e)}))}
 }
