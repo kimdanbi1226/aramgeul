@@ -163,7 +163,7 @@ jobs:
           model=Corrector(p)
           rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl'))+['evaluation/v3-new-diagnostic.jsonl'] for l in open(p) if l.strip()]
           proc=subprocess.Popen(['node','scripts/v3-combine.mjs'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
-          for r in rows:
+          def execute(r):
               t=time.perf_counter()
               d=model.correct(r['input'])
               neural_ms=(time.perf_counter()-t)*1000
@@ -174,7 +174,25 @@ jobs:
               results=json.loads(line)
               for key in ('C','D','E'):
                   if key in results: results[key]['ms']+=neural_ms
+              return results
+          # Smoke cases are independent of the scored datasets.
+          smoke=['꽃이 피었다.','꽃이피었다.','책을 읽어보았다.','문서를확인햇습니다.','ABC 파일을 열었다.']
+          for input_text in smoke:
+              results=execute(dict(input=input_text))
+              for key in ('A','B','C','D','E'):
+                  assert isinstance(results.get(key,{}).get('output'),str), (key,results)
+              print('V3_INTEGRATION_GATE '+json.dumps(dict(input=input_text,results=results),ensure_ascii=False),flush=True)
+          print('V3_INTEGRATION_GATE PASS',flush=True)
+          failures=0
+          for r in rows:
+              try:
+                  results=execute(r)
+              except Exception as e:
+                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E')}
+              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E'))
               print('COMBINATION_CASE '+json.dumps(dict(r,results=results),ensure_ascii=False),flush=True)
           proc.stdin.close()
           if proc.wait()!=0: raise RuntimeError('Combination process failed')
+          if failures: raise RuntimeError(f'V3 execution quality gate failed: {failures} failed predictions')
+          print('V3_EXECUTION_GATE PASS',flush=True)
           PY
