@@ -6,7 +6,16 @@ on:
 permissions:
   contents: read
 jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/v3-combine.mjs
   baseline:
+    needs: preflight
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -84,6 +93,7 @@ jobs:
           }finally{await browser.close()}
           JS
   neural:
+    needs: preflight
     runs-on: ubuntu-latest
     timeout-minutes: 35
     strategy:
@@ -134,6 +144,7 @@ jobs:
               print('MODEL_CASE '+json.dumps(dict(r,**result),ensure_ascii=False),flush=True)
           PY
   combinations:
+    needs: preflight
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
