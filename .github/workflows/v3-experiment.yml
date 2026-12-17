@@ -173,6 +173,8 @@ jobs:
           from dadeum_correct import Corrector
           model=Corrector(p)
           rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl'))+['evaluation/v3-new-diagnostic.jsonl'] for l in open(p) if l.strip()]
+          for i,(a,b) in enumerate([('날씨가조아서 산책을 해요','날씨가 좋아서 산책을 해요'),('기분이조아서 웃었어요.','기분이 좋아서 웃었어요.'),('꽃이피어서 기뻐요.','꽃이 피어서 기뻐요.'),('날씨가 좋아서 산책을 해요','날씨가 좋아서 산책을 해요'),('조 씨가 아서에게 편지를 보냈다.','조 씨가 아서에게 편지를 보냈다.'),('기분이 좋아서 웃었어요.','기분이 좋아서 웃었어요.')]):
+              rows.append(dict(id='incident-'+str(i),split='incident',category='복합' if a!=b else '정상',input=a,acceptedOutputs=[b],reviewStatus='unverified'))
           existing={r['input'] for r in rows if r.get('split')!='new-diagnostic'}
           for r in rows:
               if r.get('split')=='new-diagnostic' and r['input'] in existing:
@@ -187,27 +189,36 @@ jobs:
               line=proc.stdout.readline()
               if not line: raise RuntimeError('Combination process stopped')
               results=json.loads(line)
-              for key in ('C','D','E','F'):
+              for key in ('C','D','E','F','G'):
                   if key in results: results[key]['ms']+=neural_ms
               return results
           # Smoke cases are independent of the scored datasets.
           smoke=['꽃이 피었다.','꽃이피었다.','책을 읽어보았다.','문서를확인햇습니다.','ABC 파일을 열었다.']
           for input_text in smoke:
               results=execute(dict(input=input_text))
-              for key in ('A','B','C','D','E','F'):
+              for key in ('A','B','C','D','E','F','G'):
                   assert isinstance(results.get(key,{}).get('output'),str), (key,results)
               print('V3_INTEGRATION_GATE '+json.dumps(dict(input=input_text,results=results),ensure_ascii=False),flush=True)
           print('V3_INTEGRATION_GATE PASS',flush=True)
           failures=0
+          regressions=0
+          incident_failures=0
           for r in rows:
               try:
                   results=execute(r)
               except Exception as e:
-                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E','F')}
-              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E','F'))
+                  results={key:dict(error=str(e)) for key in ('A','B','C','D','E','F','G')}
+              failures+=sum(not isinstance(results.get(key,{}).get('output'),str) or bool(results.get(key,{}).get('error')) for key in ('A','B','C','D','E','F','G'))
+              g=results.get('G',{})
+              f=results.get('F',{})
+              if r['input'] in r['acceptedOutputs'] and g.get('output')!=r['input']: regressions+=1
+              if f.get('output') in r['acceptedOutputs'] and g.get('output') not in r['acceptedOutputs']: regressions+=1
+              if r.get('split')=='incident' and (g.get('output') not in r['acceptedOutputs'] or g.get('review')): incident_failures+=1
               print('COMBINATION_CASE '+json.dumps(dict(r,results=results),ensure_ascii=False),flush=True)
           proc.stdin.close()
           if proc.wait()!=0: raise RuntimeError('Combination process failed')
           if failures: raise RuntimeError(f'V3 execution quality gate failed: {failures} failed predictions')
           print('V3_EXECUTION_GATE PASS',flush=True)
+          print('G_QUALITY_GATE '+json.dumps(dict(regressions=regressions,incident_failures=incident_failures)),flush=True)
+          if regressions or incident_failures: raise RuntimeError('G quality gate failed')
           PY
