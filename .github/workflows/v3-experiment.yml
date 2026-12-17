@@ -1,0 +1,135 @@
+name: V3 isolated benchmark
+on:
+  push:
+    branches: [experiment/v3-benchmark]
+    paths: ['.github/workflows/v3-experiment.yml']
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts kiwi-nlp@0.24.0
+      - name: Prepare static assets
+        run: |
+          mkdir -p .kiwi-model _site
+          curl --fail --location --retry 2 https://github.com/bab2min/Kiwi/releases/download/v0.24.0/kiwi_model_v0.24.0_base.tgz -o /tmp/kiwi-model.tgz
+          tar -xzf /tmp/kiwi-model.tgz -C .kiwi-model
+          node scripts/kiwi-smoke.mjs
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/.github _site/evaluation _site/scripts
+          node scripts/quality-metrics.test.mjs
+          mkdir -p _site/lib/rules/kiwi-assets/models
+          cp -R node_modules/kiwi-nlp/dist _site/lib/rules/kiwi-assets/
+          for name in combiningRule.txt cong.mdl default.dict dialect.dict extract.mdl multi.dict nounchr.mdl sj.morph typo.dict; do
+            file=$(find .kiwi-model -type f -name "$name" -print -quit)
+            test -n "$file"
+            cp "$file" "_site/lib/rules/kiwi-assets/models/$name"
+          done
+          for name in LICENSE NOTICE; do
+            curl --fail --location "https://raw.githubusercontent.com/bab2min/Kiwi/v0.24.0/$name" -o "_site/lib/rules/kiwi-assets/$name"
+          done
+          python3 - <<'PY'
+          import os,re
+          from pathlib import Path
+          version=os.environ["GITHUB_SHA"]
+          for name in ("index.html","checker.html"):
+              p=Path("_site")/name
+              s=p.read_text()
+              assert "</head>" in s
+              s=s.replace("</head>",'<script>globalThis.ARAM_KIWI_ENABLED=true;</script></head>',1)
+              s=re.sub(r'(src="(?:\./)?(?:lib/rules/[^"?]+\.js|aram-tools\.js))(?:\?[^"]*)?"',lambda m:m.group(1)+"?v="+version+'"',s)
+              p.write_text(s)
+          p=Path("_site/lib/rules/checker-worker.js")
+          p.write_text(re.sub(r'\.js\?v=[^"]+',".js?v="+version,p.read_text()))
+          p=Path("_site/aram-tools.js")
+          p.write_text(p.read_text().replace("checker-worker.js?v=19","checker-worker.js?v="+version).replace("kiwi-browser-worker.mjs\"","kiwi-browser-worker.mjs?v="+version+"\""))
+          PY
+          du -sh _site
+      - name: Compare baseline and Kiwi standalone
+        run: |
+          npm install --no-save --no-package-lock playwright kiwi-nlp@0.24.0
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site >/tmp/aram-http.log 2>&1 &
+          cat evaluation/development-*.jsonl > /tmp/cases.jsonl
+          ARAM_PUBLIC_DIAGNOSTICS=1 node scripts/run-benchmark.mjs /tmp/cases.jsonl /tmp/v2.json
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          const rows=fs.readFileSync('/tmp/cases.jsonl','utf8').trim().split('\n').map(JSON.parse);
+          const browser=await chromium.launch();
+          try{
+            const page=await browser.newPage();
+            await page.goto('http://localhost:8765/checker.html');
+            const load=await page.evaluate(async()=>{
+              const t=performance.now();
+              const {KiwiBuilder}=await import('/lib/rules/kiwi-assets/dist/index.js');
+              const base='/lib/rules/kiwi-assets/';
+              const names=['combiningRule.txt','cong.mdl','default.dict','dialect.dict','extract.mdl','multi.dict','nounchr.mdl','sj.morph','typo.dict'];
+              const builder=await KiwiBuilder.create(base+'dist/kiwi-wasm.wasm');
+              const pairs=await Promise.all(names.map(async n=>[n,new Uint8Array(await (await fetch(base+'models/'+n)).arrayBuffer())]));
+              globalThis.labKiwi=await builder.build({modelFiles:Object.fromEntries(pairs),modelType:'cong'});
+              return {ms:performance.now()-t,bytes:pairs.reduce((a,p)=>a+p[1].length,0)};
+            });
+            console.log('KIWI_LOAD '+JSON.stringify(load));
+            for(const r of rows){
+              const result=await page.evaluate(async input=>{const t=performance.now();return {output:await globalThis.labKiwi.space(input),ms:performance.now()-t}},r.input);
+              console.log('KIWI_CASE '+JSON.stringify({...r,...result}));
+            }
+          }finally{await browser.close()}
+          JS
+  neural:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [dadeum, spacing]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install model and evaluate
+        env:
+          MODEL: ${{ matrix.model }}
+        run: |
+          if [ "$MODEL" = dadeum ]; then
+            pip install torch --index-url https://download.pytorch.org/whl/cpu
+            pip install 'transformers<5' huggingface_hub
+          else
+            pip install 'tensorflow==2.16.1' 'setuptools<81' 'git+https://github.com/haven-jeon/PyKoSpacing.git'
+          fi
+          python - <<'PY'
+          import glob,json,time,os,sys
+          from pathlib import Path
+          rows=[json.loads(line) for p in sorted(glob.glob('evaluation/development-*.jsonl')) for line in open(p) if line.strip()]
+          t=time.perf_counter()
+          if os.environ['MODEL']=='dadeum':
+              from huggingface_hub import snapshot_download
+              p=snapshot_download('onelastkissforme/dadeum-gec-small')
+              print('MODEL_DOWNLOAD',p, sum(x.stat().st_size for x in Path(p).rglob('*') if x.is_file()),flush=True)
+              sys.path.insert(0,p)
+              from dadeum_correct import Corrector
+              model=Corrector(p)
+              predict=model.correct
+          else:
+              from pykospacing import Spacing
+              model=Spacing()
+              predict=model
+          print('MODEL_LOAD',time.perf_counter()-t,flush=True)
+          for r in rows:
+              t=time.perf_counter()
+              try:
+                  output=predict(r['input'])
+                  assert isinstance(output,str)
+                  result=dict(output=output,ms=(time.perf_counter()-t)*1000)
+              except Exception as e:
+                  result=dict(error=str(e),ms=(time.perf_counter()-t)*1000)
+              print('MODEL_CASE '+json.dumps(dict(r,**result),ensure_ascii=False),flush=True)
+          PY
