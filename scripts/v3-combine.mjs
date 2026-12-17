@@ -40,10 +40,13 @@ function merge(input,r,k,d){
 // auxiliary boundaries when morphology indicates VX and no explicit rule requires separation.
 const compact=s=>s.replace(/ /g,'');
 const gaps=s=>{let i=0;const set=new Set();for(const ch of s){if(ch===' ')set.add(i);else i++;}return set};
-function restoreAux(input,output,mandatory){
+async function restoreAux(input,output,mandatory){
  if(compact(input)!==compact(output)||/[\t\r\n]| {2,}/u.test(input))return output;
  const original=gaps(input), required=gaps(mandatory), proposed=gaps(output);
- const tokens=kiwi.analyze(output)[0].tokens;
+ const result=await kiwi.analyze(output);
+ if(!result||!Array.isArray(result.tokens))throw Error('Kiwi analyze contract: expected TokenResult.tokens');
+ const tokens=result.tokens;
+ for(const token of tokens)if(typeof token.tag!=='string'||!Number.isInteger(token.position)||!Number.isInteger(token.length)||token.position<0||token.length<0||token.position+token.length>output.length)throw Error('Kiwi token offset contract violation');
  for(const token of tokens){
   if(!/^VX(?:-|$)/.test(token.tag))continue;
   const at=compact(output.slice(0,token.position)).length;
@@ -73,9 +76,20 @@ async function guarded(input,dadeum){
  const mandatory=compact(base)===finalChars?base:candidate;
  // Mandatory rule gaps are derived from the original, not from Kiwi's spacing output.
  const explicit=compact(direct)===finalChars?direct:anchor;
- const output=restoreAux(anchor,candidate,explicit);
+ const output=await restoreAux(anchor,candidate,explicit);
  return {output,review:compact(dadeum)!==compact(output)?[dadeum]:[],mandatory};
 }
+// Real installed API and module checks before accepting any benchmark input.
+const probe=await kiwi.analyze('책을 읽어 보았다.');
+if(!probe||!Array.isArray(probe.tokens)||!probe.tokens.length)throw Error('Kiwi TokenResult contract failed');
+if(!probe.tokens.some(t=>t.tag==='VX'))throw Error('Kiwi auxiliary morphology probe failed');
+const preserved=await restoreAux('책을 읽어보았다.','책을 읽어 보았다.','책을 읽어보았다.');
+if(preserved!=='책을 읽어보았다.')throw Error('Auxiliary preservation unit test failed: '+preserved);
+const required=await restoreAux('책을 읽어보았다.','책을 읽어 보았다.','책을 읽어 보았다.');
+if(required!=='책을 읽어 보았다.')throw Error('Mandatory boundary unit test failed');
+const unchanged=await restoreAux('학교에 갔다.','학교에 갔다.','학교에 갔다.');
+if(unchanged!=='학교에 갔다.')throw Error('Identity unit test failed');
+console.error('V3_UNIT_GATE PASS '+JSON.stringify({tokens:probe.tokens,preserved,required,unchanged}));
 for await(const line of readline.createInterface({input:process.stdin})){
  try{
  const {input,dadeum}=JSON.parse(line);
