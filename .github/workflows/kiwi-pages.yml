@@ -285,6 +285,8 @@ jobs:
               await page.locator('#check').click();
               await page.waitForFunction(()=>document.querySelector('#result').dataset.ready==='true',{},{timeout:90000});
               const elapsedMs=Date.now()-started;
+              const preliminaryMs=await page.locator('#result').evaluate(el=>Number(el.dataset.preliminaryMs||NaN));
+              if(!Number.isFinite(preliminaryMs)||preliminaryMs<0||preliminaryMs>elapsedMs)throw Error('Missing or invalid preliminary timing');
               const findings=await page.locator('#resultContent').innerText();
               const automatic=await page.locator('#editResultText').inputValue();
               if(automatic!==expected)throw Error('Required automatic spacing failed: '+input+' '+findings);
@@ -293,7 +295,7 @@ jobs:
                 await page.locator('.checker-review').filter({hasText:expected}).locator('.checker-choice-apply').first().click({timeout:5000});
               }
               const revised=await page.locator('#editResultText').inputValue();
-              console.log('PUBLIC_CASE '+JSON.stringify({entry,input,expected,revised,automatic,elapsedMs,findings}));
+              console.log('PUBLIC_CASE '+JSON.stringify({entry,input,expected,revised,automatic,preliminaryMs,elapsedMs,findings}));
               if(revised!==expected)throw Error('Public correction mismatch');
             }
             }
