@@ -43,9 +43,9 @@ const gaps=s=>{let i=0;const set=new Set();for(const ch of s){if(ch===' ')set.ad
 async function restoreAux(input,output,mandatory){
  if(compact(input)!==compact(output)||/[\t\r\n]| {2,}/u.test(input))return output;
  const original=gaps(input), required=gaps(mandatory), proposed=gaps(output);
- const result=await kiwi.analyze(output);
- if(!result||!Array.isArray(result.tokens))throw Error('Kiwi analyze contract: expected TokenResult.tokens');
- const tokens=result.tokens;
+ const analysis=await kiwi.analyze(output);
+ if(!analysis||!Array.isArray(analysis.tokens))throw Error('Kiwi analyze contract: expected TokenResult.tokens');
+ const tokens=analysis.tokens;
  for(const token of tokens)if(typeof token.tag!=='string'||!Number.isInteger(token.position)||!Number.isInteger(token.length)||token.position<0||token.length<0||token.position+token.length>output.length)throw Error('Kiwi token offset contract violation');
  for(const token of tokens){
   if(!/^VX(?:-|$)/.test(token.tag))continue;
