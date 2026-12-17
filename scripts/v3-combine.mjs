@@ -79,6 +79,80 @@ async function guarded(input,dadeum){
  const output=await restoreAux(anchor,candidate,explicit);
  return {output,review:compact(dadeum)!==compact(output)?[dadeum]:[],mandatory};
 }
+// F: conservative original-coordinate edits; no reference answers or lexical exceptions.
+const skeleton=s=>s.replace(/[가-힣 ]/gu,'');
+function editsBetween(a,b){
+ const n=a.length,m=b.length;
+ if(n*m>250000)return [];
+ const dp=Array.from({length:n+1},()=>new Uint32Array(m+1));
+ for(let i=n;i>=0;i--)for(let j=m;j>=0;j--){
+  if(i===n)dp[i][j]=m-j;else if(j===m)dp[i][j]=n-i;
+  else dp[i][j]=a[i]===b[j]?dp[i+1][j+1]:1+Math.min(dp[i+1][j+1],dp[i+1][j],dp[i][j+1]);
+ }
+ let i=0,j=0,edits=[];
+ while(i<n||j<m){
+  if(i<n&&j<m&&a[i]===b[j]){i++;j++;continue}
+  const start=i,from=j;
+  while(i<n||j<m){
+   if(i<n&&j<m&&a[i]===b[j])break;
+   if(i<n&&j<m&&dp[i][j]===1+dp[i+1][j+1]){i++;j++}
+   else if(i<n&&dp[i][j]===1+dp[i+1][j])i++;
+   else j++;
+  }
+  edits.push({start,end:i,text:b.slice(from,j)});
+ }
+ return edits;
+}
+function applyEdits(s,edits){
+ for(const e of [...edits].sort((a,b)=>b.start-a.start||b.end-a.end))s=s.slice(0,e.start)+e.text+s.slice(e.end);
+ return s;
+}
+async function enhanced(input,dadeum){
+ // Preserve non-Hangul content and line separators; analyze each line separately.
+ const parts=input.split(/(\r\n|\r|\n)/);
+ const neuralParts=dadeum.split(/(\r\n|\r|\n)/);
+ const aligned=parts.length===neuralParts.length&&parts.every((p,i)=>i%2===0||p===neuralParts[i]);
+ for(let i=0;i<parts.length;i+=2){
+  const original=parts[i];if(!original.trim())continue;
+  const neural=aligned?neuralParts[i]:original;
+  const base=(await guarded(original,neural)).output;
+  const spaced=await space(original);
+  let out=base;
+  if(/[^가-힣 .,!?'"“”‘’]/u.test(original)){
+   const candidate=rule(spaced);
+   if(skeleton(candidate)===skeleton(original)&&compact(candidate)===compact(original))out=candidate;
+  }
+  // Accept neural character substitutions only with independent rule evidence.
+  const raw=compact(original), current=compact(out), proposed=compact(neural);
+  const rulePaths=[compact(rule(original)),compact(rule(spaced)),compact(rule(await space(neural)))];
+  const supported=editsBetween(raw,proposed).filter(e=>e.end>e.start&&/^[가-힣]+$/u.test(raw.slice(e.start,e.end))&&/^[가-힣]+$/u.test(e.text)&&rulePaths.slice(0,2).some(p=>editsBetween(raw,p).some(q=>q.start===e.start&&q.end===e.end&&q.text===e.text)));
+  const existing=editsBetween(raw,current);
+  const additions=supported.filter(e=>!existing.some(q=>e.start<=q.end&&q.start<=e.end));
+  if(additions.length&&current===raw){
+   const merged=applyEdits(raw,additions);
+   const candidate=rule(await space(merged));
+   if(skeleton(candidate)===skeleton(original))out=candidate;
+  }
+  // Retain existing spaces where analysis identifies a grammatical boundary
+  // and no explicit rule removes it. Restrict to identical character streams.
+  if(compact(out)===compact(original)){
+   const analysis=await kiwi.analyze(out);
+   const g=gaps(out),orig=gaps(original),explicit=gaps(rule(original));
+   for(const t of analysis.tokens){
+    const at=compact(out.slice(0,t.position)).length;
+    if(/^(VX|NNB)(?:-|$)/u.test(t.tag)&&orig.has(at)&&explicit.has(at))g.add(at);
+   }
+   const chars=compact(out);let rebuilt='';
+   for(let k=0;k<=chars.length;k++){if(g.has(k))rebuilt+=' ';if(k<chars.length)rebuilt+=chars[k]}
+   if(!/ {2,}|\t/u.test(original))out=rebuilt;
+  }
+  parts[i]=skeleton(out)===skeleton(original)?out:original;
+ }
+ return parts.join('');
+}
+for(const [a,b] of [['가나다','가라다'],['가나다','가나다라'],['가나다','가다'],['가 나','가나']]){
+ if(applyEdits(a,editsBetween(a,b))!==b)throw Error('F edit alignment unit failure');
+}
 // Real installed API and module checks before accepting any benchmark input.
 const probe=await kiwi.analyze('책을 읽어 보았다.');
 if(!probe||!Array.isArray(probe.tokens)||!probe.tokens.length)throw Error('Kiwi TokenResult contract failed');
@@ -100,6 +174,7 @@ for await(const line of readline.createInterface({input:process.stdin})){
  await run('C',async()=>rule(await space(dadeum)));
  await run('D',async()=>{const [r,k]=await Promise.all([rule(input),space(input)]);return merge(input,r,k,dadeum)});
  const t=performance.now();try{results.E={...await guarded(input,dadeum),ms:performance.now()-t}}catch(e){results.E={error:String(e),ms:performance.now()-t}}
+ await run('F',async()=>enhanced(input,dadeum));
  console.log(JSON.stringify(results));
  }catch(e){console.log(JSON.stringify({error:String(e)}))}
 }
