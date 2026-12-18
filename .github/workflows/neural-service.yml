@@ -1,0 +1,47 @@
+name: Neural service feasibility
+on:
+  push:
+    branches: [experiment/v3-benchmark]
+    paths: ['.github/workflows/neural-service.yml']
+permissions:
+  contents: read
+jobs:
+  service:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m py_compile inference/app.py
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers<5' huggingface_hub fastapi uvicorn
+      - name: Start and test HTTP inference
+        run: |
+          python -m uvicorn inference.app:app --host 127.0.0.1 --port 7860 --no-access-log >/tmp/inference.log 2>&1 &
+          trap 'cat /tmp/inference.log' EXIT
+          python - <<'PY'
+          import urllib.request,json,time,glob
+          start=time.monotonic()
+          while True:
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:7860/health',timeout=2) as r:
+                      if json.load(r)['ready']: break
+              except Exception:
+                  if time.monotonic()-start>600: raise
+                  time.sleep(3)
+          print('SERVICE_READY_SECONDS',time.monotonic()-start,flush=True)
+          rows=[json.loads(l) for p in sorted(glob.glob('evaluation/development-*.jsonl'))+['evaluation/v3-new-diagnostic.jsonl'] for l in open(p) if l.strip()]
+          rows.append(dict(id='incident-joha',input='오늘 날씨가 너무 조하요',acceptedOutputs=['오늘 날씨가 너무 좋아요']))
+          for row in rows:
+              req=urllib.request.Request('http://127.0.0.1:7860/correct',data=json.dumps({'text':row['input']}).encode(),headers={'Content-Type':'application/json','Origin':'https://kimdanbi1226.github.io'})
+              t=time.monotonic()
+              with urllib.request.urlopen(req,timeout=30) as r:
+                  assert r.headers['Access-Control-Allow-Origin']=='https://kimdanbi1226.github.io'
+                  result=json.load(r)
+              assert isinstance(result['output'],str)
+              print('SERVICE_CASE '+json.dumps(dict(row,result=result,httpMs=(time.monotonic()-t)*1000),ensure_ascii=False),flush=True)
+          print('SERVICE_EXECUTION_GATE PASS',flush=True)
+          PY
